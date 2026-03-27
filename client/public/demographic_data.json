@@ -1,0 +1,238 @@
+{
+  "by_age": [
+    {
+      "age_group": "15-19",
+      "total_employed": 15600,
+      "weighted_ai_score": 3.6
+    },
+    {
+      "age_group": "20-24",
+      "total_employed": 75600,
+      "weighted_ai_score": 4.44
+    },
+    {
+      "age_group": "25-29",
+      "total_employed": 199100,
+      "weighted_ai_score": 5.08
+    },
+    {
+      "age_group": "30-34",
+      "total_employed": 266400,
+      "weighted_ai_score": 5.23
+    },
+    {
+      "age_group": "35-39",
+      "total_employed": 280500,
+      "weighted_ai_score": 5.32
+    },
+    {
+      "age_group": "40-44",
+      "total_employed": 282800,
+      "weighted_ai_score": 5.27
+    },
+    {
+      "age_group": "45-49",
+      "total_employed": 261200,
+      "weighted_ai_score": 5.17
+    },
+    {
+      "age_group": "50-54",
+      "total_employed": 259800,
+      "weighted_ai_score": 4.89
+    },
+    {
+      "age_group": "55-59",
+      "total_employed": 219600,
+      "weighted_ai_score": 4.46
+    },
+    {
+      "age_group": "60-64",
+      "total_employed": 202300,
+      "weighted_ai_score": 3.89
+    },
+    {
+      "age_group": "65-69",
+      "total_employed": 133100,
+      "weighted_ai_score": 3.48
+    },
+    {
+      "age_group": "70+",
+      "total_employed": 112800,
+      "weighted_ai_score": 3.19
+    }
+  ],
+  "by_gender": [
+    {
+      "sex": "female",
+      "employed": 1126500,
+      "weighted_ai_score": 4.89
+    },
+    {
+      "sex": "male",
+      "employed": 1182300,
+      "weighted_ai_score": 4.63
+    }
+  ],
+  "by_qualification": [
+    {
+      "qualification": "primary and below",
+      "total_employed": 165800,
+      "weighted_ai_score": 2.48,
+      "qual_order": 0
+    },
+    {
+      "qualification": "lower secondary",
+      "total_employed": 104200,
+      "weighted_ai_score": 3.32,
+      "qual_order": 1
+    },
+    {
+      "qualification": "secondary",
+      "total_employed": 309200,
+      "weighted_ai_score": 3.85,
+      "qual_order": 2
+    },
+    {
+      "qualification": "post-secondary (non-tertiary)",
+      "total_employed": 251800,
+      "weighted_ai_score": 3.78,
+      "qual_order": 3
+    },
+    {
+      "qualification": "diploma and professional qualification",
+      "total_employed": 455200,
+      "weighted_ai_score": 4.89,
+      "qual_order": 4
+    },
+    {
+      "qualification": "degree",
+      "total_employed": 1022300,
+      "weighted_ai_score": 5.73,
+      "qual_order": 5
+    }
+  ],
+  "gender_by_occupation": [
+    {
+      "occupation": "managers & administrators (including working proprietors)",
+      "female": 162400.0,
+      "male": 242700.0,
+      "ai_score": 6.147560975609756
+    },
+    {
+      "occupation": "clerical support workers",
+      "female": 161700.0,
+      "male": 48100.0,
+      "ai_score": 6.121666666666667
+    },
+    {
+      "occupation": "professionals",
+      "female": 308400.0,
+      "male": 311600.0,
+      "ai_score": 6.0555194805194805
+    },
+    {
+      "occupation": "associate professionals and technicians",
+      "female": 243400.0,
+      "male": 241500.0,
+      "ai_score": 4.536574074074074
+    },
+    {
+      "occupation": "service and sales workers",
+      "female": 138200.0,
+      "male": 102100.0,
+      "ai_score": 2.5976744186046514
+    },
+    {
+      "occupation": "plant and machine operators and assemblers",
+      "female": 11500.0,
+      "male": 116700.0,
+      "ai_score": 2.0848101265822785
+    },
+    {
+      "occupation": "craftsmen and related trades workers",
+      "female": 8300.0,
+      "male": 46500.0,
+      "ai_score": 1.7209523809523808
+    },
+    {
+      "occupation": "cleaners, labourers and related workers",
+      "female": 92600.0,
+      "male": 73100.0,
+      "ai_score": 1.656923076923077
+    }
+  ],
+  "group_exposure": [
+    {
+      "group": "Managers & Administrators",
+      "mom_key": "managers & administrators (including working proprietors)",
+      "employment": 405100,
+      "avg_score": 6.15,
+      "high_exposure_pct": 63.4,
+      "occ_count": 82
+    },
+    {
+      "group": "Professionals",
+      "mom_key": "professionals",
+      "employment": 620000,
+      "avg_score": 6.06,
+      "high_exposure_pct": 55.5,
+      "occ_count": 308
+    },
+    {
+      "group": "Associate Professionals & Technicians",
+      "mom_key": "associate professionals and technicians",
+      "employment": 484900,
+      "avg_score": 4.54,
+      "high_exposure_pct": 25.5,
+      "occ_count": 216
+    },
+    {
+      "group": "Clerical Support Workers",
+      "mom_key": "clerical support workers",
+      "employment": 209800,
+      "avg_score": 6.12,
+      "high_exposure_pct": 61.7,
+      "occ_count": 60
+    },
+    {
+      "group": "Service & Sales Workers",
+      "mom_key": "service and sales workers",
+      "employment": 240300,
+      "avg_score": 2.6,
+      "high_exposure_pct": 1.2,
+      "occ_count": 86
+    },
+    {
+      "group": "Agricultural & Related Workers",
+      "mom_key": "craftsmen and related trades workers",
+      "employment": 54800,
+      "avg_score": 1.23,
+      "high_exposure_pct": 0.0,
+      "occ_count": 11
+    },
+    {
+      "group": "Craftsmen & Related Trades Workers",
+      "mom_key": "craftsmen and related trades workers",
+      "employment": 54800,
+      "avg_score": 1.78,
+      "high_exposure_pct": 1.1,
+      "occ_count": 94
+    },
+    {
+      "group": "Plant & Machine Operators",
+      "mom_key": "plant and machine operators and assemblers",
+      "employment": 128200,
+      "avg_score": 2.08,
+      "high_exposure_pct": 0.0,
+      "occ_count": 79
+    },
+    {
+      "group": "Cleaners, Labourers & Related Workers",
+      "mom_key": "cleaners, labourers and related workers",
+      "employment": 165700,
+      "avg_score": 1.66,
+      "high_exposure_pct": 0.0,
+      "occ_count": 65
+    }
+  ]
+}

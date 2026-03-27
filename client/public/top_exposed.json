@@ -1,0 +1,246 @@
+{
+  "top": [
+    {
+      "code": 25142,
+      "title": "Artificial intelligence applied researcher",
+      "score": 9.5,
+      "rationale": "The role involves highly digital, knowledge-intensive tasks such as coding, data analysis, and synthesizing AI research, which are well-aligned with AI capabilities and can be largely performed digitally."
+    },
+    {
+      "code": 25141,
+      "title": "Applications/Systems programmer",
+      "score": 9.5,
+      "rationale": "Applications/systems programmers perform highly digital, knowledge-intensive coding and software maintenance tasks that are fundamentally computer-based and well within the capabilities of AI language models."
+    },
+    {
+      "code": 25143,
+      "title": "Artificial intelligence/Machine learning engineer",
+      "score": 9.5,
+      "rationale": "AI/ML engineers primarily engage in highly digital, knowledge-intensive tasks involving coding, data processing, and algorithm development, making their work highly exposed to AI capabilities."
+    },
+    {
+      "code": 41320,
+      "title": "Data entry clerk",
+      "score": 9.5,
+      "rationale": "Data entry clerks perform highly digital, repetitive tasks focused entirely on inputting and managing digital data, making their work product almost entirely digital and highly exposed to AI automation."
+    },
+    {
+      "code": 25123,
+      "title": "Multimedia-games developer/designer",
+      "score": 9.2,
+      "rationale": "Multimedia-games developers/designers primarily perform highly digital, knowledge-intensive tasks involving coding, design, and digital content creation, making their work highly exposed to AI assistance and automation."
+    },
+    {
+      "code": 25231,
+      "title": "Cloud specialist",
+      "score": 9.2,
+      "rationale": "Cloud specialists perform highly digital, knowledge-intensive tasks involving system design, automation, and continuous improvement of cloud infrastructure solutions."
+    },
+    {
+      "code": 25121,
+      "title": "Software developer",
+      "score": 9.0,
+      "rationale": "Software developers perform highly digital, knowledge-intensive tasks involving coding, analysis, and design that are theoretically feasible with AI assistance but still require significant human creativity and problem-solving."
+    },
+    {
+      "code": 25122,
+      "title": "Web/Mobile applications developer",
+      "score": 9.0,
+      "rationale": "Web/Mobile applications developers perform highly digital, knowledge-intensive tasks involving coding, design, and analysis that are theoretically feasible with AI assistance, though creative and complex problem-solving aspects limit full automation."
+    },
+    {
+      "code": 41310,
+      "title": "Typist/Word processing operator",
+      "score": 9.0,
+      "rationale": "Typists and word processing operators perform highly digital, knowledge-intensive tasks focused on text input and editing, making their work largely dependent on digital tools and software."
+    },
+    {
+      "code": 25190,
+      "title": "Software and applications developer/analyst n.e.c.",
+      "score": 9.0,
+      "rationale": "Software and applications developers/analysts perform highly digital, knowledge-intensive work involving coding, system design, and analysis, placing them near the top of AI exposure."
+    },
+    {
+      "code": 21222,
+      "title": "Data scientist",
+      "score": 8.7,
+      "rationale": "Data scientists primarily perform highly digital, knowledge-intensive tasks involving data analysis, programming, and machine learning, making their work largely feasible with AI assistance."
+    },
+    {
+      "code": 25233,
+      "title": "Automation and orchestration engineer",
+      "score": 8.7,
+      "rationale": "The role involves highly digital, knowledge-intensive tasks focused on designing, developing, and managing complex network automation systems, reflecting significant AI exposure."
+    },
+    {
+      "code": 24154,
+      "title": "Commodities/Freight derivatives broker",
+      "score": 8.5,
+      "rationale": "The role involves highly digital, knowledge-intensive tasks such as analyzing market trends and executing trades electronically, making it highly exposed to AI automation."
+    },
+    {
+      "code": 24131,
+      "title": "Financial analyst",
+      "score": 8.5,
+      "rationale": "Financial analysts primarily engage in digital, knowledge-intensive tasks involving data analysis, forecasting, and report writing, which are highly amenable to AI assistance and automation."
+    },
+    {
+      "code": 21239,
+      "title": "Other statistical/mathematical/actuarial professional n.e.c.",
+      "score": 8.5,
+      "rationale": "The occupation involves primarily digital, knowledge-intensive tasks such as statistical and actuarial calculations and data processing, which are highly amenable to AI assistance."
+    },
+    {
+      "code": 21231,
+      "title": "Statistical officer/Data analyst",
+      "score": 8.5,
+      "rationale": "The role involves extensive data processing, analysis, and modeling tasks that are highly digital and information-intensive, making it well-suited for AI augmentation or automation."
+    },
+    {
+      "code": 24314,
+      "title": "Digital marketing professional",
+      "score": 8.5,
+      "rationale": "Digital marketing professionals primarily perform knowledge-intensive, digital tasks such as campaign planning, data analysis, content creation, and strategy development, making their work highly exposed to AI automation."
+    },
+    {
+      "code": 24252,
+      "title": "Intellectual property examiner",
+      "score": 8.5,
+      "rationale": "The role involves extensive digital analysis, technical review, and information processing of patent and trademark applications, tasks well-suited to AI assistance but still requiring expert judgment."
+    },
+    {
+      "code": 24143,
+      "title": "Financial derivatives dealer",
+      "score": 8.5,
+      "rationale": "Financial derivatives dealers perform highly digital, knowledge-intensive tasks involving analysis, trading, and monitoring of financial instruments, all of which are feasible to augment or automate with AI."
+    },
+    {
+      "code": 13306,
+      "title": "ICT product design manager",
+      "score": 8.5,
+      "rationale": "ICT product design managers primarily engage in digital, knowledge-intensive tasks involving strategy, design, and coordination of technology products, making their work highly exposed to AI capabilities."
+    }
+  ],
+  "least": [
+    {
+      "code": 91131,
+      "title": "Office/Commercial/Industrial establishment indoor cleaner",
+      "score": 0.5,
+      "rationale": "The occupation involves entirely physical and manual cleaning tasks with minimal to no digital or cognitive components."
+    },
+    {
+      "code": 71220,
+      "title": "Floor/Wall tiler",
+      "score": 0.5,
+      "rationale": "The occupation involves primarily physical, manual tasks requiring on-site presence and manipulation of materials, with minimal digital or cognitive components."
+    },
+    {
+      "code": 71210,
+      "title": "Roofer",
+      "score": 0.5,
+      "rationale": "Roofers perform primarily physical and manual tasks requiring on-site presence and physical manipulation of materials, with minimal digital or cognitive components."
+    },
+    {
+      "code": 71191,
+      "title": "Scaffolder",
+      "score": 0.5,
+      "rationale": "The occupation involves primarily physical, manual outdoor work requiring presence and manipulation of scaffolding materials, with negligible digital or cognitive tasks."
+    },
+    {
+      "code": 71120,
+      "title": "Bricklayer/Blocklayer",
+      "score": 0.5,
+      "rationale": "Bricklayers perform primarily physical, manual tasks involving on-site construction and manipulation of materials, with minimal digital or cognitive components."
+    },
+    {
+      "code": 52410,
+      "title": "Fashion and related model",
+      "score": 0.5,
+      "rationale": "The occupation primarily involves physical presence, posing, and displaying clothing, with minimal digital or cognitive tasks suitable for AI automation."
+    },
+    {
+      "code": 83502,
+      "title": "Deckhand",
+      "score": 1.0,
+      "rationale": "Deckhands perform primarily physical and manual tasks on ships with minimal digital or cognitive components, resulting in very low AI exposure."
+    },
+    {
+      "code": 51411,
+      "title": "Hair stylist/Hairdresser",
+      "score": 1.0,
+      "rationale": "Hair stylists primarily perform manual, physical tasks with minimal digital or cognitive components, resulting in very low AI exposure."
+    },
+    {
+      "code": 83431,
+      "title": "Crane/Hoist operator (excluding port)",
+      "score": 1.0,
+      "rationale": "Crane/hoist operators primarily perform physical/manual tasks involving operating heavy machinery with minimal digital or cognitive components."
+    },
+    {
+      "code": 93332,
+      "title": "Railway/Road vehicle loader",
+      "score": 1.0,
+      "rationale": "The occupation involves primarily manual physical tasks of loading and unloading goods with minimal digital or cognitive components."
+    },
+    {
+      "code": 93337,
+      "title": "Lashing worker",
+      "score": 1.0,
+      "rationale": "Lashing workers perform primarily physical and manual tasks involving securing cargo on vessels with minimal digital or cognitive components."
+    },
+    {
+      "code": 96257,
+      "title": "Restroom attendant",
+      "score": 1.0,
+      "rationale": "The role is primarily manual and physical, involving cleaning and maintenance tasks with minimal digital or cognitive components."
+    },
+    {
+      "code": 83423,
+      "title": "Pile driver/drilling machine operator",
+      "score": 1.0,
+      "rationale": "The occupation involves primarily physical operation of heavy machinery with minimal digital or cognitive tasks, placing it near entirely manual work."
+    },
+    {
+      "code": 83421,
+      "title": "Excavating/Trench digging machine operator",
+      "score": 1.0,
+      "rationale": "The role involves primarily physical operation of heavy machinery with minimal cognitive or digital tasks, fitting the category of manual work."
+    },
+    {
+      "code": 96291,
+      "title": "Leaflet/Newspaper distributor/deliverer",
+      "score": 1.0,
+      "rationale": "The occupation involves entirely physical/manual tasks such as handing out and delivering newspapers with minimal to no digital or cognitive components."
+    },
+    {
+      "code": 96101,
+      "title": "General waste collection/recycling/material recovery worker",
+      "score": 1.0,
+      "rationale": "The occupation involves primarily physical and manual tasks such as collecting and loading waste, with minimal digital or cognitive components."
+    },
+    {
+      "code": 91220,
+      "title": "Motor vehicle cleaner/polisher",
+      "score": 1.0,
+      "rationale": "The occupation involves entirely physical/manual tasks such as washing and polishing vehicles with minimal to no digital or cognitive components."
+    },
+    {
+      "code": 93333,
+      "title": "Aircraft loader",
+      "score": 1.0,
+      "rationale": "Aircraft loaders perform primarily physical and manual tasks involving loading and unloading cargo with minimal digital or cognitive components."
+    },
+    {
+      "code": 91129,
+      "title": "Cleaner/Helper in hotel and related establishment n.e.c.",
+      "score": 1.0,
+      "rationale": "The occupation involves entirely physical and manual cleaning tasks with minimal to no digital or cognitive components."
+    },
+    {
+      "code": 96293,
+      "title": "Odd job person",
+      "score": 1.0,
+      "rationale": "The occupation involves primarily physical and manual tasks with minimal digital or cognitive components."
+    }
+  ]
+}

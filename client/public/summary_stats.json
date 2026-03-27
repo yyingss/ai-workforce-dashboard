@@ -1,0 +1,18 @@
+{
+  "total_occupations": 1001,
+  "total_employed": 2366500,
+  "weighted_avg_score": 4.76,
+  "score_distribution": {
+    "minimal_0_3": 344,
+    "low_3_5": 242,
+    "moderate_5_7": 202,
+    "high_7_9": 203,
+    "very_high_9_10": 10
+  },
+  "high_exposure_employment": 1234900,
+  "high_exposure_pct": 52.2,
+  "data_year": 2024,
+  "source_ssoc": "SSOC 2024 (SingStat)",
+  "source_employment": "Comprehensive Labour Force Survey 2024 (MOM)",
+  "methodology": "Anthropic AI Labor Market Impacts Framework"
+}
