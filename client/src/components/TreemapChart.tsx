@@ -240,16 +240,18 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
       rect.setAttribute("y", String(ly0));
       rect.setAttribute("width", String(lw));
       rect.setAttribute("height", String(lh));
-      rect.setAttribute("fill", `${color}cc`);
-      rect.setAttribute("stroke", "rgba(0,0,0,0.4)");
+      rect.setAttribute("fill", color);
+      rect.setAttribute("stroke", "rgba(0,0,0,0.45)");
       rect.setAttribute("stroke-width", "0.5");
       rect.setAttribute("rx", "1");
+      rect.setAttribute("opacity", "0.85");
 
       // Hover effect
       g.addEventListener("mouseenter", (e) => {
         rect.setAttribute("fill", color);
-        rect.setAttribute("stroke", "rgba(255,255,255,0.8)");
+        rect.setAttribute("stroke", "rgba(255,255,255,0.9)");
         rect.setAttribute("stroke-width", "1.5");
+        rect.setAttribute("opacity", "1");
         const svgRect = svgRef.current!.getBoundingClientRect();
         setTooltip({
           x: (e as MouseEvent).clientX - svgRect.left,
@@ -258,9 +260,10 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
         });
       });
       g.addEventListener("mouseleave", () => {
-        rect.setAttribute("fill", `${color}cc`);
-        rect.setAttribute("stroke", "rgba(0,0,0,0.4)");
+        rect.setAttribute("fill", color);
+        rect.setAttribute("stroke", "rgba(0,0,0,0.5)");
         rect.setAttribute("stroke-width", "0.5");
+        rect.setAttribute("opacity", "0.82");
         setTooltip(null);
       });
 
