@@ -13,6 +13,7 @@ const sections = [
   { id: "sectors", label: "Exposed Sectors" },
   { id: "demographics", label: "Demographics" },
   { id: "occupations", label: "Top Occupations" },
+  { id: "ai-force-multiplier", label: "AI as Force Multiplier" },
 ];
 
 export default function Header({ activeSection }: HeaderProps) {

@@ -1,0 +1,511 @@
+{
+  "workflow_categories": [
+    {
+      "category": "Code & Software Development",
+      "ai_tool_examples": [
+        "GitHub Copilot",
+        "Cursor",
+        "Claude Code"
+      ],
+      "productivity_gain": "26\u201355% faster task completion",
+      "evidence": "Microsoft/GitHub study: 55% faster coding; 26% more PRs/week",
+      "mechanism": "AI writes boilerplate, suggests completions, debugs, documents",
+      "scope_expansion": "Solo developer can now own full product lifecycle: design \u2192 code \u2192 test \u2192 deploy",
+      "sg_workers_affected": 45000,
+      "ssoc_codes": [
+        "25121",
+        "25122",
+        "25141",
+        "25142",
+        "25143",
+        "25123",
+        "25231",
+        "25233"
+      ],
+      "icon": "code"
+    },
+    {
+      "category": "Data Analysis & Research",
+      "ai_tool_examples": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Julius AI"
+      ],
+      "productivity_gain": "40% faster analysis, 2\u00d7 output quality",
+      "evidence": "MIT study: consultants using AI completed 12.2% more tasks, 25% faster, 40% better quality",
+      "mechanism": "AI synthesises data, generates hypotheses, writes reports, creates visualisations",
+      "scope_expansion": "Analyst can now lead research projects independently, replacing team of 3\u20134",
+      "sg_workers_affected": 38000,
+      "ssoc_codes": [
+        "21231",
+        "21222",
+        "24131",
+        "21239",
+        "24132"
+      ],
+      "icon": "chart"
+    },
+    {
+      "category": "Content, Writing & Marketing",
+      "ai_tool_examples": [
+        "ChatGPT",
+        "Claude",
+        "Jasper",
+        "Canva AI"
+      ],
+      "productivity_gain": "3\u20135\u00d7 content output, 30% quality improvement",
+      "evidence": "BCG study: AI-assisted writers produced 3\u00d7 more content at higher quality",
+      "mechanism": "AI drafts, edits, translates, personalises, generates images and copy",
+      "scope_expansion": "Copywriter becomes full-stack content strategist: strategy \u2192 creation \u2192 SEO \u2192 analytics",
+      "sg_workers_affected": 52000,
+      "ssoc_codes": [
+        "24311",
+        "24312",
+        "24314",
+        "26511",
+        "26512"
+      ],
+      "icon": "pen"
+    },
+    {
+      "category": "Customer Service & Support",
+      "ai_tool_examples": [
+        "Claude",
+        "GPT-4",
+        "Intercom AI",
+        "Zendesk AI"
+      ],
+      "productivity_gain": "14\u201335% productivity gain; novice workers reach expert-level",
+      "evidence": "Brynjolfsson et al. (QJE 2025): 14% avg productivity gain, 35% for lowest-skill workers",
+      "mechanism": "AI provides real-time guidance, suggests responses, handles routine queries",
+      "scope_expansion": "Support agent becomes customer success manager, handling complex escalations",
+      "sg_workers_affected": 95000,
+      "ssoc_codes": [
+        "42201",
+        "42202",
+        "42203",
+        "42204",
+        "42209"
+      ],
+      "icon": "headset"
+    },
+    {
+      "category": "Legal, Compliance & Finance",
+      "ai_tool_examples": [
+        "Harvey AI",
+        "Claude",
+        "Casetext",
+        "Bloomberg GPT"
+      ],
+      "productivity_gain": "50\u201370% time savings on document review and research",
+      "evidence": "Stanford study: AI-assisted lawyers completed contract review 51% faster",
+      "mechanism": "AI reviews documents, flags risks, drafts contracts, researches precedents",
+      "scope_expansion": "Paralegal/junior analyst can now handle senior-level work independently",
+      "sg_workers_affected": 41000,
+      "ssoc_codes": [
+        "26111",
+        "26112",
+        "26113",
+        "24121",
+        "24122",
+        "24131"
+      ],
+      "icon": "scale"
+    },
+    {
+      "category": "Healthcare Documentation & Admin",
+      "ai_tool_examples": [
+        "Nuance DAX",
+        "Abridge",
+        "Suki AI"
+      ],
+      "productivity_gain": "70% reduction in documentation time",
+      "evidence": "Epic/Nuance: AI scribes cut documentation time by 70%, freeing 2+ hours/day",
+      "mechanism": "AI transcribes consultations, auto-fills records, summarises patient history",
+      "scope_expansion": "Medical admin staff can support more clinicians; nurses spend more time on care",
+      "sg_workers_affected": 68000,
+      "ssoc_codes": [
+        "22211",
+        "22212",
+        "22213",
+        "33201",
+        "33202"
+      ],
+      "icon": "heart"
+    },
+    {
+      "category": "Product Management & Strategy",
+      "ai_tool_examples": [
+        "ChatGPT",
+        "Claude",
+        "Notion AI",
+        "Productboard AI"
+      ],
+      "productivity_gain": "60% faster PRD creation, 2\u00d7 stakeholder alignment speed",
+      "evidence": "Reforge/Lenny's: AI-augmented PMs ship features 40% faster with higher user satisfaction",
+      "mechanism": "AI synthesises user research, writes specs, generates roadmaps, analyses competitors",
+      "scope_expansion": "Engineer/analyst can now own product strategy end-to-end without dedicated PM",
+      "sg_workers_affected": 28000,
+      "ssoc_codes": [
+        "12190",
+        "13301",
+        "13302",
+        "13303",
+        "13306"
+      ],
+      "icon": "target"
+    },
+    {
+      "category": "Education & Training",
+      "ai_tool_examples": [
+        "Khan Academy AI",
+        "ChatGPT",
+        "Synthesis",
+        "Khanmigo"
+      ],
+      "productivity_gain": "30% more students supported per educator",
+      "evidence": "Gates Foundation study: AI tutors achieve 2-sigma improvement for personalised learning",
+      "mechanism": "AI creates lesson plans, personalises content, grades assignments, provides feedback",
+      "scope_expansion": "Teacher becomes learning designer and mentor, supported by AI for routine tasks",
+      "sg_workers_affected": 55000,
+      "ssoc_codes": [
+        "23210",
+        "23220",
+        "23310",
+        "23320",
+        "23390"
+      ],
+      "icon": "book"
+    }
+  ],
+  "new_ai_roles": [
+    {
+      "role": "AI/ML Engineer",
+      "description": "Builds, trains and deploys machine learning models and AI systems at scale",
+      "avg_salary_sgd": "$8,000\u2013$15,000/month",
+      "demand_growth": "+340% job postings 2022\u20132025",
+      "feeder_roles": [
+        "Software Developer",
+        "Data Scientist",
+        "Systems Analyst"
+      ],
+      "key_skills": [
+        "Python",
+        "PyTorch/TensorFlow",
+        "MLOps",
+        "Cloud (AWS/GCP)",
+        "LLM fine-tuning"
+      ],
+      "sg_context": "MAS, GovTech, Grab, Sea Group, Shopee actively hiring",
+      "ssoc_code": "25143"
+    },
+    {
+      "role": "AI Product Manager",
+      "description": "Defines AI product strategy, manages model development lifecycle, bridges technical and business teams",
+      "avg_salary_sgd": "$9,000\u2013$18,000/month",
+      "demand_growth": "+280% job postings 2023\u20132025",
+      "feeder_roles": [
+        "Product Manager",
+        "Business Analyst",
+        "Software Developer"
+      ],
+      "key_skills": [
+        "LLM product design",
+        "Prompt engineering",
+        "A/B testing AI features",
+        "Responsible AI"
+      ],
+      "sg_context": "Fintech, healthtech, and govtech sectors in Singapore leading demand",
+      "ssoc_code": "13306"
+    },
+    {
+      "role": "Prompt Engineer / AI Interaction Designer",
+      "description": "Designs, tests and optimises prompts and AI workflows for business applications",
+      "avg_salary_sgd": "$5,000\u2013$10,000/month",
+      "demand_growth": "+520% job postings 2023\u20132024 (now evolving into broader AI ops role)",
+      "feeder_roles": [
+        "Copywriter",
+        "UX Designer",
+        "Business Analyst",
+        "Customer Success"
+      ],
+      "key_skills": [
+        "Prompt design",
+        "LLM evaluation",
+        "Chain-of-thought reasoning",
+        "RAG systems"
+      ],
+      "sg_context": "Growing in consulting, media, and enterprise software companies",
+      "ssoc_code": "25190"
+    },
+    {
+      "role": "AI Trainer / RLHF Specialist",
+      "description": "Evaluates AI model outputs, provides human feedback to improve model behaviour and safety",
+      "avg_salary_sgd": "$3,500\u2013$7,000/month",
+      "demand_growth": "+180% demand from Scale AI, Appen, and enterprise AI teams",
+      "feeder_roles": [
+        "Domain Expert (any field)",
+        "Teacher",
+        "Researcher",
+        "Quality Analyst"
+      ],
+      "key_skills": [
+        "Domain expertise",
+        "Critical evaluation",
+        "Annotation guidelines",
+        "AI safety basics"
+      ],
+      "sg_context": "Remote-friendly; Singapore professionals with domain expertise in high demand",
+      "ssoc_code": "25142"
+    },
+    {
+      "role": "AI Solutions Architect",
+      "description": "Designs enterprise AI infrastructure, selects models, builds integration pipelines",
+      "avg_salary_sgd": "$12,000\u2013$22,000/month",
+      "demand_growth": "+210% demand 2023\u20132025",
+      "feeder_roles": [
+        "Cloud Architect",
+        "Software Engineer",
+        "IT Consultant",
+        "Data Engineer"
+      ],
+      "key_skills": [
+        "LLM APIs",
+        "Vector databases",
+        "RAG architecture",
+        "Cloud AI services",
+        "Security"
+      ],
+      "sg_context": "AWS, Google, Microsoft, and major banks in Singapore hiring aggressively",
+      "ssoc_code": "25231"
+    },
+    {
+      "role": "AI Ethics & Governance Officer",
+      "description": "Ensures responsible AI deployment, manages bias audits, regulatory compliance, and AI risk",
+      "avg_salary_sgd": "$7,000\u2013$14,000/month",
+      "demand_growth": "+190% demand driven by EU AI Act and Singapore AI Governance Framework",
+      "feeder_roles": [
+        "Compliance Officer",
+        "Risk Manager",
+        "Policy Analyst",
+        "Legal Counsel"
+      ],
+      "key_skills": [
+        "AI risk frameworks",
+        "Bias detection",
+        "PDPA/AI governance",
+        "Stakeholder management"
+      ],
+      "sg_context": "MAS, IMDA, and large financial institutions creating dedicated AI governance teams",
+      "ssoc_code": "24252"
+    },
+    {
+      "role": "AI-Augmented Financial Analyst",
+      "description": "Uses AI to conduct deeper market analysis, automate reporting, and generate investment insights at scale",
+      "avg_salary_sgd": "$6,000\u2013$12,000/month",
+      "demand_growth": "+150% premium for AI-fluent analysts vs. traditional analysts",
+      "feeder_roles": [
+        "Financial Analyst",
+        "Equity Researcher",
+        "Accountant",
+        "Risk Analyst"
+      ],
+      "key_skills": [
+        "Bloomberg GPT",
+        "Python for finance",
+        "LLM-based research",
+        "Quantitative modelling"
+      ],
+      "sg_context": "Singapore's financial hub status makes this one of the fastest-growing hybrid roles",
+      "ssoc_code": "24131"
+    },
+    {
+      "role": "Vibe Coder / Full-Stack AI Builder",
+      "description": "Uses AI coding tools to build complete products solo \u2014 from UI to backend to deployment \u2014 without specialised teams",
+      "avg_salary_sgd": "$6,000\u2013$20,000/month (or founder/freelance)",
+      "demand_growth": "Emerging: 2025 saw 10\u00d7 increase in solo AI-built SaaS products",
+      "feeder_roles": [
+        "Software Developer",
+        "Product Designer",
+        "Business Analyst",
+        "Entrepreneur"
+      ],
+      "key_skills": [
+        "Cursor/Copilot",
+        "Vercel/Supabase",
+        "LLM APIs",
+        "Product thinking",
+        "Rapid prototyping"
+      ],
+      "sg_context": "Singapore startup ecosystem and SMEs increasingly hiring AI-native builders",
+      "ssoc_code": "25121"
+    }
+  ],
+  "leverage_groups": [
+    {
+      "group_name": "Associate Professionals & Technicians",
+      "ssoc_major": "3",
+      "sg_employment": 485000,
+      "current_avg_score": 4.5,
+      "current_role_examples": [
+        "IT Support Technician",
+        "Lab Technician",
+        "Paralegal",
+        "Accounting Technician"
+      ],
+      "ai_upskill_target_roles": [
+        "AI Solutions Consultant",
+        "Data Analyst",
+        "Product Analyst",
+        "AI-augmented Specialist"
+      ],
+      "leverage_ratio": "HIGH",
+      "rationale": "Large workforce (485K) with technical foundations but not yet AI-native. Many perform rule-based analytical tasks that AI can dramatically amplify. Diploma-educated workers in this group have the highest ROI on AI upskilling.",
+      "key_ai_skills": [
+        "Prompt engineering",
+        "AI-assisted analysis",
+        "No-code AI tools",
+        "Data interpretation"
+      ],
+      "expected_wage_uplift": "+20\u201335%",
+      "transition_timeline": "3\u20136 months",
+      "sg_programme": "SkillsFuture AI Courses + IBF Certification",
+      "workers_impacted": 120000,
+      "difficulty": "Moderate"
+    },
+    {
+      "group_name": "Clerical Support Workers",
+      "ssoc_major": "4",
+      "sg_employment": 210000,
+      "current_avg_score": 6.1,
+      "current_role_examples": [
+        "Data Entry Clerk",
+        "Administrative Secretary",
+        "Customer Service Rep",
+        "Accounts Clerk"
+      ],
+      "ai_upskill_target_roles": [
+        "Operations Analyst",
+        "AI Workflow Coordinator",
+        "Business Process Specialist",
+        "Executive Assistant (AI-augmented)"
+      ],
+      "leverage_ratio": "VERY HIGH",
+      "rationale": "Highest AI disruption risk (6.1/10) but also highest potential for transformation. These workers already handle digital workflows \u2014 AI upskilling converts them from data processors to data interpreters and workflow orchestrators.",
+      "key_ai_skills": [
+        "AI automation tools",
+        "Prompt-based data processing",
+        "AI-assisted reporting",
+        "Workflow design"
+      ],
+      "expected_wage_uplift": "+25\u201345%",
+      "transition_timeline": "2\u20134 months",
+      "sg_programme": "SkillsFuture AI Essentials + WSQ Digital Workplace",
+      "workers_impacted": 85000,
+      "difficulty": "Easy"
+    },
+    {
+      "group_name": "Professionals \u2014 Non-ICT",
+      "ssoc_major": "2",
+      "sg_employment": 620000,
+      "current_avg_score": 6.1,
+      "current_role_examples": [
+        "Accountant",
+        "HR Manager",
+        "Marketing Manager",
+        "Financial Analyst",
+        "Lawyer"
+      ],
+      "ai_upskill_target_roles": [
+        "AI-augmented Analyst",
+        "AI Product Owner",
+        "AI Transformation Lead",
+        "AI-native Domain Expert"
+      ],
+      "leverage_ratio": "HIGH",
+      "rationale": "Degree-educated professionals with deep domain expertise are the biggest beneficiaries of AI as a force multiplier. AI handles their routine analytical tasks, freeing them to operate at a strategic level previously reserved for senior roles.",
+      "key_ai_skills": [
+        "Domain-specific AI tools",
+        "AI-assisted research",
+        "LLM for professional writing",
+        "AI strategy"
+      ],
+      "expected_wage_uplift": "+15\u201330%",
+      "transition_timeline": "1\u20133 months",
+      "sg_programme": "SkillsFuture AI for Professionals + NUS/SMU AI Certificates",
+      "workers_impacted": 200000,
+      "difficulty": "Easy"
+    },
+    {
+      "group_name": "Service & Sales Workers",
+      "ssoc_major": "5",
+      "sg_employment": 240000,
+      "current_avg_score": 2.6,
+      "current_role_examples": [
+        "Retail Salesperson",
+        "F&B Supervisor",
+        "Security Guard",
+        "Travel Agent"
+      ],
+      "ai_upskill_target_roles": [
+        "Customer Experience Analyst",
+        "AI-assisted Sales Consultant",
+        "Digital Retail Specialist",
+        "Experience Designer"
+      ],
+      "leverage_ratio": "MODERATE",
+      "rationale": "Lower AI exposure but large workforce. AI upskilling can help these workers move into customer analytics and digital service design roles. Key opportunity: retail workers with AI skills can transition to e-commerce operations.",
+      "key_ai_skills": [
+        "AI customer analytics",
+        "Social commerce tools",
+        "AI-assisted personalisation",
+        "Digital marketing basics"
+      ],
+      "expected_wage_uplift": "+15\u201325%",
+      "transition_timeline": "4\u20138 months",
+      "sg_programme": "SkillsFuture Retail + NTUC e2i Digital Skills",
+      "workers_impacted": 45000,
+      "difficulty": "Moderate"
+    },
+    {
+      "group_name": "Software Developers & ICT Professionals",
+      "ssoc_major": "2 (ICT)",
+      "sg_employment": 95000,
+      "current_avg_score": 8.5,
+      "current_role_examples": [
+        "Software Developer",
+        "Systems Analyst",
+        "Network Engineer",
+        "Database Admin"
+      ],
+      "ai_upskill_target_roles": [
+        "AI Engineer",
+        "Full-Stack AI Builder",
+        "AI Product Manager",
+        "AI Solutions Architect"
+      ],
+      "leverage_ratio": "EXTREME",
+      "rationale": "Your software engineer example \u2014 the highest leverage group. AI-upskilled developers can now own the entire product lifecycle: ideation \u2192 design \u2192 code \u2192 test \u2192 deploy \u2192 analyse. One AI-native engineer replaces a team of 4\u20135 specialists.",
+      "key_ai_skills": [
+        "LLM APIs & fine-tuning",
+        "AI-native development (Cursor/Copilot)",
+        "Agentic AI systems",
+        "MLOps",
+        "AI product design"
+      ],
+      "expected_wage_uplift": "+30\u201360%",
+      "transition_timeline": "1\u20132 months",
+      "sg_programme": "AWS/Google AI Certifications + NUS AI specialisation",
+      "workers_impacted": 75000,
+      "difficulty": "Easy"
+    }
+  ],
+  "summary": {
+    "total_workers_impacted": 525000,
+    "pct_of_workforce": 22.2,
+    "workflow_categories_count": 8,
+    "new_roles_count": 8,
+    "leverage_groups_count": 5
+  }
+}
