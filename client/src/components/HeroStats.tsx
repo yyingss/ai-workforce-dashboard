@@ -106,30 +106,24 @@ export default function HeroStats({ stats }: HeroStatsProps) {
       <div className="container">
         {/* Section header */}
         <div className="mb-8">
-          <div className="flex items-center gap-2 mb-3">
-            <div className="h-px flex-1 bg-white/8" />
-            <span className="text-xs font-mono text-muted-foreground uppercase tracking-widest px-2">
-              Research Overview
-            </span>
-            <div className="h-px flex-1 bg-white/8" />
-          </div>
-          <h1 className="text-3xl md:text-4xl font-bold text-foreground leading-tight">
-            AI Impact on Singapore's Workforce
-          </h1>
-          <p className="mt-3 text-muted-foreground max-w-3xl text-sm leading-relaxed">
-            A comprehensive analysis of AI exposure across all{" "}
-            <span className="text-foreground font-medium">1,001 SSOC 2024 occupations</span>, scored
-            against the{" "}
+          <p className="text-xs uppercase tracking-[0.2em] text-white/30 mb-2 font-mono">Exposure Study · Overview</p>
+          <h2
+            className="text-2xl md:text-3xl font-bold text-white mb-3"
+            style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
+          >
+            Singapore AI Exposure — Key Metrics
+          </h2>
+          <p className="text-white/50 max-w-2xl text-sm leading-relaxed">
+            Employment-weighted AI exposure across all 1,001 SSOC 2024 occupations, scored against the{" "}
             <a
               href="https://www.anthropic.com/research/labor-market-impacts"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-primary hover:underline"
+              className="text-teal-400 hover:underline"
             >
               Anthropic Labor Market Impacts Framework
             </a>
-            . Rectangle size is proportional to total employment; colour reflects AI exposure — green
-            for minimal, red for very high.
+            . Score distribution shows how occupations cluster across five exposure bands.
           </p>
         </div>
 

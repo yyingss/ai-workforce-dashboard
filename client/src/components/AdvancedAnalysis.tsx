@@ -622,27 +622,17 @@ export default function AdvancedAnalysis() {
     <section id="advanced-analysis" className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       {/* Section header */}
       <div className="mb-8">
-        <div className="flex items-center gap-3 mb-2">
-          <div className="h-px flex-1 bg-gradient-to-r from-transparent via-teal-500/50 to-transparent" />
-          <span className="text-xs font-mono text-teal-400 tracking-widest uppercase">Multi-Framework Analysis</span>
-          <div className="h-px flex-1 bg-gradient-to-r from-transparent via-teal-500/50 to-transparent" />
-        </div>
-        <h2 className="text-2xl sm:text-3xl font-bold text-white text-center">
-          Three Lenses on AI's Impact
+        <p className="text-xs uppercase tracking-[0.2em] text-white/30 mb-2 font-mono">Multi-Framework Analysis</p>
+        <h2
+          className="text-2xl md:text-3xl font-bold text-white mb-3"
+          style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
+        >
+          Three Independent Lenses on AI's Impact
         </h2>
-        <p className="text-slate-400 text-center mt-2 max-w-2xl mx-auto text-sm">
-          Cross-referencing Singapore's SSOC occupations against three independent research frameworks — OECD, McKinsey, and BCG/Harvard — to
-          triangulate a comprehensive view of AI's workforce impact.
+        <p className="text-white/50 max-w-2xl text-sm leading-relaxed">
+          Singapore's SSOC occupations cross-referenced against OECD, McKinsey MGI, and BCG/Harvard frameworks —
+          triangulating displacement risk, automation timelines, and task-level AI suitability into a single coherent picture.
         </p>
-      </div>
-
-      {/* Source badges */}
-      <div className="flex flex-wrap justify-center gap-2 mb-8">
-        {data.metadata.sources.map((s) => (
-          <span key={s} className="text-xs text-slate-500 bg-slate-800/50 border border-white/5 px-3 py-1 rounded-full">
-            {s}
-          </span>
-        ))}
       </div>
 
       {/* Tab bar */}

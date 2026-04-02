@@ -19,6 +19,7 @@ import Methodology from "@/components/Methodology";
 import PolicyGap from "@/components/PolicyGap";
 import Footer from "@/components/Footer";
 import CategoryBanner from "@/components/CategoryBanner";
+import HeroLanding from "@/components/HeroLanding";
 
 const SECTIONS = ["ai-force-multiplier", "advanced-analysis", "workforce-transformation", "overview", "treemap", "sectors", "demographics", "occupations", "policy-gap", "methodology"];
 
@@ -80,6 +81,8 @@ export default function Home() {
       <Header activeSection={activeSection} />
 
       <main>
+        <HeroLanding />
+
         {/* ── RESEARCH INSIGHT ───────────────────────────────── */}
         <CategoryBanner
           label="Research Insight"
