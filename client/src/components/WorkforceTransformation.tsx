@@ -756,8 +756,36 @@ export default function WorkforceTransformation() {
           {activePanel === "pathways" && <ProgressionPathwaysPanel pathways={data.progression_pathways} />}
         </div>
 
+        {/* Singapore Programmes Banner */}
+        <div className="mt-8 p-5 rounded-2xl border border-violet-500/20 bg-violet-950/20">
+          <div className="text-[10px] font-mono text-violet-400 uppercase tracking-wider mb-3">Singapore Government Support Programmes</div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {[
+              { name: "Mentorship Support Grant (MSG)", provider: "Enterprise Singapore", quantum: "Up to 90% funding, S$30K cap", detail: "6-month AI integration, process optimisation & workforce transformation projects for SMEs", url: "https://www.enterprisesg.gov.sg" },
+              { name: "SP Centre of Innovation (COI)", provider: "Singapore Polytechnic", quantum: "Technology adoption support", detail: "Hands-on AI/automation capability building for SMEs; co-develops workforce solutions with industry", url: "https://www.sp.edu.sg/coi" },
+              { name: "NYP AI Ignitor Programme", provider: "Nanyang Polytechnic", quantum: "Up to 90% grant support", detail: "AI adoption roadmap + use case development for SMEs; pairs NYP AI expertise with company needs", url: "https://www.nyp.edu.sg" },
+              { name: "ASME-ITE SME@AiTE", provider: "ASME & ITE", quantum: "Free resources & workshops", detail: "AI literacy and hands-on workshops for SME owners and ITE graduates entering the workforce", url: "https://www.asme.org.sg" },
+              { name: "SkillsFuture Enterprise Credit (SFEC)", provider: "SkillsFuture Singapore", quantum: "S$10,000 one-off credit", detail: "Covers Job Redesign Initiatives and Skills Framework courses; for all Singapore-registered employers", url: "https://www.skillsfuture.gov.sg/sfec" },
+              { name: "Job Redesign Grant (JRG)", provider: "MOM / WSG", quantum: "Up to S$150,000", detail: "Supports businesses redesigning jobs to integrate AI tools; requires NTUC CTC wage requirements", url: "https://www.wsg.gov.sg" },
+            ].map((prog) => (
+              <a key={prog.name} href={prog.url} target="_blank" rel="noopener noreferrer"
+                className="block p-3 rounded-xl border border-white/8 bg-white/[0.02] hover:border-violet-500/30 hover:bg-violet-950/20 transition-all group">
+                <div className="flex items-start justify-between gap-2 mb-1.5">
+                  <p className="text-xs font-semibold text-white/90 leading-snug group-hover:text-violet-300 transition-colors">{prog.name}</p>
+                  <span className="text-violet-400 opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0">
+                    <svg className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                  </span>
+                </div>
+                <p className="text-[10px] text-white/40 mb-1.5">{prog.provider}</p>
+                <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-1.5 py-0.5 rounded border border-emerald-500/20">{prog.quantum}</span>
+                <p className="text-[10px] text-white/40 mt-1.5 leading-relaxed">{prog.detail}</p>
+              </a>
+            ))}
+          </div>
+        </div>
+
         {/* Deloitte 4Rs framework note */}
-        <div className="mt-8 p-4 rounded-2xl border border-white/8 bg-white/[0.02]">
+        <div className="mt-4 p-4 rounded-2xl border border-white/8 bg-white/[0.02]">
           <div className="text-[10px] font-mono text-white/30 uppercase tracking-wider mb-2">Deloitte "4 Rs" Job Redesign Framework</div>
           <div className="flex gap-6 flex-wrap">
             {[

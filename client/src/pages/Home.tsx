@@ -1,40 +1,64 @@
 /**
- * Home — AI Workforce Impact Dashboard
- * Dark Intelligence Dashboard: Aptos / Plus Jakarta Sans + JetBrains Mono
- * Charcoal background, teal→amber→crimson exposure spectrum
+ * Home — AI Workforce Impact Study
+ * Restructured with narrative-driven architecture:
+ * 1. Executive Summary
+ * 2. Six Questions (Investment, AI-Native, Future of Work, Best Practices, Skills Gap, Policy)
+ * 3. Deep Dive Data (Force Multiplier, Multi-Framework, Transformation, Exposure Study)
+ * 4. Appendix (Policy Gap Analysis, Methodology)
  */
 
 import { useEffect, useState } from "react";
 import { useDashboardData } from "@/hooks/useData";
 import Header from "@/components/Header";
+import ExecutiveSummary from "@/components/ExecutiveSummary";
+import InvestmentMap from "@/components/InvestmentMap";
+import AINativeCompanies from "@/components/AINativeCompanies";
+import ChangeWork from "@/components/ChangeWork";
+import BestPractices from "@/components/BestPractices";
+import SkillsGap from "@/components/SkillsGap";
+import PolicyRecommendations from "@/components/PolicyRecommendations";
+import SectionDivider from "@/components/SectionDivider";
+import AIForceMultiplier from "@/components/AIForceMultiplier";
+import AdvancedAnalysis from "@/components/AdvancedAnalysis";
+import WorkforceTransformation from "@/components/WorkforceTransformation";
 import HeroStats from "@/components/HeroStats";
 import TreemapChart from "@/components/TreemapChart";
 import SectorsChart from "@/components/SectorsChart";
 import DemographicsSection from "@/components/DemographicsSection";
 import TopOccupations from "@/components/TopOccupations";
-import AIForceMultiplier from "@/components/AIForceMultiplier";
-import WorkforceTransformation from "@/components/WorkforceTransformation";
-import AdvancedAnalysis from "@/components/AdvancedAnalysis";
-import Methodology from "@/components/Methodology";
 import PolicyGap from "@/components/PolicyGap";
+import Methodology from "@/components/Methodology";
 import Footer from "@/components/Footer";
-import CategoryBanner from "@/components/CategoryBanner";
-import HeroLanding from "@/components/HeroLanding";
 
-const SECTIONS = ["ai-force-multiplier", "advanced-analysis", "workforce-transformation", "overview", "treemap", "sectors", "demographics", "occupations", "policy-gap", "methodology"];
+const ALL_SECTIONS = [
+  "executive-summary",
+  "invest",
+  "ai-native",
+  "change-work",
+  "best-practices",
+  "skills-gap",
+  "policy",
+  "ai-force-multiplier",
+  "advanced-analysis",
+  "workforce-transformation",
+  "overview",
+  "treemap",
+  "sectors",
+  "demographics",
+  "occupations",
+  "policy-gap",
+  "methodology",
+];
 
 export default function Home() {
   const { data, loading, error } = useDashboardData();
-  const [activeSection, setActiveSection] = useState("ai-force-multiplier");
-  useEffect(() => {
-    if (!data) return;
+  const [activeSection, setActiveSection] = useState("executive-summary");
 
-    // Use scroll position to determine which section is currently in view.
-    // We pick the section whose top edge is closest to (but not past) 25% down the viewport.
+  useEffect(() => {
     const handleScroll = () => {
-      const offset = window.innerHeight * 0.25 + 56; // 56px = header height
-      let current = SECTIONS[0];
-      for (const id of SECTIONS) {
+      const offset = window.innerHeight * 0.25 + 56;
+      let current = ALL_SECTIONS[0];
+      for (const id of ALL_SECTIONS) {
         const el = document.getElementById(id);
         if (el) {
           const rect = el.getBoundingClientRect();
@@ -47,19 +71,16 @@ export default function Home() {
     };
 
     window.addEventListener("scroll", handleScroll, { passive: true });
-    handleScroll(); // run once on mount
-
+    handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
-  }, [data]);
+  }, []);
 
   if (loading) {
     return (
       <div className="min-h-screen bg-background flex items-center justify-center">
         <div className="text-center">
           <div className="w-12 h-12 rounded-full border-2 border-primary border-t-transparent animate-spin mx-auto mb-4" />
-          <div className="text-sm text-muted-foreground font-mono">
-            Loading 1,001 occupations…
-          </div>
+          <div className="text-sm text-muted-foreground font-mono">Loading study data…</div>
         </div>
       </div>
     );
@@ -81,36 +102,54 @@ export default function Home() {
       <Header activeSection={activeSection} />
 
       <main>
-        <HeroLanding />
+        {/* ═══════════════════════════════════════════════════════
+            STUDY NARRATIVE — Executive Summary + Six Questions
+            ═══════════════════════════════════════════════════════ */}
 
-        {/* ── RESEARCH INSIGHT ───────────────────────────────── */}
-        <CategoryBanner
-          label="Research Insight"
-          color="amber"
-          description="How AI augments workflows, creates new roles, and enables workers to dramatically expand their scope with targeted upskilling."
+        <ExecutiveSummary />
+
+        <InvestmentMap />
+
+        <AINativeCompanies />
+
+        <ChangeWork />
+
+        <BestPractices />
+
+        <SkillsGap />
+
+        <PolicyRecommendations />
+
+        {/* ═══════════════════════════════════════════════════════
+            DEEP DIVE DATA — Detailed Analysis & Exposure Study
+            ═══════════════════════════════════════════════════════ */}
+
+        <SectionDivider
+          label="Deep Dive Data"
+          description="Granular analysis across 1,001 occupations — AI augmentation, multi-framework scoring, and demographic breakdowns"
+          color="teal"
         />
+
         <AIForceMultiplier />
         <AdvancedAnalysis />
-
-        {/* ── WORKFORCE TRANSFORMATION ───────────────────────── */}
-        <CategoryBanner
-          label="Workforce Transformation"
-          color="violet"
-          description="Emerging AI-complementary roles, job redesign blueprints, and structured progression pathways for 691K Singapore workers."
-        />
         <WorkforceTransformation />
 
-        {/* ── EXPOSURE STUDY ─────────────────────────────────── */}
-        <CategoryBanner
-          label="Exposure Study"
-          color="teal"
-          description="AI exposure scores across 1,001 SSOC occupations, employment distribution, and demographic breakdowns."
-        />
         <HeroStats stats={data.summary} />
         <TreemapChart nodes={data.treemap} />
         <SectorsChart groupExposure={data.demographics.group_exposure} />
         <DemographicsSection data={data.demographics} />
         <TopOccupations top={data.topExposed.top} least={data.topExposed.least} />
+
+        {/* ═══════════════════════════════════════════════════════
+            APPENDIX — Policy Gap Analysis & Methodology
+            ═══════════════════════════════════════════════════════ */}
+
+        <SectionDivider
+          label="Appendix"
+          description="Policy gap analysis by occupation group and scoring methodology"
+          color="violet"
+        />
+
         <PolicyGap />
         <Methodology />
       </main>

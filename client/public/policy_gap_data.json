@@ -7,7 +7,12 @@
       "NTUC Company Training Committee Grant",
       "AI Singapore AIAP Programme",
       "IMDA TeSA Mid-Career Advance",
-      "BCA Academy / EDB / NEA Sector Programmes"
+      "BCA Academy / EDB / NEA Sector Programmes",
+      "SP Centre of Innovation (COI) \u2014 Enterprise Singapore",
+      "NYP AI Ignitor Programme \u2014 Nanyang Polytechnic",
+      "ASME-ITE SME@AiTE AI Centre of Excellence",
+      "Mentorship Support Grant (MSG) \u2014 SSG / NUS SCALE",
+      "SkillsFuture Enterprise Credit (SFEC) \u2014 Enterprise Singapore"
     ],
     "note": "Coverage scores reflect AI-specific upskilling coverage, not general training availability. A score of 100 would mean every worker in the group has access to a structured AI upskilling pathway aligned to their automation risk.",
     "total_critical_gap_workers": 575000,
@@ -48,6 +53,39 @@
           "ai_focus": false,
           "url": "https://www.ibf.org.sg",
           "notes": "Only covers financial services managers; no equivalent for other sectors"
+        },
+        {
+          "name": "Mentorship Support Grant (MSG)",
+          "provider": "SkillsFuture Singapore (SSG) / NUS SCALE",
+          "type": "Workforce Transformation",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://scale.nus.edu.sg/programmes/lifelonglearning/mentorshipsupportgrant",
+          "notes": "Up to 90% funding for SMEs (capped S$30K per 6-month project). Covers AI-integration, Industry 4.0, process optimisation, and product development with mandatory mentorship/coaching component.",
+          "quantum": "Up to 90% (SMEs) / 70% (non-SMEs), capped at S$30,000 per project",
+          "target": "Government agencies, SMEs, and non-SMEs registered in Singapore"
+        },
+        {
+          "name": "SkillsFuture Enterprise Credit (SFEC)",
+          "provider": "Enterprise Singapore",
+          "type": "Enterprise & Workforce Transformation",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://www.enterprisesg.gov.sg/financial-support/skillsfuture-enterprise-credit",
+          "notes": "One-off S$10,000 credit covering up to 90% of out-of-pocket costs. Funds Job Redesign Initiatives, Skills Framework-aligned AI courses, Career Conversion Programmes, and EDG/PSG.",
+          "quantum": "S$10,000 one-off credit (up to 90% of qualifying costs)",
+          "target": "Eligible employers in Singapore"
+        },
+        {
+          "name": "SP Centre of Innovation (COI)",
+          "provider": "Singapore Polytechnic / Enterprise Singapore",
+          "type": "Technology Adoption",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.enterprisesg.gov.sg/grow-your-business/innovate-with-us/innovation-capabilities/centres-of-innovation",
+          "notes": "Up to 400% tax deduction on qualifying innovation projects (capped S$400K/yr). Covers AI adoption, data science, 5G & AIoT through SP's specialist centres.",
+          "quantum": "400% tax deduction on up to S$400K qualifying expenditure/yr",
+          "target": "SMEs"
         }
       ],
       "gaps": [
@@ -64,7 +102,7 @@
           "description": "No Singapore-specific programme equivalent to MIT Sloan's AI for Leaders or Wharton's AI for Business \u2014 leaving senior managers without peer-benchmarked AI strategy frameworks."
         }
       ],
-      "coverage_score": 45,
+      "coverage_score": 60,
       "urgency": "Medium"
     },
     "Professionals": {
@@ -110,6 +148,50 @@
           "ai_focus": false,
           "url": "https://www.skillsfuture.gov.sg",
           "notes": "Provides 90% subsidy for Singaporeans 40+; funding mechanism only, not a structured programme"
+        },
+        {
+          "name": "SP Centre of Innovation (COI)",
+          "provider": "Singapore Polytechnic / Enterprise Singapore",
+          "type": "Technology Adoption",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.enterprisesg.gov.sg/grow-your-business/innovate-with-us/innovation-capabilities/centres-of-innovation",
+          "notes": "Up to 400% tax deduction on qualifying innovation projects (capped S$400K/yr). Covers AI adoption, data science, 5G & AIoT through SP's specialist centres.",
+          "quantum": "400% tax deduction on up to S$400K qualifying expenditure/yr",
+          "target": "SMEs"
+        },
+        {
+          "name": "NYP AI Ignitor Programme",
+          "provider": "Nanyang Polytechnic",
+          "type": "AI Adoption",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://www.nyp.edu.sg/industry/capabilities/specialist-centres/microsoft-centre-applied-ai-c4ai/ai-ignitor-programme",
+          "notes": "90% grant support for AI roadmap workshop + use case development. Covers data strategy integration and human-centred AI adoption planning.",
+          "quantum": "90% grant support for project development",
+          "target": "ACRA-registered businesses with \u226530% local shareholding"
+        },
+        {
+          "name": "Mentorship Support Grant (MSG)",
+          "provider": "SkillsFuture Singapore (SSG) / NUS SCALE",
+          "type": "Workforce Transformation",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://scale.nus.edu.sg/programmes/lifelonglearning/mentorshipsupportgrant",
+          "notes": "Up to 90% funding for SMEs (capped S$30K per 6-month project). Covers AI-integration, Industry 4.0, process optimisation, and product development with mandatory mentorship/coaching component.",
+          "quantum": "Up to 90% (SMEs) / 70% (non-SMEs), capped at S$30,000 per project",
+          "target": "Government agencies, SMEs, and non-SMEs registered in Singapore"
+        },
+        {
+          "name": "SkillsFuture Enterprise Credit (SFEC)",
+          "provider": "Enterprise Singapore",
+          "type": "Enterprise & Workforce Transformation",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://www.enterprisesg.gov.sg/financial-support/skillsfuture-enterprise-credit",
+          "notes": "One-off S$10,000 credit covering up to 90% of out-of-pocket costs. Funds Job Redesign Initiatives, Skills Framework-aligned AI courses, Career Conversion Programmes, and EDG/PSG.",
+          "quantum": "S$10,000 one-off credit (up to 90% of qualifying costs)",
+          "target": "Eligible employers in Singapore"
         }
       ],
       "gaps": [
@@ -132,7 +214,7 @@
           "description": "Civil, mechanical, and electrical engineers using generative design tools have no accredited AI upskilling pathway. IES and PEB have not yet integrated AI competency standards."
         }
       ],
-      "coverage_score": 38,
+      "coverage_score": 58,
       "urgency": "High"
     },
     "Technicians and Associate Professionals": {
@@ -160,6 +242,50 @@
           "ai_focus": false,
           "url": "https://www.wsg.gov.sg",
           "notes": "Sector-specific CCPs exist for some technician roles but AI integration is minimal"
+        },
+        {
+          "name": "SP Centre of Innovation (COI)",
+          "provider": "Singapore Polytechnic / Enterprise Singapore",
+          "type": "Technology Adoption",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.enterprisesg.gov.sg/grow-your-business/innovate-with-us/innovation-capabilities/centres-of-innovation",
+          "notes": "Up to 400% tax deduction on qualifying innovation projects (capped S$400K/yr). Covers AI adoption, data science, 5G & AIoT through SP's specialist centres.",
+          "quantum": "400% tax deduction on up to S$400K qualifying expenditure/yr",
+          "target": "SMEs"
+        },
+        {
+          "name": "NYP AI Ignitor Programme",
+          "provider": "Nanyang Polytechnic",
+          "type": "AI Adoption",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://www.nyp.edu.sg/industry/capabilities/specialist-centres/microsoft-centre-applied-ai-c4ai/ai-ignitor-programme",
+          "notes": "90% grant support for AI roadmap workshop + use case development. Covers data strategy integration and human-centred AI adoption planning.",
+          "quantum": "90% grant support for project development",
+          "target": "ACRA-registered businesses with \u226530% local shareholding"
+        },
+        {
+          "name": "Mentorship Support Grant (MSG)",
+          "provider": "SkillsFuture Singapore (SSG) / NUS SCALE",
+          "type": "Workforce Transformation",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://scale.nus.edu.sg/programmes/lifelonglearning/mentorshipsupportgrant",
+          "notes": "Up to 90% funding for SMEs (capped S$30K per 6-month project). Covers AI-integration, Industry 4.0, process optimisation, and product development with mandatory mentorship/coaching component.",
+          "quantum": "Up to 90% (SMEs) / 70% (non-SMEs), capped at S$30,000 per project",
+          "target": "Government agencies, SMEs, and non-SMEs registered in Singapore"
+        },
+        {
+          "name": "SkillsFuture Enterprise Credit (SFEC)",
+          "provider": "Enterprise Singapore",
+          "type": "Enterprise & Workforce Transformation",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://www.enterprisesg.gov.sg/financial-support/skillsfuture-enterprise-credit",
+          "notes": "One-off S$10,000 credit covering up to 90% of out-of-pocket costs. Funds Job Redesign Initiatives, Skills Framework-aligned AI courses, Career Conversion Programmes, and EDG/PSG.",
+          "quantum": "S$10,000 one-off credit (up to 90% of qualifying costs)",
+          "target": "Eligible employers in Singapore"
         }
       ],
       "gaps": [
@@ -176,7 +302,7 @@
           "description": "Radiographers, medical lab technicians, and pharmacy technicians are working alongside AI diagnostic tools with no structured training on AI interpretation, error detection, or workflow integration."
         }
       ],
-      "coverage_score": 28,
+      "coverage_score": 48,
       "urgency": "Critical"
     },
     "Clerical Support Workers": {
@@ -204,6 +330,39 @@
           "ai_focus": false,
           "url": "https://www.ntuclearninghub.com",
           "notes": "Covers Microsoft Office tools; no AI-specific content for clerical automation risk"
+        },
+        {
+          "name": "ASME-ITE SME@AiTE (AI Centre of Excellence)",
+          "provider": "Association of Small & Medium Enterprises (ASME) + ITE",
+          "type": "AI Literacy & Workforce",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.ite.edu.sg/about-ite/newsroom/news-releases-and-speeches/asme-and-ite-launch-ai-centre-of-excellence/",
+          "notes": "Free AI resources, hands-on workshops, and GenAI workflows for SMEs. ITE students gain AI exposure through internships. Targets lower-skilled workers and SME operators.",
+          "quantum": "Free community AI resources and complimentary workshops",
+          "target": "SMEs and ITE students/graduates"
+        },
+        {
+          "name": "Mentorship Support Grant (MSG)",
+          "provider": "SkillsFuture Singapore (SSG) / NUS SCALE",
+          "type": "Workforce Transformation",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://scale.nus.edu.sg/programmes/lifelonglearning/mentorshipsupportgrant",
+          "notes": "Up to 90% funding for SMEs (capped S$30K per 6-month project). Covers AI-integration, Industry 4.0, process optimisation, and product development with mandatory mentorship/coaching component.",
+          "quantum": "Up to 90% (SMEs) / 70% (non-SMEs), capped at S$30,000 per project",
+          "target": "Government agencies, SMEs, and non-SMEs registered in Singapore"
+        },
+        {
+          "name": "SkillsFuture Enterprise Credit (SFEC)",
+          "provider": "Enterprise Singapore",
+          "type": "Enterprise & Workforce Transformation",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://www.enterprisesg.gov.sg/financial-support/skillsfuture-enterprise-credit",
+          "notes": "One-off S$10,000 credit covering up to 90% of out-of-pocket costs. Funds Job Redesign Initiatives, Skills Framework-aligned AI courses, Career Conversion Programmes, and EDG/PSG.",
+          "quantum": "S$10,000 one-off credit (up to 90% of qualifying costs)",
+          "target": "Eligible employers in Singapore"
         }
       ],
       "gaps": [
@@ -226,7 +385,7 @@
           "description": "The MOM Job Redesign Grant requires employers to propose redesigned roles \u2014 but many SMEs employing clerical workers lack the HR capacity to design AI-augmented job roles, effectively excluding them from the grant."
         }
       ],
-      "coverage_score": 12,
+      "coverage_score": 27,
       "urgency": "Critical"
     },
     "Service and Sales Workers": {
@@ -263,6 +422,39 @@
           "ai_focus": true,
           "url": "https://www.ntuc.org.sg",
           "notes": "Available to unionised companies; excludes many small F&B and retail employers"
+        },
+        {
+          "name": "ASME-ITE SME@AiTE (AI Centre of Excellence)",
+          "provider": "Association of Small & Medium Enterprises (ASME) + ITE",
+          "type": "AI Literacy & Workforce",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.ite.edu.sg/about-ite/newsroom/news-releases-and-speeches/asme-and-ite-launch-ai-centre-of-excellence/",
+          "notes": "Free AI resources, hands-on workshops, and GenAI workflows for SMEs. ITE students gain AI exposure through internships. Targets lower-skilled workers and SME operators.",
+          "quantum": "Free community AI resources and complimentary workshops",
+          "target": "SMEs and ITE students/graduates"
+        },
+        {
+          "name": "Mentorship Support Grant (MSG)",
+          "provider": "SkillsFuture Singapore (SSG) / NUS SCALE",
+          "type": "Workforce Transformation",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://scale.nus.edu.sg/programmes/lifelonglearning/mentorshipsupportgrant",
+          "notes": "Up to 90% funding for SMEs (capped S$30K per 6-month project). Covers AI-integration, Industry 4.0, process optimisation, and product development with mandatory mentorship/coaching component.",
+          "quantum": "Up to 90% (SMEs) / 70% (non-SMEs), capped at S$30,000 per project",
+          "target": "Government agencies, SMEs, and non-SMEs registered in Singapore"
+        },
+        {
+          "name": "SkillsFuture Enterprise Credit (SFEC)",
+          "provider": "Enterprise Singapore",
+          "type": "Enterprise & Workforce Transformation",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://www.enterprisesg.gov.sg/financial-support/skillsfuture-enterprise-credit",
+          "notes": "One-off S$10,000 credit covering up to 90% of out-of-pocket costs. Funds Job Redesign Initiatives, Skills Framework-aligned AI courses, Career Conversion Programmes, and EDG/PSG.",
+          "quantum": "S$10,000 one-off credit (up to 90% of qualifying costs)",
+          "target": "Eligible employers in Singapore"
         }
       ],
       "gaps": [
@@ -279,7 +471,7 @@
           "description": "As robotic kitchen assistants and AI ordering systems are deployed, F&B workers need retraining for supervisory and exception-handling roles \u2014 no programme currently addresses this transition."
         }
       ],
-      "coverage_score": 35,
+      "coverage_score": 50,
       "urgency": "Medium"
     },
     "Agricultural and Related Workers": {
@@ -298,6 +490,28 @@
           "ai_focus": false,
           "url": "https://www.sfa.gov.sg",
           "notes": "Covers urban farming and aquaculture; limited AI/sensor integration content"
+        },
+        {
+          "name": "ASME-ITE SME@AiTE (AI Centre of Excellence)",
+          "provider": "Association of Small & Medium Enterprises (ASME) + ITE",
+          "type": "AI Literacy & Workforce",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.ite.edu.sg/about-ite/newsroom/news-releases-and-speeches/asme-and-ite-launch-ai-centre-of-excellence/",
+          "notes": "Free AI resources, hands-on workshops, and GenAI workflows for SMEs. ITE students gain AI exposure through internships. Targets lower-skilled workers and SME operators.",
+          "quantum": "Free community AI resources and complimentary workshops",
+          "target": "SMEs and ITE students/graduates"
+        },
+        {
+          "name": "SkillsFuture Enterprise Credit (SFEC)",
+          "provider": "Enterprise Singapore",
+          "type": "Enterprise & Workforce Transformation",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://www.enterprisesg.gov.sg/financial-support/skillsfuture-enterprise-credit",
+          "notes": "One-off S$10,000 credit covering up to 90% of out-of-pocket costs. Funds Job Redesign Initiatives, Skills Framework-aligned AI courses, Career Conversion Programmes, and EDG/PSG.",
+          "quantum": "S$10,000 one-off credit (up to 90% of qualifying costs)",
+          "target": "Eligible employers in Singapore"
         }
       ],
       "gaps": [
@@ -308,7 +522,7 @@
           "description": "Singapore's small agricultural workforce (vertical farms, aquaculture) is adopting IoT and AI monitoring tools with no formal training framework. Low urgency given small workforce size and late automation wave."
         }
       ],
-      "coverage_score": 60,
+      "coverage_score": 70,
       "urgency": "Low"
     },
     "Craftsmen and Related Trades Workers": {
@@ -336,6 +550,39 @@
           "ai_focus": false,
           "url": "https://www.ema.gov.sg",
           "notes": "Electrical and gas trades well-covered; smart building AI integration emerging"
+        },
+        {
+          "name": "ASME-ITE SME@AiTE (AI Centre of Excellence)",
+          "provider": "Association of Small & Medium Enterprises (ASME) + ITE",
+          "type": "AI Literacy & Workforce",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.ite.edu.sg/about-ite/newsroom/news-releases-and-speeches/asme-and-ite-launch-ai-centre-of-excellence/",
+          "notes": "Free AI resources, hands-on workshops, and GenAI workflows for SMEs. ITE students gain AI exposure through internships. Targets lower-skilled workers and SME operators.",
+          "quantum": "Free community AI resources and complimentary workshops",
+          "target": "SMEs and ITE students/graduates"
+        },
+        {
+          "name": "SP Centre of Innovation (COI)",
+          "provider": "Singapore Polytechnic / Enterprise Singapore",
+          "type": "Technology Adoption",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.enterprisesg.gov.sg/grow-your-business/innovate-with-us/innovation-capabilities/centres-of-innovation",
+          "notes": "Up to 400% tax deduction on qualifying innovation projects (capped S$400K/yr). Covers AI adoption, data science, 5G & AIoT through SP's specialist centres.",
+          "quantum": "400% tax deduction on up to S$400K qualifying expenditure/yr",
+          "target": "SMEs"
+        },
+        {
+          "name": "SkillsFuture Enterprise Credit (SFEC)",
+          "provider": "Enterprise Singapore",
+          "type": "Enterprise & Workforce Transformation",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://www.enterprisesg.gov.sg/financial-support/skillsfuture-enterprise-credit",
+          "notes": "One-off S$10,000 credit covering up to 90% of out-of-pocket costs. Funds Job Redesign Initiatives, Skills Framework-aligned AI courses, Career Conversion Programmes, and EDG/PSG.",
+          "quantum": "S$10,000 one-off credit (up to 90% of qualifying costs)",
+          "target": "Eligible employers in Singapore"
         }
       ],
       "gaps": [
@@ -346,7 +593,7 @@
           "description": "CNC operators and precision machinists adopting AI-assisted programming tools have no formal upskilling pathway. Low urgency given late automation wave and strong existing trade training infrastructure."
         }
       ],
-      "coverage_score": 65,
+      "coverage_score": 80,
       "urgency": "Low"
     },
     "Plant and Machine Operators and Assemblers": {
@@ -374,6 +621,39 @@
           "ai_focus": false,
           "url": "https://www.ssg.gov.sg",
           "notes": "Covers manufacturing operations; limited AI/robotics integration content"
+        },
+        {
+          "name": "ASME-ITE SME@AiTE (AI Centre of Excellence)",
+          "provider": "Association of Small & Medium Enterprises (ASME) + ITE",
+          "type": "AI Literacy & Workforce",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.ite.edu.sg/about-ite/newsroom/news-releases-and-speeches/asme-and-ite-launch-ai-centre-of-excellence/",
+          "notes": "Free AI resources, hands-on workshops, and GenAI workflows for SMEs. ITE students gain AI exposure through internships. Targets lower-skilled workers and SME operators.",
+          "quantum": "Free community AI resources and complimentary workshops",
+          "target": "SMEs and ITE students/graduates"
+        },
+        {
+          "name": "NYP AI Ignitor Programme",
+          "provider": "Nanyang Polytechnic",
+          "type": "AI Adoption",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://www.nyp.edu.sg/industry/capabilities/specialist-centres/microsoft-centre-applied-ai-c4ai/ai-ignitor-programme",
+          "notes": "90% grant support for AI roadmap workshop + use case development. Covers data strategy integration and human-centred AI adoption planning.",
+          "quantum": "90% grant support for project development",
+          "target": "ACRA-registered businesses with \u226530% local shareholding"
+        },
+        {
+          "name": "SkillsFuture Enterprise Credit (SFEC)",
+          "provider": "Enterprise Singapore",
+          "type": "Enterprise & Workforce Transformation",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://www.enterprisesg.gov.sg/financial-support/skillsfuture-enterprise-credit",
+          "notes": "One-off S$10,000 credit covering up to 90% of out-of-pocket costs. Funds Job Redesign Initiatives, Skills Framework-aligned AI courses, Career Conversion Programmes, and EDG/PSG.",
+          "quantum": "S$10,000 one-off credit (up to 90% of qualifying costs)",
+          "target": "Eligible employers in Singapore"
         }
       ],
       "gaps": [
@@ -390,7 +670,7 @@
           "description": "Chemical, petroleum, and utilities plant operators are working alongside AI predictive maintenance systems without training on AI alert interpretation, false positive management, or AI-assisted process optimisation."
         }
       ],
-      "coverage_score": 30,
+      "coverage_score": 45,
       "urgency": "High"
     },
     "Cleaners, Labourers and Related Workers": {
@@ -409,6 +689,28 @@
           "ai_focus": false,
           "url": "https://www.nea.gov.sg",
           "notes": "Covers cleaning technology adoption; robotic cleaning supervisor role emerging"
+        },
+        {
+          "name": "ASME-ITE SME@AiTE (AI Centre of Excellence)",
+          "provider": "Association of Small & Medium Enterprises (ASME) + ITE",
+          "type": "AI Literacy & Workforce",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.ite.edu.sg/about-ite/newsroom/news-releases-and-speeches/asme-and-ite-launch-ai-centre-of-excellence/",
+          "notes": "Free AI resources, hands-on workshops, and GenAI workflows for SMEs. ITE students gain AI exposure through internships. Targets lower-skilled workers and SME operators.",
+          "quantum": "Free community AI resources and complimentary workshops",
+          "target": "SMEs and ITE students/graduates"
+        },
+        {
+          "name": "SkillsFuture Enterprise Credit (SFEC)",
+          "provider": "Enterprise Singapore",
+          "type": "Enterprise & Workforce Transformation",
+          "coverage": "Full",
+          "ai_focus": true,
+          "url": "https://www.enterprisesg.gov.sg/financial-support/skillsfuture-enterprise-credit",
+          "notes": "One-off S$10,000 credit covering up to 90% of out-of-pocket costs. Funds Job Redesign Initiatives, Skills Framework-aligned AI courses, Career Conversion Programmes, and EDG/PSG.",
+          "quantum": "S$10,000 one-off credit (up to 90% of qualifying costs)",
+          "target": "Eligible employers in Singapore"
         }
       ],
       "gaps": [
@@ -419,7 +721,7 @@
           "description": "As autonomous cleaning robots are deployed across Singapore's commercial and public spaces, cleaners need retraining as robot supervisors and exception handlers. NEA's ITM mentions this transition but no formal training programme exists yet."
         }
       ],
-      "coverage_score": 40,
+      "coverage_score": 50,
       "urgency": "Medium"
     }
   }

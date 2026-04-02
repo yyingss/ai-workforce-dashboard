@@ -1,13 +1,10 @@
 /**
- * Header — AI Workforce Impact Dashboard
+ * Header — AI Workforce Impact Study
  *
- * Design: Dark intelligence terminal aesthetic
+ * Restructured navigation: Executive Summary → Six Questions → Deep Dive Data
  * Row 1 (h-12): Brand logo + source badges
- * Row 2 (h-11): Three category tabs — always visible, colour-coded
- * Row 3 (h-10): Section pills — only for the ACTIVE category, animated slide-in
- *
- * Section order: Research Insight → Workforce Transformation → Exposure Study
- * Colors: Research=amber, Transformation=violet, Exposure=teal
+ * Row 2 (h-11): Three category tabs — Narrative, Deep Dive, Appendix
+ * Row 3 (h-10): Section pills for active category
  */
 
 import { useEffect, useState } from "react";
@@ -18,36 +15,43 @@ interface HeaderProps {
 
 const CATEGORIES = [
   {
-    id: "research-insight",
-    label: "Research Insight",
+    id: "narrative",
+    label: "Study Narrative",
     color: "amber" as const,
+    firstSection: "executive-summary",
+    sections: [
+      { id: "executive-summary", label: "Executive Summary" },
+      { id: "invest", label: "01 · Investment" },
+      { id: "ai-native", label: "02 · AI-Native Cos" },
+      { id: "change-work", label: "03 · Future of Work" },
+      { id: "best-practices", label: "04 · Best Practices" },
+      { id: "skills-gap", label: "05 · Skills Gap" },
+      { id: "policy", label: "06 · Policy" },
+    ],
+  },
+  {
+    id: "deep-dive",
+    label: "Deep Dive Data",
+    color: "teal" as const,
     firstSection: "ai-force-multiplier",
     sections: [
-      { id: "ai-force-multiplier", label: "AI as Force Multiplier" },
-      { id: "advanced-analysis", label: "Multi-Framework Analysis" },
-    ],
-  },
-  {
-    id: "workforce-transformation",
-    label: "Workforce Transformation",
-    color: "violet" as const,
-    firstSection: "workforce-transformation",
-    sections: [
-      { id: "workforce-transformation", label: "Emerging Roles & Pathways" },
-    ],
-  },
-  {
-    id: "exposure-study",
-    label: "Exposure Study",
-    color: "teal" as const,
-    firstSection: "overview",
-    sections: [
-      { id: "overview", label: "Overview" },
-      { id: "treemap", label: "AI Exposure Map" },
-      { id: "sectors", label: "Exposed Sectors" },
+      { id: "ai-force-multiplier", label: "AI Force Multiplier" },
+      { id: "advanced-analysis", label: "Multi-Framework" },
+      { id: "workforce-transformation", label: "Transformation" },
+      { id: "overview", label: "Exposure Overview" },
+      { id: "treemap", label: "Exposure Map" },
+      { id: "sectors", label: "Sectors" },
       { id: "demographics", label: "Demographics" },
       { id: "occupations", label: "Top Occupations" },
-      { id: "policy-gap", label: "Policy Gaps" },
+    ],
+  },
+  {
+    id: "appendix",
+    label: "Appendix",
+    color: "violet" as const,
+    firstSection: "policy-gap",
+    sections: [
+      { id: "policy-gap", label: "Policy Gap Analysis" },
       { id: "methodology", label: "Methodology" },
     ],
   },
@@ -62,14 +66,6 @@ const COLORS = {
     activePill:   "bg-amber-500/25 text-amber-200 border border-amber-400/50 shadow-sm shadow-amber-500/10",
     inactivePill: "text-amber-300/50 hover:text-amber-200 hover:bg-amber-500/10 border border-transparent",
   },
-  violet: {
-    activeTab:    "text-violet-300 border-b-2 border-violet-400",
-    inactiveTab:  "text-white/40 hover:text-violet-200/70 border-b-2 border-transparent",
-    dot:          "bg-violet-400",
-    subBg:        "bg-violet-500/5 border-t border-violet-500/15",
-    activePill:   "bg-violet-500/25 text-violet-200 border border-violet-400/50 shadow-sm shadow-violet-500/10",
-    inactivePill: "text-violet-300/50 hover:text-violet-200 hover:bg-violet-500/10 border border-transparent",
-  },
   teal: {
     activeTab:    "text-teal-300 border-b-2 border-teal-400",
     inactiveTab:  "text-white/40 hover:text-teal-200/70 border-b-2 border-transparent",
@@ -77,6 +73,14 @@ const COLORS = {
     subBg:        "bg-teal-500/5 border-t border-teal-500/15",
     activePill:   "bg-teal-500/25 text-teal-200 border border-teal-400/50 shadow-sm shadow-teal-500/10",
     inactivePill: "text-teal-300/50 hover:text-teal-200 hover:bg-teal-500/10 border border-transparent",
+  },
+  violet: {
+    activeTab:    "text-violet-300 border-b-2 border-violet-400",
+    inactiveTab:  "text-white/40 hover:text-violet-200/70 border-b-2 border-transparent",
+    dot:          "bg-violet-400",
+    subBg:        "bg-violet-500/5 border-t border-violet-500/15",
+    activePill:   "bg-violet-500/25 text-violet-200 border border-violet-400/50 shadow-sm shadow-violet-500/10",
+    inactivePill: "text-violet-300/50 hover:text-violet-200 hover:bg-violet-500/10 border border-transparent",
   },
 };
 
@@ -90,13 +94,12 @@ export default function Header({ activeSection }: HeaderProps) {
   const scrollTo = (id: string) => {
     const el = document.getElementById(id);
     if (el) {
-      const offset = 120; // account for sticky header height
+      const offset = 130;
       const top = el.getBoundingClientRect().top + window.scrollY - offset;
       window.scrollTo({ top, behavior: "smooth" });
     }
   };
 
-  // Determine which category the active section belongs to
   const activeCat =
     CATEGORIES.find((cat) => cat.sections.some((s) => s.id === activeSection)) ??
     CATEGORIES[0];
@@ -107,11 +110,9 @@ export default function Header({ activeSection }: HeaderProps) {
   return (
     <header className="sticky top-0 z-50 bg-[oklch(0.12_0.005_285)] backdrop-blur-md border-b border-white/8">
 
-      {/* ── Row 1: Brand + source badges ── */}
+      {/* Row 1: Brand + source badges */}
       <div className="px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-12">
-
-          {/* Logo + title */}
           <div className="flex items-center gap-3">
             <div className="w-7 h-7 rounded-lg bg-primary/15 border border-primary/25 flex items-center justify-center shrink-0">
               <svg width="13" height="13" viewBox="0 0 14 14" fill="none">
@@ -124,14 +125,13 @@ export default function Header({ activeSection }: HeaderProps) {
                 AI Workforce Impact
               </div>
               <div className="text-[10px] text-white/35 font-mono leading-none mt-0.5">
-                Singapore 2024
+                Singapore · 2024–2026
               </div>
             </div>
           </div>
 
-          {/* Source badges */}
           <div className="hidden sm:flex items-center gap-1.5">
-            {["SSOC 2024", "MOM LFS", "Anthropic"].map((label) => (
+            {["SSOC 2024", "MOM LFS", "Budget 2026", "LinkedIn 2026"].map((label) => (
               <span
                 key={label}
                 className="px-2 py-0.5 rounded text-[10px] font-mono text-white/35 border border-white/8 bg-white/3"
@@ -143,7 +143,7 @@ export default function Header({ activeSection }: HeaderProps) {
         </div>
       </div>
 
-      {/* ── Row 2: Category tabs ── */}
+      {/* Row 2: Category tabs */}
       <div className="border-t border-white/6 px-4 sm:px-6 lg:px-8">
         <div className="flex items-stretch gap-0 h-11">
           {CATEGORIES.map((cat) => {
@@ -172,7 +172,7 @@ export default function Header({ activeSection }: HeaderProps) {
         </div>
       </div>
 
-      {/* ── Row 3: Section pills for active category (only when > 1 section) ── */}
+      {/* Row 3: Section pills */}
       {mounted && hasSubRow && (
         <div className={`${c.subBg} px-4 sm:px-6 lg:px-8`}>
           <div className="flex items-center gap-1.5 h-10 overflow-x-auto scrollbar-none">

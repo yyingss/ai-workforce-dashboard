@@ -1,0 +1,182 @@
+/**
+ * ChangeWork — Section 3: How Will AI Change the Way We Work?
+ * Bridges to the existing AIForceMultiplier and WorkforceTransformation components
+ * with new framing around rework burden, task redistribution, and role evolution.
+ */
+
+import { ArrowRight, Clock, RefreshCw, Layers, TrendingUp, AlertCircle } from "lucide-react";
+
+const WORK_SHIFTS = [
+  {
+    title: "From Task Execution to AI Supervision",
+    before: "Workers perform routine tasks directly — data entry, report generation, compliance checks, scheduling.",
+    after: "Workers supervise AI outputs, correct errors, and handle exceptions. Half of Singapore's workers already spend 1+ hour/week fixing AI-generated work.",
+    metric: "50%",
+    metricLabel: "of workers fix AI outputs weekly",
+    source: "Staffing Industry Analysts, Mar 2026",
+    color: "amber",
+  },
+  {
+    title: "From Specialist Silos to AI-Augmented Generalists",
+    before: "Roles defined by narrow specialisation — one person handles KYC, another handles trade settlement, another handles compliance.",
+    after: "AI handles routine tasks across all three domains. One worker, augmented by AI, can oversee the full workflow — expanding scope by 3-5× with targeted upskilling.",
+    metric: "3-5×",
+    metricLabel: "scope expansion per worker",
+    source: "AI Force Multiplier Analysis",
+    color: "teal",
+  },
+  {
+    title: "From Permanent Headcount to Flexible AI-Human Teams",
+    before: "Firms hire contract and temporary staff for volume work — data processing, customer support, back-office operations.",
+    after: "AI handles volume; humans handle complexity. DBS is cutting 4,000 contract roles while creating 1,000 permanent AI positions — a shift from quantity to quality.",
+    metric: "4,000→1,000",
+    metricLabel: "DBS contract→AI role shift",
+    source: "BBC News, Feb 2025",
+    color: "violet",
+  },
+  {
+    title: "From Degree-Based to Skills-Based Hiring",
+    before: "Job requirements specify degrees, years of experience, and certifications. Non-traditional candidates are filtered out.",
+    after: "AI-native companies hire for learning agility and AI literacy. PKF-CAP now accepts non-accounting graduates; AI roles increasingly value portfolio over pedigree.",
+    metric: "Skills-first",
+    metricLabel: "hiring model emerging",
+    source: "WSG Workforce Transformation Award, 2025",
+    color: "emerald",
+  },
+];
+
+const REWORK_DATA = [
+  { task: "Reviewing AI-generated reports", pct: 68, color: "bg-amber-500" },
+  { task: "Correcting AI code suggestions", pct: 54, color: "bg-teal-500" },
+  { task: "Editing AI-written communications", pct: 47, color: "bg-violet-500" },
+  { task: "Validating AI data analysis", pct: 42, color: "bg-emerald-500" },
+  { task: "Fixing AI-generated designs", pct: 31, color: "bg-pink-500" },
+];
+
+export default function ChangeWork() {
+  return (
+    <section id="change-work" className="px-4 md:px-8 py-20 max-w-7xl mx-auto">
+      {/* Section header */}
+      <div className="mb-12">
+        <div className="flex items-center gap-3 mb-4">
+          <span className="w-8 h-px bg-orange-500/60" />
+          <span className="text-xs font-mono text-orange-400 uppercase tracking-[0.2em]">03</span>
+        </div>
+        <h2
+          className="text-3xl md:text-4xl font-bold text-white mb-4"
+          style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
+        >
+          How Will AI Change the Way We Work?
+        </h2>
+        <p className="text-white/50 text-sm md:text-base leading-relaxed max-w-3xl">
+          AI doesn't simply eliminate jobs — it redistributes tasks, creates new quality-assurance functions,
+          and shifts the balance between human judgment and machine execution. Four fundamental shifts are
+          already underway in Singapore's workforce.
+        </p>
+      </div>
+
+      {/* Four shifts */}
+      <div className="space-y-4 mb-14">
+        {WORK_SHIFTS.map((shift, i) => {
+          const colorMap: Record<string, { border: string; bg: string; text: string; metricText: string }> = {
+            amber: { border: "border-amber-500/20", bg: "bg-amber-500/[0.03]", text: "text-amber-300", metricText: "text-amber-400" },
+            teal: { border: "border-teal-500/20", bg: "bg-teal-500/[0.03]", text: "text-teal-300", metricText: "text-teal-400" },
+            violet: { border: "border-violet-500/20", bg: "bg-violet-500/[0.03]", text: "text-violet-300", metricText: "text-violet-400" },
+            emerald: { border: "border-emerald-500/20", bg: "bg-emerald-500/[0.03]", text: "text-emerald-300", metricText: "text-emerald-400" },
+          };
+          const c = colorMap[shift.color];
+
+          return (
+            <div key={i} className={`rounded-xl border ${c.border} ${c.bg} p-6`}>
+              <div className="flex flex-col lg:flex-row lg:items-start gap-6">
+                {/* Content */}
+                <div className="flex-1">
+                  <h3 className={`text-base font-semibold ${c.text} mb-4`}>{shift.title}</h3>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div className="p-3 rounded-lg bg-white/[0.03] border border-white/6">
+                      <div className="text-[10px] font-mono text-white/30 uppercase tracking-wider mb-2">Before AI</div>
+                      <p className="text-xs text-white/50 leading-relaxed">{shift.before}</p>
+                    </div>
+                    <div className="p-3 rounded-lg bg-white/[0.03] border border-white/6">
+                      <div className="text-[10px] font-mono text-white/30 uppercase tracking-wider mb-2 flex items-center gap-1">
+                        <ArrowRight className="w-3 h-3" /> With AI
+                      </div>
+                      <p className="text-xs text-white/50 leading-relaxed">{shift.after}</p>
+                    </div>
+                  </div>
+                  <div className="mt-3 text-[10px] text-white/25 italic">Source: {shift.source}</div>
+                </div>
+
+                {/* Metric */}
+                <div className="lg:w-36 shrink-0">
+                  <div className="p-4 rounded-xl border border-white/8 bg-white/[0.02] text-center">
+                    <div className={`text-2xl font-bold font-mono ${c.metricText} mb-1`}>{shift.metric}</div>
+                    <div className="text-[10px] text-white/40 leading-tight">{shift.metricLabel}</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      {/* The Rework Burden */}
+      <div className="mb-14">
+        <div className="flex items-center gap-3 mb-6">
+          <span className="w-6 h-px bg-white/20" />
+          <h3 className="text-xs font-mono text-white/40 uppercase tracking-[0.15em]">The Emerging Rework Burden</h3>
+        </div>
+
+        <div className="p-6 rounded-xl border border-orange-500/15 bg-orange-500/[0.03]">
+          <div className="flex items-start gap-3 mb-5">
+            <RefreshCw className="w-4 h-4 text-orange-400 mt-0.5 shrink-0" />
+            <div>
+              <h4 className="text-sm font-semibold text-orange-300 mb-1">A New Job Function: AI Quality Assurance</h4>
+              <p className="text-xs text-white/50 leading-relaxed">
+                A March 2026 study found that half of Singapore's workers spend at least one hour per week
+                fixing or rewriting AI-generated outputs — yet most still report net productivity gains.
+                This "rework burden" is creating an under-counted job function not yet captured in official
+                occupational classifications.
+              </p>
+            </div>
+          </div>
+
+          <div className="space-y-2.5">
+            {REWORK_DATA.map((r) => (
+              <div key={r.task} className="flex items-center gap-3">
+                <div className="w-48 sm:w-56 text-xs text-white/50 shrink-0">{r.task}</div>
+                <div className="flex-1 h-5 rounded bg-white/5 overflow-hidden">
+                  <div
+                    className={`h-full ${r.color} rounded transition-all duration-700`}
+                    style={{ width: `${r.pct}%`, opacity: 0.6 }}
+                  />
+                </div>
+                <div className="w-10 text-xs font-mono text-white/50 text-right">{r.pct}%</div>
+              </div>
+            ))}
+          </div>
+          <div className="mt-3 text-[10px] text-white/25 italic">
+            Indicative distribution based on Staffing Industry Analysts survey, March 2026
+          </div>
+        </div>
+      </div>
+
+      {/* Bridge to detailed analysis */}
+      <div className="p-5 rounded-xl border border-white/8 bg-white/[0.02]">
+        <div className="flex items-start gap-3">
+          <Layers className="w-4 h-4 text-white/40 mt-0.5 shrink-0" />
+          <div>
+            <h4 className="text-sm font-semibold text-white/70 mb-2">Detailed Analysis Below</h4>
+            <p className="text-xs text-white/40 leading-relaxed">
+              The sections that follow provide granular data on how AI changes specific occupations:
+              the <span className="text-amber-300/70">AI Force Multiplier</span> analysis shows augmentation
+              pathways for high-leverage roles, the <span className="text-violet-300/70">Workforce Transformation</span> section
+              maps emerging roles and redesign blueprints, and the <span className="text-teal-300/70">Exposure Study</span> scores
+              all 1,001 SSOC occupations with demographic breakdowns.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

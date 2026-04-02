@@ -14,10 +14,12 @@ interface Programme {
   name: string;
   provider: string;
   type: string;
-  coverage: "Strong" | "Broad" | "Partial" | "Weak" | "Adequate";
+  coverage: "Strong" | "Broad" | "Partial" | "Weak" | "Adequate" | "Full";
   ai_focus: boolean;
   url: string;
   notes: string;
+  quantum?: string;
+  target?: string;
 }
 
 interface Gap {
@@ -59,9 +61,10 @@ const URGENCY_CONFIG = {
   Low:      { color: "#22c55e", bg: "bg-green-950/20", border: "border-green-500/20", badge: "bg-green-500/20 text-green-300" },
 };
 
-const COVERAGE_CONFIG = {
+const COVERAGE_CONFIG: Record<string, { color: string; label: string }> = {
   Strong:   { color: "#10b981", label: "Strong" },
   Broad:    { color: "#34d399", label: "Broad" },
+  Full:     { color: "#10b981", label: "Full" },
   Adequate: { color: "#6ee7b7", label: "Adequate" },
   Partial:  { color: "#f59e0b", label: "Partial" },
   Weak:     { color: "#ef4444", label: "Weak" },
@@ -177,11 +180,12 @@ function GapItem({ gap }: { gap: Gap }) {
 // ─── Programme item ───────────────────────────────────────────────────────────
 
 function ProgrammeItem({ prog }: { prog: Programme }) {
-  const cov = COVERAGE_CONFIG[prog.coverage];
+  const cov = COVERAGE_CONFIG[prog.coverage] ?? COVERAGE_CONFIG["Partial"];
+  const isPositive = ["Strong", "Broad", "Adequate", "Full"].includes(prog.coverage);
   return (
-    <div className="flex items-start gap-3 py-2.5 border-b border-white/5 last:border-0">
+    <div className="flex items-start gap-3 py-3 border-b border-white/5 last:border-0">
       <div className="flex-shrink-0 mt-0.5">
-        {prog.coverage === "Strong" || prog.coverage === "Broad" || prog.coverage === "Adequate" ? (
+        {isPositive ? (
           <CheckCircle className="w-4 h-4" style={{ color: cov.color }} />
         ) : (
           <XCircle className="w-4 h-4" style={{ color: cov.color }} />
@@ -190,7 +194,14 @@ function ProgrammeItem({ prog }: { prog: Programme }) {
       <div className="flex-1 min-w-0">
         <div className="flex items-start justify-between gap-2">
           <div>
-            <p className="text-xs font-semibold text-slate-200">{prog.name}</p>
+            <div className="flex items-center gap-2">
+              <p className="text-xs font-semibold text-slate-200">{prog.name}</p>
+              {prog.url && prog.url !== "https://www.skillsfuture.gov.sg" && prog.url !== "https://www.mom.gov.sg" && (
+                <a href={prog.url} target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:text-teal-400 transition-colors">
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+              )}
+            </div>
             <p className="text-xs text-slate-500 mt-0.5">{prog.provider} · {prog.type}</p>
           </div>
           <div className="flex items-center gap-1.5 flex-shrink-0">
@@ -202,6 +213,16 @@ function ProgrammeItem({ prog }: { prog: Programme }) {
             </span>
           </div>
         </div>
+        {prog.quantum && (
+          <div className="flex items-center gap-1.5 mt-1.5">
+            <span className="text-xs font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">
+              {prog.quantum}
+            </span>
+          </div>
+        )}
+        {prog.target && (
+          <p className="text-xs text-slate-500 mt-1">For: {prog.target}</p>
+        )}
         <p className="text-xs text-slate-400 mt-1 leading-relaxed">{prog.notes}</p>
       </div>
     </div>

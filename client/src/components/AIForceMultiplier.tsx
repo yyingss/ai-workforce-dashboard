@@ -41,6 +41,7 @@ interface LeverageGroup {
   expected_wage_uplift: string;
   transition_timeline: string;
   sg_programme: string;
+  sg_programmes_list?: { name: string; detail: string }[];
   workers_impacted: number;
   difficulty: string;
 }
@@ -69,17 +70,26 @@ function fmt(n: number) {
   return n.toString();
 }
 
+// Leverage level order: EXTREME > VERY HIGH > HIGH > MODERATE
+const LEVERAGE_ORDER: Record<string, number> = { EXTREME: 0, "VERY HIGH": 1, HIGH: 2, MODERATE: 3 };
+
 const leverageColor: Record<string, string> = {
   EXTREME: "text-red-400",
   "VERY HIGH": "text-orange-400",
   HIGH: "text-amber-400",
   MODERATE: "text-teal-400",
 };
+const leverageDot: Record<string, string> = {
+  EXTREME: "bg-red-400",
+  "VERY HIGH": "bg-orange-400",
+  HIGH: "bg-amber-400",
+  MODERATE: "bg-teal-400",
+};
 const leverageBg: Record<string, string> = {
-  EXTREME: "bg-red-400/10 border-red-400/25",
-  "VERY HIGH": "bg-orange-400/10 border-orange-400/25",
-  HIGH: "bg-amber-400/10 border-amber-400/25",
-  MODERATE: "bg-teal-400/10 border-teal-400/25",
+  EXTREME: "bg-red-400/10 border-red-400/30",
+  "VERY HIGH": "bg-orange-400/10 border-orange-400/30",
+  HIGH: "bg-amber-400/10 border-amber-400/30",
+  MODERATE: "bg-teal-400/10 border-teal-400/30",
 };
 
 // ─── Workflow detail panel ────────────────────────────────────────────────────
@@ -213,15 +223,29 @@ function LeverageGroupCard({ group, rank }: { group: LeverageGroup; rank: number
           </div>
 
           {/* Programme */}
-          <div className="flex items-center justify-between p-3 rounded-lg bg-white/[0.02] border border-white/8 flex-wrap gap-2">
-            <div>
-              <div className="text-xs text-white/30 uppercase tracking-wider mb-0.5 font-mono">SG Training Programme</div>
+          <div className="p-3 rounded-lg bg-white/[0.02] border border-white/8">
+            <div className="flex items-center justify-between mb-2">
+              <div className="text-xs text-white/30 uppercase tracking-wider font-mono">Singapore Support Programmes</div>
+              <div className="text-right">
+                <span className="text-xs text-white/30">Workers: </span>
+                <span className="text-sm font-bold font-mono text-white">{fmt(group.workers_impacted)}</span>
+              </div>
+            </div>
+            {group.sg_programmes_list && group.sg_programmes_list.length > 0 ? (
+              <div className="space-y-1.5">
+                {group.sg_programmes_list.map((p, i) => (
+                  <div key={i} className="flex items-start gap-2 text-xs">
+                    <span className="text-teal-400 mt-0.5 flex-shrink-0">▸</span>
+                    <div>
+                      <span className="text-white/80 font-semibold">{p.name}</span>
+                      <span className="text-white/40 ml-1">— {p.detail.includes('(') ? p.detail.split('(')[1]?.replace(')', '') : p.detail.split('—')[1]?.trim() || ''}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : (
               <p className="text-white/60 text-sm">{group.sg_programme}</p>
-            </div>
-            <div className="text-right">
-              <div className="text-xs text-white/30 mb-0.5">Workers Impacted</div>
-              <div className="text-xl font-bold font-mono text-white">{fmt(group.workers_impacted)}</div>
-            </div>
+            )}
           </div>
         </div>
       )}
@@ -393,29 +417,46 @@ export default function AIForceMultiplier() {
               </span>
             </div>
             <div className="flex h-2 rounded-full overflow-hidden gap-px">
-              {data.leverage_groups.map((g, i) => {
-                const colors = ["bg-red-500", "bg-orange-500", "bg-amber-500", "bg-teal-500", "bg-sky-500"];
-                const pct = (g.workers_impacted / data.summary.total_workers_impacted) * 100;
-                return <div key={i} className={`${colors[i]} h-full`} style={{ width: `${pct}%` }} title={`${g.group_name.split("—")[0].trim()}: ${Math.round(g.workers_impacted / 1000)}K`} />;
-              })}
+              {[...data.leverage_groups]
+                .sort((a, b) => (LEVERAGE_ORDER[a.leverage_ratio] ?? 99) - (LEVERAGE_ORDER[b.leverage_ratio] ?? 99))
+                .map((g) => {
+                  const dotColor = leverageDot[g.leverage_ratio] || "bg-white/30";
+                  const pct = (g.workers_impacted / data.summary.total_workers_impacted) * 100;
+                  return <div key={g.group_name} className={`${dotColor} h-full`} style={{ width: `${pct}%` }} title={`${g.group_name.split("—")[0].trim()}: ${Math.round(g.workers_impacted / 1000)}K`} />;
+                })}
             </div>
             <div className="flex flex-wrap gap-3 mt-2">
-              {data.leverage_groups.map((g, i) => {
-                const colors = ["text-red-400", "text-orange-400", "text-amber-400", "text-teal-400", "text-sky-400"];
-                return (
-                  <span key={i} className={`text-xs ${colors[i]} flex items-center gap-1`}>
-                    <span className="w-2 h-2 rounded-full bg-current" />
-                    {g.group_name.split("—")[0].trim()} ({Math.round(g.workers_impacted / 1000)}K)
+              {[...data.leverage_groups]
+                .sort((a, b) => (LEVERAGE_ORDER[a.leverage_ratio] ?? 99) - (LEVERAGE_ORDER[b.leverage_ratio] ?? 99))
+                .map((g) => {
+                  const textColor = leverageColor[g.leverage_ratio] || "text-white/50";
+                  return (
+                    <span key={g.group_name} className={`text-xs ${textColor} flex items-center gap-1`}>
+                      <span className="w-2 h-2 rounded-full bg-current" />
+                      {g.group_name.split("—")[0].trim()} ({Math.round(g.workers_impacted / 1000)}K)
                   </span>
                 );
               })}
             </div>
           </div>
 
-          <div className="space-y-2.5">
-            {data.leverage_groups.map((group, i) => (
-              <LeverageGroupCard key={i} group={group} rank={i} />
+          {/* Colour legend */}
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-1.5 mb-3 px-1">
+            <span className="text-[11px] text-white/30 uppercase tracking-widest font-mono">Leverage Level:</span>
+            {(["EXTREME", "VERY HIGH", "HIGH", "MODERATE"] as const).map((lvl) => (
+              <span key={lvl} className="flex items-center gap-1.5 text-xs">
+                <span className={`w-2.5 h-2.5 rounded-full ${leverageDot[lvl]}`} />
+                <span className={leverageColor[lvl]}>{lvl}</span>
+              </span>
             ))}
+          </div>
+
+          <div className="space-y-2.5">
+            {[...data.leverage_groups]
+              .sort((a, b) => (LEVERAGE_ORDER[a.leverage_ratio] ?? 99) - (LEVERAGE_ORDER[b.leverage_ratio] ?? 99))
+              .map((group, i) => (
+                <LeverageGroupCard key={group.group_name} group={group} rank={i} />
+              ))}
           </div>
 
           {/* Policy note */}

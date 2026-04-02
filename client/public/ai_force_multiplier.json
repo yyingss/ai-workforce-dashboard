@@ -370,9 +370,23 @@
       ],
       "expected_wage_uplift": "+20\u201335%",
       "transition_timeline": "3\u20136 months",
-      "sg_programme": "SkillsFuture AI Courses + IBF Certification",
+      "sg_programme": "SkillsFuture AI Courses + IBF Certification \u00b7 SP COI \u2014 Technology adoption + workforce capability building \u00b7 NYP AI Ignitor Programme (90% grant, AI adoption roadmap) \u00b7 Mentorship Support Grant (AI-integration projects, up to 90%)",
       "workers_impacted": 120000,
-      "difficulty": "Moderate"
+      "difficulty": "Moderate",
+      "sg_programmes_list": [
+        {
+          "name": "SP COI",
+          "detail": "SP COI \u2014 Technology adoption + workforce capability building"
+        },
+        {
+          "name": "NYP AI Ignitor Programme",
+          "detail": "NYP AI Ignitor Programme (90% grant, AI adoption roadmap)"
+        },
+        {
+          "name": "Mentorship Support Grant",
+          "detail": "Mentorship Support Grant (AI-integration projects, up to 90%)"
+        }
+      ]
     },
     {
       "group_name": "Clerical Support Workers",
@@ -401,9 +415,23 @@
       ],
       "expected_wage_uplift": "+25\u201345%",
       "transition_timeline": "2\u20134 months",
-      "sg_programme": "SkillsFuture AI Essentials + WSQ Digital Workplace",
+      "sg_programme": "SkillsFuture AI Essentials + WSQ Digital Workplace \u00b7 ASME-ITE SME@AiTE \u2014 Free GenAI workshops for SMEs \u00b7 Mentorship Support Grant (up to 90%, S$30K cap, 6 months) \u00b7 SkillsFuture Enterprise Credit (S$10K, Job Redesign Initiatives)",
       "workers_impacted": 85000,
-      "difficulty": "Easy"
+      "difficulty": "Easy",
+      "sg_programmes_list": [
+        {
+          "name": "ASME-ITE SME@AiTE",
+          "detail": "ASME-ITE SME@AiTE \u2014 Free GenAI workshops for SMEs"
+        },
+        {
+          "name": "Mentorship Support Grant",
+          "detail": "Mentorship Support Grant (up to 90%, S$30K cap, 6 months)"
+        },
+        {
+          "name": "SkillsFuture Enterprise Credit",
+          "detail": "SkillsFuture Enterprise Credit (S$10K, Job Redesign Initiatives)"
+        }
+      ]
     },
     {
       "group_name": "Professionals \u2014 Non-ICT",
@@ -433,9 +461,23 @@
       ],
       "expected_wage_uplift": "+15\u201330%",
       "transition_timeline": "1\u20133 months",
-      "sg_programme": "SkillsFuture AI for Professionals + NUS/SMU AI Certificates",
+      "sg_programme": "SkillsFuture AI for Professionals + NUS/SMU AI Certificates \u00b7 Mentorship Support Grant (AI-integration, up to 90%, S$30K cap) \u00b7 SP COI \u2014 Industry-specific AI adoption support \u00b7 SkillsFuture Enterprise Credit (Skills Framework AI courses)",
       "workers_impacted": 200000,
-      "difficulty": "Easy"
+      "difficulty": "Easy",
+      "sg_programmes_list": [
+        {
+          "name": "Mentorship Support Grant",
+          "detail": "Mentorship Support Grant (AI-integration, up to 90%, S$30K cap)"
+        },
+        {
+          "name": "SP COI",
+          "detail": "SP COI \u2014 Industry-specific AI adoption support"
+        },
+        {
+          "name": "SkillsFuture Enterprise Credit",
+          "detail": "SkillsFuture Enterprise Credit (Skills Framework AI courses)"
+        }
+      ]
     },
     {
       "group_name": "Service & Sales Workers",
@@ -464,9 +506,23 @@
       ],
       "expected_wage_uplift": "+15\u201325%",
       "transition_timeline": "4\u20138 months",
-      "sg_programme": "SkillsFuture Retail + NTUC e2i Digital Skills",
+      "sg_programme": "SkillsFuture Retail + NTUC e2i Digital Skills \u00b7 ASME-ITE SME@AiTE \u2014 Free AI resources + hands-on workshops \u00b7 Mentorship Support Grant (Process Optimisation, up to 90%) \u00b7 SkillsFuture Enterprise Credit (Career Conversion Programmes)",
       "workers_impacted": 45000,
-      "difficulty": "Moderate"
+      "difficulty": "Moderate",
+      "sg_programmes_list": [
+        {
+          "name": "ASME-ITE SME@AiTE",
+          "detail": "ASME-ITE SME@AiTE \u2014 Free AI resources + hands-on workshops"
+        },
+        {
+          "name": "Mentorship Support Grant",
+          "detail": "Mentorship Support Grant (Process Optimisation, up to 90%)"
+        },
+        {
+          "name": "SkillsFuture Enterprise Credit",
+          "detail": "SkillsFuture Enterprise Credit (Career Conversion Programmes)"
+        }
+      ]
     },
     {
       "group_name": "Software Developers & ICT Professionals",
@@ -496,9 +552,23 @@
       ],
       "expected_wage_uplift": "+30\u201360%",
       "transition_timeline": "1\u20132 months",
-      "sg_programme": "AWS/Google AI Certifications + NUS AI specialisation",
+      "sg_programme": "AWS/Google AI Certifications + NUS AI specialisation \u00b7 NYP AI Ignitor Programme (90% grant, AI roadmap + use case) \u00b7 SP COI \u2014 Data Science & Analytics Centre \u00b7 SkillsFuture Enterprise Credit (S$10K, up to 90% of costs)",
       "workers_impacted": 75000,
-      "difficulty": "Easy"
+      "difficulty": "Easy",
+      "sg_programmes_list": [
+        {
+          "name": "NYP AI Ignitor Programme",
+          "detail": "NYP AI Ignitor Programme (90% grant, AI roadmap + use case)"
+        },
+        {
+          "name": "SP COI",
+          "detail": "SP COI \u2014 Data Science & Analytics Centre"
+        },
+        {
+          "name": "SkillsFuture Enterprise Credit",
+          "detail": "SkillsFuture Enterprise Credit (S$10K, up to 90% of costs)"
+        }
+      ]
     }
   ],
   "summary": {
