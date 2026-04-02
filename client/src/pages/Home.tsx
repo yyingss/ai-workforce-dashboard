@@ -18,11 +18,11 @@ import Methodology from "@/components/Methodology";
 import Footer from "@/components/Footer";
 import CategoryBanner from "@/components/CategoryBanner";
 
-const SECTIONS = ["overview", "treemap", "sectors", "demographics", "occupations", "ai-force-multiplier", "workforce-transformation", "methodology"];
+const SECTIONS = ["ai-force-multiplier", "workforce-transformation", "overview", "treemap", "sectors", "demographics", "occupations", "methodology"];
 
 export default function Home() {
   const { data, loading, error } = useDashboardData();
-  const [activeSection, setActiveSection] = useState("overview");
+  const [activeSection, setActiveSection] = useState("ai-force-multiplier");
   useEffect(() => {
     if (!data) return;
 
@@ -78,19 +78,6 @@ export default function Home() {
       <Header activeSection={activeSection} />
 
       <main>
-        {/* ── EXPOSURE STUDY ─────────────────────────────────── */}
-        <CategoryBanner
-          label="Exposure Study"
-          color="teal"
-          description="AI exposure scores across 1,001 SSOC occupations, employment distribution, and demographic breakdowns."
-        />
-        <HeroStats stats={data.summary} />
-        <TreemapChart nodes={data.treemap} />
-        <SectorsChart groupExposure={data.demographics.group_exposure} />
-        <DemographicsSection data={data.demographics} />
-        <TopOccupations top={data.topExposed.top} least={data.topExposed.least} />
-        <Methodology />
-
         {/* ── RESEARCH INSIGHT ───────────────────────────────── */}
         <CategoryBanner
           label="Research Insight"
@@ -106,6 +93,19 @@ export default function Home() {
           description="Emerging AI-complementary roles, job redesign blueprints, and structured progression pathways for 691K Singapore workers."
         />
         <WorkforceTransformation />
+
+        {/* ── EXPOSURE STUDY ─────────────────────────────────── */}
+        <CategoryBanner
+          label="Exposure Study"
+          color="teal"
+          description="AI exposure scores across 1,001 SSOC occupations, employment distribution, and demographic breakdowns."
+        />
+        <HeroStats stats={data.summary} />
+        <TreemapChart nodes={data.treemap} />
+        <SectorsChart groupExposure={data.demographics.group_exposure} />
+        <DemographicsSection data={data.demographics} />
+        <TopOccupations top={data.topExposed.top} least={data.topExposed.least} />
+        <Methodology />
       </main>
 
       <Footer />
