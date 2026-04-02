@@ -685,7 +685,7 @@ export default function WorkforceTransformation() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
           {[
             { label: "Emerging AI Roles", value: data.summary.total_emerging_roles, unit: "roles identified", color: "text-violet-400" },
-            { label: "Job Redesign Blueprints", value: data.summary.total_redesign_blueprints, unit: "role transformations", color: "text-amber-400" },
+            { label: "Job Redesign Blueprints", value: data.summary.total_blueprints, unit: "role transformations", color: "text-amber-400" },
             { label: "SG Workers on Pathways", value: "691K", unit: "workers covered", color: "text-emerald-400" },
             { label: "Avg Wage Uplift Potential", value: "47–181%", unit: "after AI upskilling", color: "text-sky-400" },
           ].map((s, i) => (

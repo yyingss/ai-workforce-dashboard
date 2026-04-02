@@ -2,12 +2,14 @@
  * TreemapChart — Digital AI Exposure treemap
  * Size = employment, Color = AI exposure score (green → red)
  * Built with D3 hierarchy + squarify for reliable rendering
+ * Features: search bar, detail side panel with OECD/McKinsey/BCG data
  */
 
 import { useEffect, useRef, useState, useCallback } from "react";
 import * as d3Hierarchy from "d3-hierarchy";
 import type { TreemapNode } from "@/hooks/useData";
 import { scoreToColor, scoreToLabel } from "@/lib/scoreColor";
+import { Search, X, ChevronRight } from "lucide-react";
 
 interface TreemapChartProps {
   nodes: TreemapNode[];
@@ -34,6 +36,12 @@ interface TooltipState {
   node: any;
 }
 
+interface AdvancedData {
+  oecd_dual_index: Record<string, { displacement_risk: number; productivity_uplift: number; quadrant: string; key_tasks_at_risk: string[]; key_tasks_augmented: string[] }>;
+  mckinsey_timeline: Record<string, { automation_pct_2025: number; automation_pct_2030: number; automation_pct_2045: number; peak_disruption_year: number; urgency_wave: string; urgency_color: string }>;
+  bcg_jagged_frontier: Record<string, { inside_frontier_pct: number; outside_frontier_pct: number; inside_tasks: string[]; outside_tasks: string[]; bcg_finding: string }>;
+}
+
 const MAJOR_GROUP_DISPLAY: Record<string, string> = {
   "1": "Managers & Administrators",
   "2": "Professionals",
@@ -44,6 +52,19 @@ const MAJOR_GROUP_DISPLAY: Record<string, string> = {
   "7": "Craftsmen & Related Trades Workers",
   "8": "Plant & Machine Operators",
   "9": "Cleaners, Labourers & Related Workers",
+};
+
+// Map SSOC major group digit → advanced data key
+const GROUP_KEY_MAP: Record<string, string> = {
+  "1": "Managers",
+  "2": "Professionals",
+  "3": "Technicians and Associate Professionals",
+  "4": "Clerical Support Workers",
+  "5": "Service and Sales Workers",
+  "6": "Agricultural and Related Workers",
+  "7": "Craftsmen and Related Trades Workers",
+  "8": "Plant and Machine Operators and Assemblers",
+  "9": "Cleaners, Labourers and Related Workers",
 };
 
 function buildHierarchy(nodes: TreemapNode[]): HierarchyItem {
@@ -57,7 +78,6 @@ function buildHierarchy(nodes: TreemapNode[]): HierarchyItem {
 
   const majorGroups: Record<string, HierarchyItem> = {};
 
-  // Create major group nodes
   nodes
     .filter((n) => n.type === "major_group")
     .forEach((n) => {
@@ -75,7 +95,6 @@ function buildHierarchy(nodes: TreemapNode[]): HierarchyItem {
       root.children!.push(group);
     });
 
-  // Add occupation nodes to their parent groups
   nodes
     .filter((n) => n.type === "occupation")
     .forEach((n) => {
@@ -97,6 +116,241 @@ function buildHierarchy(nodes: TreemapNode[]): HierarchyItem {
   return root;
 }
 
+// ─── Detail side panel ────────────────────────────────────────────────────────
+
+function DetailPanel({
+  node,
+  advData,
+  onClose,
+}: {
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  node: any;
+  advData: AdvancedData | null;
+  onClose: () => void;
+}) {
+  const score = node.data?.score ?? node.score ?? 0;
+  const name = node.data?.name ?? node.name ?? "";
+  const code = node.data?.code ?? node.code ?? "";
+  const rationale = node.data?.rationale ?? node.rationale ?? "";
+  const employment = node.value ?? node.employment ?? 0;
+
+  // Determine major group key from code
+  const majorDigit = code ? code[0] : "";
+  const groupKey = GROUP_KEY_MAP[majorDigit] ?? "";
+
+  const oecd = advData?.oecd_dual_index?.[groupKey];
+  const mckinsey = advData?.mckinsey_timeline?.[groupKey];
+  const bcg = advData?.bcg_jagged_frontier?.[groupKey];
+
+  const WAVE_COLOR: Record<string, string> = {
+    red: "#ef4444", orange: "#f97316", amber: "#f59e0b",
+    yellow: "#eab308", green: "#22c55e",
+  };
+
+  return (
+    <div className="flex flex-col h-full bg-slate-900/95 border-l border-white/10 overflow-y-auto">
+      {/* Header */}
+      <div className="p-4 border-b border-white/10 flex items-start justify-between gap-2 sticky top-0 bg-slate-900/95 backdrop-blur z-10">
+        <div className="min-w-0">
+          <p className="text-xs font-mono text-slate-500 mb-0.5">SSOC {code}</p>
+          <h3 className="text-sm font-bold text-white leading-snug">{name}</h3>
+        </div>
+        <button
+          onClick={onClose}
+          className="flex-shrink-0 p-1 rounded hover:bg-white/10 text-slate-400 hover:text-white transition-colors"
+        >
+          <X className="w-4 h-4" />
+        </button>
+      </div>
+
+      <div className="p-4 space-y-4 flex-1">
+        {/* AI Exposure Score */}
+        <div>
+          <p className="text-xs text-slate-500 uppercase tracking-wider mb-2 font-mono">AI Exposure Score</p>
+          <div className="flex items-center gap-3">
+            <div
+              className="text-3xl font-bold font-mono"
+              style={{ color: scoreToColor(score) }}
+            >
+              {score.toFixed(1)}
+            </div>
+            <div>
+              <div
+                className="text-xs px-2 py-0.5 rounded font-semibold"
+                style={{ backgroundColor: `${scoreToColor(score)}25`, color: scoreToColor(score) }}
+              >
+                {scoreToLabel(score)}
+              </div>
+              {employment > 0 && (
+                <div className="text-xs text-slate-500 mt-0.5 font-mono">
+                  {employment.toLocaleString()} workers
+                </div>
+              )}
+            </div>
+          </div>
+          {/* Score bar */}
+          <div className="mt-2 h-2 bg-slate-800 rounded-full overflow-hidden">
+            <div
+              className="h-full rounded-full"
+              style={{ width: `${score * 10}%`, backgroundColor: scoreToColor(score) }}
+            />
+          </div>
+        </div>
+
+        {/* Rationale */}
+        {rationale && (
+          <div>
+            <p className="text-xs text-slate-500 uppercase tracking-wider mb-2 font-mono">Scoring Rationale</p>
+            <p className="text-xs text-slate-300 leading-relaxed bg-slate-800/50 rounded-lg p-3 border border-white/5">
+              {rationale}
+            </p>
+          </div>
+        )}
+
+        {/* OECD Dual Index */}
+        {oecd && (
+          <div>
+            <p className="text-xs text-slate-500 uppercase tracking-wider mb-2 font-mono">OECD Dual Index</p>
+            <div className="grid grid-cols-2 gap-2 mb-2">
+              <div className="bg-red-950/30 border border-red-500/20 rounded-lg p-3 text-center">
+                <div className="text-xl font-bold font-mono text-red-400">{oecd.displacement_risk.toFixed(1)}</div>
+                <div className="text-xs text-slate-400 mt-0.5">Displacement Risk</div>
+              </div>
+              <div className="bg-teal-950/30 border border-teal-500/20 rounded-lg p-3 text-center">
+                <div className="text-xl font-bold font-mono text-teal-400">{oecd.productivity_uplift.toFixed(1)}</div>
+                <div className="text-xs text-slate-400 mt-0.5">Productivity Uplift</div>
+              </div>
+            </div>
+            <div className="bg-slate-800/40 rounded-lg p-2 border border-white/5">
+              <p className="text-xs text-slate-400 font-semibold mb-1">Quadrant: <span className="text-slate-200">{oecd.quadrant}</span></p>
+              {oecd.key_tasks_at_risk.length > 0 && (
+                <div className="mt-1">
+                  <p className="text-xs text-red-400 mb-1">At-risk tasks:</p>
+                  {oecd.key_tasks_at_risk.slice(0, 2).map((t, i) => (
+                    <p key={i} className="text-xs text-slate-400 flex items-start gap-1">
+                      <span className="text-red-500 mt-0.5">·</span> {t}
+                    </p>
+                  ))}
+                </div>
+              )}
+              {oecd.key_tasks_augmented.length > 0 && (
+                <div className="mt-1">
+                  <p className="text-xs text-teal-400 mb-1">Augmented tasks:</p>
+                  {oecd.key_tasks_augmented.slice(0, 2).map((t, i) => (
+                    <p key={i} className="text-xs text-slate-400 flex items-start gap-1">
+                      <span className="text-teal-500 mt-0.5">·</span> {t}
+                    </p>
+                  ))}
+                </div>
+              )}
+            </div>
+          </div>
+        )}
+
+        {/* McKinsey Timeline */}
+        {mckinsey && (
+          <div>
+            <p className="text-xs text-slate-500 uppercase tracking-wider mb-2 font-mono">McKinsey Automation Timeline</p>
+            <div
+              className="rounded-lg p-3 border mb-2"
+              style={{
+                backgroundColor: `${WAVE_COLOR[mckinsey.urgency_color] ?? "#f59e0b"}15`,
+                borderColor: `${WAVE_COLOR[mckinsey.urgency_color] ?? "#f59e0b"}30`,
+              }}
+            >
+              <p
+                className="text-xs font-bold mb-1"
+                style={{ color: WAVE_COLOR[mckinsey.urgency_color] ?? "#f59e0b" }}
+              >
+                {mckinsey.urgency_wave}
+              </p>
+              <p className="text-xs text-slate-400">
+                Peak disruption: <span className="text-slate-200 font-mono">{mckinsey.peak_disruption_year}</span>
+              </p>
+            </div>
+            <div className="space-y-1.5">
+              {[
+                { year: "2025", pct: mckinsey.automation_pct_2025 },
+                { year: "2030", pct: mckinsey.automation_pct_2030 },
+                { year: "2045", pct: mckinsey.automation_pct_2045 },
+              ].map(({ year, pct }) => (
+                <div key={year} className="flex items-center gap-2">
+                  <span className="text-xs font-mono text-slate-500 w-8">{year}</span>
+                  <div className="flex-1 h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                    <div
+                      className="h-full rounded-full"
+                      style={{
+                        width: `${pct}%`,
+                        backgroundColor: WAVE_COLOR[mckinsey.urgency_color] ?? "#f59e0b",
+                      }}
+                    />
+                  </div>
+                  <span className="text-xs font-mono text-slate-400 w-8 text-right">{pct}%</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* BCG Jagged Frontier */}
+        {bcg && (
+          <div>
+            <p className="text-xs text-slate-500 uppercase tracking-wider mb-2 font-mono">BCG Jagged Frontier</p>
+            <div className="flex gap-2 mb-2">
+              <div className="flex-1 bg-teal-950/30 border border-teal-500/20 rounded-lg p-3 text-center">
+                <div className="text-xl font-bold font-mono text-teal-400">{bcg.inside_frontier_pct}%</div>
+                <div className="text-xs text-slate-400 mt-0.5">Inside Frontier</div>
+                <div className="text-xs text-teal-600 mt-0.5">AI excels</div>
+              </div>
+              <div className="flex-1 bg-slate-800/40 border border-white/5 rounded-lg p-3 text-center">
+                <div className="text-xl font-bold font-mono text-slate-300">{bcg.outside_frontier_pct}%</div>
+                <div className="text-xs text-slate-400 mt-0.5">Outside Frontier</div>
+                <div className="text-xs text-slate-600 mt-0.5">Human edge</div>
+              </div>
+            </div>
+            <div className="bg-amber-950/20 border border-amber-500/15 rounded-lg p-2">
+              <p className="text-xs text-amber-300 leading-relaxed">{bcg.bcg_finding}</p>
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
+// ─── Search results dropdown ──────────────────────────────────────────────────
+
+function SearchResult({
+  node,
+  onSelect,
+}: {
+  node: TreemapNode;
+  onSelect: (node: TreemapNode) => void;
+}) {
+  return (
+    <button
+      onClick={() => onSelect(node)}
+      className="w-full text-left px-3 py-2 hover:bg-white/5 transition-colors flex items-center justify-between gap-2 border-b border-white/5 last:border-0"
+    >
+      <div className="min-w-0">
+        <p className="text-xs font-medium text-slate-200 truncate">{node.name}</p>
+        <p className="text-xs text-slate-500 font-mono">SSOC {node.code}</p>
+      </div>
+      <div className="flex items-center gap-2 flex-shrink-0">
+        <span
+          className="text-xs font-mono font-bold"
+          style={{ color: scoreToColor(node.score) }}
+        >
+          {node.score.toFixed(1)}
+        </span>
+        <ChevronRight className="w-3 h-3 text-slate-600" />
+      </div>
+    </button>
+  );
+}
+
+// ─── Main component ───────────────────────────────────────────────────────────
+
 export default function TreemapChart({ nodes }: TreemapChartProps) {
   const svgRef = useRef<SVGSVGElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -104,9 +358,67 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
   const [filter, setFilter] = useState<string>("all");
   const [dimensions, setDimensions] = useState({ width: 800, height: 580 });
 
+  // Search state
+  const [searchQuery, setSearchQuery] = useState("");
+  const [searchResults, setSearchResults] = useState<TreemapNode[]>([]);
+  const [showResults, setShowResults] = useState(false);
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const [selectedOccupation, setSelectedOccupation] = useState<any | null>(null);
+  const [highlightId, setHighlightId] = useState<string | null>(null);
+
+  // Advanced data
+  const [advData, setAdvData] = useState<AdvancedData | null>(null);
+
+  useEffect(() => {
+    fetch("/advanced_layers.json")
+      .then((r) => r.json())
+      .then(setAdvData)
+      .catch(() => {});
+  }, []);
+
+  const occupationNodes = nodes.filter((n) => n.type === "occupation");
+
   const majorGroups = nodes
     .filter((n) => n.type === "major_group")
     .sort((a, b) => (b.employment || 0) - (a.employment || 0));
+
+  // Search handler
+  useEffect(() => {
+    if (searchQuery.trim().length < 2) {
+      setSearchResults([]);
+      setShowResults(false);
+      return;
+    }
+    const q = searchQuery.toLowerCase();
+    const results = occupationNodes
+      .filter(
+        (n) =>
+          n.name.toLowerCase().includes(q) ||
+          (n.code && n.code.includes(q))
+      )
+      .slice(0, 8);
+    setSearchResults(results);
+    setShowResults(true);
+  }, [searchQuery]);
+
+  const handleSelectOccupation = (node: TreemapNode) => {
+    setSelectedOccupation(node);
+    setHighlightId(node.id);
+    setSearchQuery(node.name);
+    setShowResults(false);
+    // Auto-filter to the node's major group
+    const digit = node.parent?.replace("major_", "") ?? "";
+    if (digit) setFilter(digit);
+    renderTreemap();
+  };
+
+  const clearSearch = () => {
+    setSearchQuery("");
+    setSearchResults([]);
+    setShowResults(false);
+    setSelectedOccupation(null);
+    setHighlightId(null);
+  };
 
   // Observe container size
   useEffect(() => {
@@ -126,10 +438,8 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
 
     const { width, height } = dimensions;
 
-    // Build hierarchy
     const hierarchyData = buildHierarchy(nodes);
 
-    // Filter if needed
     let filteredData = hierarchyData;
     if (filter !== "all") {
       const targetGroup = hierarchyData.children?.find(
@@ -159,17 +469,16 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
     treemapLayout(root);
 
     const svg = svgRef.current;
-    // Clear previous content
     while (svg.firstChild) svg.removeChild(svg.firstChild);
 
     svg.setAttribute("width", String(width));
     svg.setAttribute("height", String(height));
     svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
 
-    const leaves = filter === "all" ? root.leaves() : root.leaves();
+    const leaves = root.leaves();
     const groups = filter === "all" ? root.children || [] : [];
 
-    // Draw group background rects (major groups)
+    // Draw group background rects
     if (filter === "all" && groups.length > 0) {
       groups.forEach((group) => {
         const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
@@ -185,7 +494,6 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
         rect.setAttribute("rx", "3");
         g.appendChild(rect);
 
-        // Group label
         const gw = (group as any).x1 - (group as any).x0;
         if (gw > 60) {
           const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
@@ -201,7 +509,6 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
           text.textContent = shortName;
           g.appendChild(text);
 
-          // Clip path for group label
           const defs = document.createElementNS("http://www.w3.org/2000/svg", "defs");
           const clipPath = document.createElementNS("http://www.w3.org/2000/svg", "clipPath");
           clipPath.setAttribute("id", `clip-${group.data.id}`);
@@ -219,7 +526,7 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
       });
     }
 
-    // Draw leaf rectangles (occupations)
+    // Draw leaf rectangles
     leaves.forEach((leaf) => {
       const lx0 = (leaf as any).x0;
       const ly0 = (leaf as any).y0;
@@ -234,6 +541,7 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
       g.style.cursor = "pointer";
 
       const color = scoreToColor(leaf.data.score);
+      const isHighlighted = highlightId && leaf.data.id === highlightId;
 
       const rect = document.createElementNS("http://www.w3.org/2000/svg", "rect");
       rect.setAttribute("x", String(lx0));
@@ -241,14 +549,13 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
       rect.setAttribute("width", String(lw));
       rect.setAttribute("height", String(lh));
       rect.setAttribute("fill", color);
-      rect.setAttribute("stroke", "rgba(0,0,0,0.45)");
-      rect.setAttribute("stroke-width", "0.5");
+      rect.setAttribute("stroke", isHighlighted ? "rgba(255,255,255,1)" : "rgba(0,0,0,0.45)");
+      rect.setAttribute("stroke-width", isHighlighted ? "2.5" : "0.5");
       rect.setAttribute("rx", "1");
-      rect.setAttribute("opacity", "0.85");
+      rect.setAttribute("opacity", isHighlighted ? "1" : "0.85");
 
       // Hover effect
       g.addEventListener("mouseenter", (e) => {
-        rect.setAttribute("fill", color);
         rect.setAttribute("stroke", "rgba(255,255,255,0.9)");
         rect.setAttribute("stroke-width", "1.5");
         rect.setAttribute("opacity", "1");
@@ -260,16 +567,23 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
         });
       });
       g.addEventListener("mouseleave", () => {
-        rect.setAttribute("fill", color);
-        rect.setAttribute("stroke", "rgba(0,0,0,0.5)");
-        rect.setAttribute("stroke-width", "0.5");
-        rect.setAttribute("opacity", "0.82");
+        rect.setAttribute("stroke", isHighlighted ? "rgba(255,255,255,1)" : "rgba(0,0,0,0.5)");
+        rect.setAttribute("stroke-width", isHighlighted ? "2.5" : "0.5");
+        rect.setAttribute("opacity", isHighlighted ? "1" : "0.82");
         setTooltip(null);
+      });
+
+      // Click to open detail panel
+      g.addEventListener("click", () => {
+        setSelectedOccupation(leaf);
+        setHighlightId(leaf.data.id);
+        setSearchQuery(leaf.data.name);
+        setShowResults(false);
       });
 
       g.appendChild(rect);
 
-      // Label text (only if rect is large enough)
+      // Label text
       if (lw > 45 && lh > 20) {
         const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
         text.setAttribute("x", String(lx0 + lw / 2));
@@ -282,7 +596,6 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
         text.setAttribute("font-weight", "500");
         text.setAttribute("pointer-events", "none");
 
-        // Clip text to rect
         const clipId = `clip-leaf-${leaf.data.id}`;
         const defs = document.createElementNS("http://www.w3.org/2000/svg", "defs");
         const clipPath = document.createElementNS("http://www.w3.org/2000/svg", "clipPath");
@@ -298,7 +611,6 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
 
         text.setAttribute("clip-path", `url(#${clipId})`);
 
-        // Truncate name
         const maxChars = Math.floor(lw / 5.5);
         const name = leaf.data.name.length > maxChars
           ? leaf.data.name.slice(0, maxChars - 1) + "…"
@@ -306,7 +618,6 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
         text.textContent = name;
         g.appendChild(text);
 
-        // Score badge for larger rects
         if (lw > 80 && lh > 35) {
           const scoreText = document.createElementNS("http://www.w3.org/2000/svg", "text");
           scoreText.setAttribute("x", String(lx0 + lw / 2));
@@ -325,11 +636,13 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
 
       svg.appendChild(g);
     });
-  }, [nodes, filter, dimensions]);
+  }, [nodes, filter, dimensions, highlightId]);
 
   useEffect(() => {
     renderTreemap();
   }, [renderTreemap]);
+
+  const showSidePanel = selectedOccupation !== null;
 
   return (
     <section id="treemap" className="py-12">
@@ -358,10 +671,9 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
                 <span style={{ color: scoreToColor(9) }} className="font-medium">
                   red
                 </span>{" "}
-                for very high. Hover for details.
+                for very high. Click any rectangle or search below for a detailed breakdown.
               </p>
             </div>
-            {/* Colour legend */}
             <div className="flex items-center gap-2 shrink-0">
               <span className="text-xs text-muted-foreground">Low (0)</span>
               <div
@@ -374,6 +686,35 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
               <span className="text-xs text-muted-foreground">High (10)</span>
             </div>
           </div>
+        </div>
+
+        {/* Search bar */}
+        <div className="relative mb-4">
+          <div className="flex items-center gap-2 bg-slate-900/80 border border-white/10 rounded-xl px-3 py-2 focus-within:border-teal-500/50 transition-colors">
+            <Search className="w-4 h-4 text-slate-500 flex-shrink-0" />
+            <input
+              type="text"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              onFocus={() => searchResults.length > 0 && setShowResults(true)}
+              placeholder="Search any occupation — e.g. 'software engineer', 'nurse', 'accountant'…"
+              className="flex-1 bg-transparent text-sm text-slate-200 placeholder-slate-600 outline-none"
+            />
+            {searchQuery && (
+              <button onClick={clearSearch} className="text-slate-500 hover:text-slate-300 transition-colors">
+                <X className="w-4 h-4" />
+              </button>
+            )}
+          </div>
+
+          {/* Search results dropdown */}
+          {showResults && searchResults.length > 0 && (
+            <div className="absolute top-full left-0 right-0 mt-1 bg-slate-900 border border-white/10 rounded-xl shadow-2xl z-20 overflow-hidden">
+              {searchResults.map((node) => (
+                <SearchResult key={node.id} node={node} onSelect={handleSelectOccupation} />
+              ))}
+            </div>
+          )}
         </div>
 
         {/* Filter tabs */}
@@ -394,7 +735,7 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
               <button
                 key={g.id}
                 onClick={() => setFilter(digit)}
-                className={`px-3 py-1.5 text-xs font-medium rounded border transition-colors`}
+                className="px-3 py-1.5 text-xs font-medium rounded border transition-colors"
                 style={
                   filter === digit
                     ? {
@@ -414,63 +755,81 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
           })}
         </div>
 
-        {/* Treemap container */}
-        <div
-          ref={containerRef}
-          className="rounded-lg border border-white/8 bg-card overflow-hidden relative"
-          style={{ height: "580px" }}
-        >
-          <svg ref={svgRef} style={{ width: "100%", height: "100%" }} />
+        {/* Treemap + side panel layout */}
+        <div className={`flex gap-4 ${showSidePanel ? "items-stretch" : ""}`}>
+          {/* Treemap */}
+          <div
+            ref={containerRef}
+            className="flex-1 rounded-lg border border-white/8 bg-card overflow-hidden relative"
+            style={{ height: "580px" }}
+          >
+            <svg ref={svgRef} style={{ width: "100%", height: "100%" }} />
 
-          {/* Tooltip */}
-          {tooltip && (
-            <div
-              className="absolute z-10 pointer-events-none bg-card border border-white/15 rounded-lg p-3 shadow-2xl text-xs max-w-xs"
-              style={{
-                left: Math.min(tooltip.x + 12, dimensions.width - 200),
-                top: Math.max(tooltip.y - 80, 8),
-              }}
-            >
-              <div className="font-semibold text-foreground mb-1">
-                {tooltip.node.data.name}
-              </div>
-              {tooltip.node.data.code && (
-                <div className="font-mono text-muted-foreground mb-1">
-                  SSOC {tooltip.node.data.code}
+            {/* Tooltip */}
+            {tooltip && (
+              <div
+                className="absolute z-10 pointer-events-none bg-card border border-white/15 rounded-lg p-3 shadow-2xl text-xs max-w-xs"
+                style={{
+                  left: Math.min(tooltip.x + 12, dimensions.width - 200),
+                  top: Math.max(tooltip.y - 80, 8),
+                }}
+              >
+                <div className="font-semibold text-foreground mb-1">
+                  {tooltip.node.data.name}
                 </div>
-              )}
-              <div className="flex items-center gap-2 mb-1">
-                <span className="text-muted-foreground">AI Score:</span>
-                <span
-                  className="font-mono font-bold"
-                  style={{ color: scoreToColor(tooltip.node.data.score) }}
-                >
-                  {tooltip.node.data.score.toFixed(1)}/10
-                </span>
-                <span
-                  className="px-1.5 py-0.5 rounded text-xs"
-                  style={{
-                    backgroundColor: `${scoreToColor(tooltip.node.data.score)}20`,
-                    color: scoreToColor(tooltip.node.data.score),
-                  }}
-                >
-                  {scoreToLabel(tooltip.node.data.score)}
-                </span>
-              </div>
-              {tooltip.node.value && (
-                <div className="text-muted-foreground">
-                  Employment:{" "}
-                  <span className="text-foreground font-mono">
-                    {tooltip.node.value.toLocaleString()}
+                {tooltip.node.data.code && (
+                  <div className="font-mono text-muted-foreground mb-1">
+                    SSOC {tooltip.node.data.code}
+                  </div>
+                )}
+                <div className="flex items-center gap-2 mb-1">
+                  <span className="text-muted-foreground">AI Score:</span>
+                  <span
+                    className="font-mono font-bold"
+                    style={{ color: scoreToColor(tooltip.node.data.score) }}
+                  >
+                    {tooltip.node.data.score.toFixed(1)}/10
+                  </span>
+                  <span
+                    className="px-1.5 py-0.5 rounded text-xs"
+                    style={{
+                      backgroundColor: `${scoreToColor(tooltip.node.data.score)}20`,
+                      color: scoreToColor(tooltip.node.data.score),
+                    }}
+                  >
+                    {scoreToLabel(tooltip.node.data.score)}
                   </span>
                 </div>
-              )}
-              {tooltip.node.data.rationale && (
-                <div className="mt-2 text-muted-foreground leading-relaxed border-t border-white/8 pt-2">
-                  {tooltip.node.data.rationale.slice(0, 150)}
-                  {tooltip.node.data.rationale.length > 150 ? "…" : ""}
-                </div>
-              )}
+                {tooltip.node.value && (
+                  <div className="text-muted-foreground">
+                    Employment:{" "}
+                    <span className="text-foreground font-mono">
+                      {tooltip.node.value.toLocaleString()}
+                    </span>
+                  </div>
+                )}
+                {tooltip.node.data.rationale && (
+                  <div className="mt-2 text-muted-foreground leading-relaxed border-t border-white/8 pt-2">
+                    {tooltip.node.data.rationale.slice(0, 150)}
+                    {tooltip.node.data.rationale.length > 150 ? "…" : ""}
+                  </div>
+                )}
+                <p className="text-xs text-slate-600 mt-1 italic">Click for full breakdown →</p>
+              </div>
+            )}
+          </div>
+
+          {/* Detail side panel */}
+          {showSidePanel && (
+            <div
+              className="rounded-lg border border-white/8 overflow-hidden flex-shrink-0"
+              style={{ width: "300px", height: "580px" }}
+            >
+              <DetailPanel
+                node={selectedOccupation}
+                advData={advData}
+                onClose={clearSearch}
+              />
             </div>
           )}
         </div>

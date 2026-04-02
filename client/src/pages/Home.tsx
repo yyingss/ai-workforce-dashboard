@@ -16,10 +16,11 @@ import AIForceMultiplier from "@/components/AIForceMultiplier";
 import WorkforceTransformation from "@/components/WorkforceTransformation";
 import AdvancedAnalysis from "@/components/AdvancedAnalysis";
 import Methodology from "@/components/Methodology";
+import PolicyGap from "@/components/PolicyGap";
 import Footer from "@/components/Footer";
 import CategoryBanner from "@/components/CategoryBanner";
 
-const SECTIONS = ["ai-force-multiplier", "advanced-analysis", "workforce-transformation", "overview", "treemap", "sectors", "demographics", "occupations", "methodology"];
+const SECTIONS = ["ai-force-multiplier", "advanced-analysis", "workforce-transformation", "overview", "treemap", "sectors", "demographics", "occupations", "policy-gap", "methodology"];
 
 export default function Home() {
   const { data, loading, error } = useDashboardData();
@@ -107,6 +108,7 @@ export default function Home() {
         <SectorsChart groupExposure={data.demographics.group_exposure} />
         <DemographicsSection data={data.demographics} />
         <TopOccupations top={data.topExposed.top} least={data.topExposed.least} />
+        <PolicyGap />
         <Methodology />
       </main>
 

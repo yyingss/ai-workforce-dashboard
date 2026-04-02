@@ -1,0 +1,426 @@
+{
+  "metadata": {
+    "sources": [
+      "SkillsFuture Singapore (SSG) Programme Catalogue 2025",
+      "MOM Job Redesign Grant Guidelines 2026",
+      "Workforce Singapore Career Conversion Programmes",
+      "NTUC Company Training Committee Grant",
+      "AI Singapore AIAP Programme",
+      "IMDA TeSA Mid-Career Advance",
+      "BCA Academy / EDB / NEA Sector Programmes"
+    ],
+    "note": "Coverage scores reflect AI-specific upskilling coverage, not general training availability. A score of 100 would mean every worker in the group has access to a structured AI upskilling pathway aligned to their automation risk.",
+    "total_critical_gap_workers": 575000,
+    "total_high_gap_workers": 448000
+  },
+  "groups": {
+    "Managers": {
+      "automation_pct_2045": 68,
+      "peak_year": 2034,
+      "wave": "Mid-Wave",
+      "wave_color": "amber",
+      "displacement_risk": 4.2,
+      "productivity_uplift": 7.8,
+      "programmes": [
+        {
+          "name": "SkillsFuture Leadership Development Initiative",
+          "provider": "SSG / SkillsFuture",
+          "type": "Leadership & Strategy",
+          "coverage": "Partial",
+          "ai_focus": false,
+          "url": "https://www.skillsfuture.gov.sg",
+          "notes": "Covers leadership skills but limited AI-specific content for senior managers"
+        },
+        {
+          "name": "MOM Job Redesign Grant",
+          "provider": "MOM",
+          "type": "Job Redesign",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.mom.gov.sg",
+          "notes": "Covers 70% of costs up to S$150K; requires measurable job redesign outcomes"
+        },
+        {
+          "name": "IBF Standards (Finance Managers)",
+          "provider": "IBF",
+          "type": "Sector-Specific",
+          "coverage": "Partial",
+          "ai_focus": false,
+          "url": "https://www.ibf.org.sg",
+          "notes": "Only covers financial services managers; no equivalent for other sectors"
+        }
+      ],
+      "gaps": [
+        {
+          "gap": "No dedicated AI strategy programme for non-tech managers",
+          "severity": "High",
+          "workers_affected": 85000,
+          "description": "Managers outside tech/finance have no structured pathway to develop AI fluency for strategic decision-making. The JRG covers costs but doesn't specify curriculum."
+        },
+        {
+          "gap": "Limited cross-sector AI leadership benchmarking",
+          "severity": "Medium",
+          "workers_affected": 60000,
+          "description": "No Singapore-specific programme equivalent to MIT Sloan's AI for Leaders or Wharton's AI for Business \u2014 leaving senior managers without peer-benchmarked AI strategy frameworks."
+        }
+      ],
+      "coverage_score": 45,
+      "urgency": "Medium"
+    },
+    "Professionals": {
+      "automation_pct_2045": 72,
+      "peak_year": 2033,
+      "wave": "Mid-Wave",
+      "wave_color": "amber",
+      "displacement_risk": 5.1,
+      "productivity_uplift": 8.4,
+      "programmes": [
+        {
+          "name": "AI Apprenticeship Programme (AIAP)",
+          "provider": "IMDA / AI Singapore",
+          "type": "AI Specialisation",
+          "coverage": "Strong",
+          "ai_focus": true,
+          "url": "https://aisingapore.org/aiap/",
+          "notes": "9-month intensive; ~50 places/cohort \u2014 insufficient for 620K professionals"
+        },
+        {
+          "name": "SkillsFuture Career Transition Programme (SCTP)",
+          "provider": "SSG",
+          "type": "Career Transition",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.skillsfuture.gov.sg/sctp",
+          "notes": "Covers data analytics and ICT tracks; limited coverage for legal, healthcare, and engineering professionals"
+        },
+        {
+          "name": "TeSA Mid-Career Advance",
+          "provider": "IMDA / Workforce Singapore",
+          "type": "Tech Upskilling",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.imda.gov.sg/tesa",
+          "notes": "Focused on ICT professionals; excludes the majority of non-tech professionals"
+        },
+        {
+          "name": "SkillsFuture Mid-Career Enhanced Subsidy",
+          "provider": "SSG",
+          "type": "Funding Subsidy",
+          "coverage": "Broad",
+          "ai_focus": false,
+          "url": "https://www.skillsfuture.gov.sg",
+          "notes": "Provides 90% subsidy for Singaporeans 40+; funding mechanism only, not a structured programme"
+        }
+      ],
+      "gaps": [
+        {
+          "gap": "No AI upskilling pathway for healthcare professionals",
+          "severity": "Critical",
+          "workers_affected": 95000,
+          "description": "Doctors, nurses, and allied health professionals have no structured AI literacy programme. Clinical AI tools (diagnostic imaging AI, clinical NLP) are being deployed without corresponding workforce training."
+        },
+        {
+          "gap": "Legal professionals excluded from AI transition support",
+          "severity": "High",
+          "workers_affected": 28000,
+          "description": "Lawyers and paralegals face 7.5/10 AI exposure but no dedicated legal AI programme exists. Law Society's CPD framework does not yet mandate AI competency."
+        },
+        {
+          "gap": "Engineering professionals lack AI-for-design curriculum",
+          "severity": "High",
+          "workers_affected": 45000,
+          "description": "Civil, mechanical, and electrical engineers using generative design tools have no accredited AI upskilling pathway. IES and PEB have not yet integrated AI competency standards."
+        }
+      ],
+      "coverage_score": 38,
+      "urgency": "High"
+    },
+    "Technicians and Associate Professionals": {
+      "automation_pct_2045": 74,
+      "peak_year": 2032,
+      "wave": "Early-Mid Wave",
+      "wave_color": "orange",
+      "displacement_risk": 5.8,
+      "productivity_uplift": 6.9,
+      "programmes": [
+        {
+          "name": "SkillsFuture for Digital Workplace (SFDW)",
+          "provider": "SSG / IMDA",
+          "type": "Digital Literacy",
+          "coverage": "Broad",
+          "ai_focus": false,
+          "url": "https://www.skillsfuture.gov.sg/sfdw",
+          "notes": "Covers basic digital skills; insufficient for technicians needing AI tool proficiency"
+        },
+        {
+          "name": "Workforce Singapore Career Conversion Programmes",
+          "provider": "WSG",
+          "type": "Career Conversion",
+          "coverage": "Partial",
+          "ai_focus": false,
+          "url": "https://www.wsg.gov.sg",
+          "notes": "Sector-specific CCPs exist for some technician roles but AI integration is minimal"
+        }
+      ],
+      "gaps": [
+        {
+          "gap": "No AI tool certification for lab and field technicians",
+          "severity": "Critical",
+          "workers_affected": 120000,
+          "description": "Science, engineering, and ICT technicians are adopting AI tools on the job without any formal certification framework. No Singapore equivalent of AWS/Azure AI practitioner certifications at technician level."
+        },
+        {
+          "gap": "Healthcare technicians lack clinical AI training",
+          "severity": "High",
+          "workers_affected": 35000,
+          "description": "Radiographers, medical lab technicians, and pharmacy technicians are working alongside AI diagnostic tools with no structured training on AI interpretation, error detection, or workflow integration."
+        }
+      ],
+      "coverage_score": 28,
+      "urgency": "Critical"
+    },
+    "Clerical Support Workers": {
+      "automation_pct_2045": 85,
+      "peak_year": 2029,
+      "wave": "Early Wave \u2014 URGENT",
+      "wave_color": "red",
+      "displacement_risk": 7.9,
+      "productivity_uplift": 4.2,
+      "programmes": [
+        {
+          "name": "SkillsFuture Career Transition Programme (SCTP) \u2014 Admin Track",
+          "provider": "SSG",
+          "type": "Career Transition",
+          "coverage": "Weak",
+          "ai_focus": false,
+          "url": "https://www.skillsfuture.gov.sg/sctp",
+          "notes": "Admin/secretarial track exists but focuses on office software, not AI augmentation or career pivoting"
+        },
+        {
+          "name": "NTUC LearningHub Office Productivity Courses",
+          "provider": "NTUC LearningHub",
+          "type": "Skills Training",
+          "coverage": "Weak",
+          "ai_focus": false,
+          "url": "https://www.ntuclearninghub.com",
+          "notes": "Covers Microsoft Office tools; no AI-specific content for clerical automation risk"
+        }
+      ],
+      "gaps": [
+        {
+          "gap": "No dedicated retraining programme for at-risk clerical workers",
+          "severity": "Critical",
+          "workers_affected": 180000,
+          "description": "With 85% automation risk by 2045 and peak disruption in 2029, clerical workers face the most urgent transition need. No Singapore programme specifically targets this group for AI-era retraining \u2014 the existing SCTP admin track teaches the very skills being automated."
+        },
+        {
+          "gap": "No wage protection or income support during transition",
+          "severity": "Critical",
+          "workers_affected": 180000,
+          "description": "Clerical workers are disproportionately older (40+), female, and lower-income. No dedicated income support mechanism exists during the 6\u201312 month retraining period, unlike the UK's Flexible Support Fund or Australia's JobTrainer."
+        },
+        {
+          "gap": "Absence of employer incentives to retain and retrain clerical staff",
+          "severity": "High",
+          "workers_affected": 95000,
+          "description": "The MOM Job Redesign Grant requires employers to propose redesigned roles \u2014 but many SMEs employing clerical workers lack the HR capacity to design AI-augmented job roles, effectively excluding them from the grant."
+        }
+      ],
+      "coverage_score": 12,
+      "urgency": "Critical"
+    },
+    "Service and Sales Workers": {
+      "automation_pct_2045": 58,
+      "peak_year": 2036,
+      "wave": "Mid-Late Wave",
+      "wave_color": "yellow",
+      "displacement_risk": 4.1,
+      "productivity_uplift": 5.3,
+      "programmes": [
+        {
+          "name": "Workforce Singapore CCP \u2014 Retail",
+          "provider": "WSG / Enterprise Singapore",
+          "type": "Career Conversion",
+          "coverage": "Partial",
+          "ai_focus": false,
+          "url": "https://www.wsg.gov.sg",
+          "notes": "Retail CCP exists but focuses on customer experience, not AI tool adoption"
+        },
+        {
+          "name": "SSG Workforce Skills Qualifications (WSQ) \u2014 F&B",
+          "provider": "SSG",
+          "type": "Sector Qualification",
+          "coverage": "Partial",
+          "ai_focus": false,
+          "url": "https://www.ssg.gov.sg",
+          "notes": "WSQ framework covers F&B service skills; no AI content for smart kitchen or ordering systems"
+        },
+        {
+          "name": "NTUC CTC Grant \u2014 Service Sector",
+          "provider": "NTUC",
+          "type": "Company Training",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.ntuc.org.sg",
+          "notes": "Available to unionised companies; excludes many small F&B and retail employers"
+        }
+      ],
+      "gaps": [
+        {
+          "gap": "No AI customer service upskilling for frontline workers",
+          "severity": "High",
+          "workers_affected": 95000,
+          "description": "Customer service representatives using AI chatbot tools, sentiment analysis, and CRM AI have no formal training programme. Workers are expected to supervise AI interactions without structured competency development."
+        },
+        {
+          "gap": "F&B workers excluded from smart kitchen technology training",
+          "severity": "Medium",
+          "workers_affected": 55000,
+          "description": "As robotic kitchen assistants and AI ordering systems are deployed, F&B workers need retraining for supervisory and exception-handling roles \u2014 no programme currently addresses this transition."
+        }
+      ],
+      "coverage_score": 35,
+      "urgency": "Medium"
+    },
+    "Agricultural and Related Workers": {
+      "automation_pct_2045": 32,
+      "peak_year": 2042,
+      "wave": "Late Wave",
+      "wave_color": "green",
+      "displacement_risk": 1.2,
+      "productivity_uplift": 3.1,
+      "programmes": [
+        {
+          "name": "Singapore Food Agency (SFA) Agri-Food Training",
+          "provider": "SFA",
+          "type": "Sector Training",
+          "coverage": "Adequate",
+          "ai_focus": false,
+          "url": "https://www.sfa.gov.sg",
+          "notes": "Covers urban farming and aquaculture; limited AI/sensor integration content"
+        }
+      ],
+      "gaps": [
+        {
+          "gap": "No precision agriculture AI training",
+          "severity": "Low",
+          "workers_affected": 3000,
+          "description": "Singapore's small agricultural workforce (vertical farms, aquaculture) is adopting IoT and AI monitoring tools with no formal training framework. Low urgency given small workforce size and late automation wave."
+        }
+      ],
+      "coverage_score": 60,
+      "urgency": "Low"
+    },
+    "Craftsmen and Related Trades Workers": {
+      "automation_pct_2045": 28,
+      "peak_year": 2043,
+      "wave": "Late Wave",
+      "wave_color": "green",
+      "displacement_risk": 1.8,
+      "productivity_uplift": 3.4,
+      "programmes": [
+        {
+          "name": "BCA Academy \u2014 Built Environment Training",
+          "provider": "BCA",
+          "type": "Sector Training",
+          "coverage": "Adequate",
+          "ai_focus": false,
+          "url": "https://www.bcaa.edu.sg",
+          "notes": "Strong construction trades training; BIM and digital construction tools covered"
+        },
+        {
+          "name": "EMA / SP Group \u2014 Electrical Trades",
+          "provider": "EMA",
+          "type": "Sector Qualification",
+          "coverage": "Adequate",
+          "ai_focus": false,
+          "url": "https://www.ema.gov.sg",
+          "notes": "Electrical and gas trades well-covered; smart building AI integration emerging"
+        }
+      ],
+      "gaps": [
+        {
+          "gap": "No AI-assisted fabrication training for precision trades",
+          "severity": "Low",
+          "workers_affected": 15000,
+          "description": "CNC operators and precision machinists adopting AI-assisted programming tools have no formal upskilling pathway. Low urgency given late automation wave and strong existing trade training infrastructure."
+        }
+      ],
+      "coverage_score": 65,
+      "urgency": "Low"
+    },
+    "Plant and Machine Operators and Assemblers": {
+      "automation_pct_2045": 65,
+      "peak_year": 2031,
+      "wave": "Early-Mid Wave",
+      "wave_color": "orange",
+      "displacement_risk": 3.2,
+      "productivity_uplift": 4.1,
+      "programmes": [
+        {
+          "name": "EDB Smart Industry Readiness Index (SIRI)",
+          "provider": "EDB / T\u00dcV S\u00dcD",
+          "type": "Industry Readiness",
+          "coverage": "Partial",
+          "ai_focus": true,
+          "url": "https://www.edb.gov.sg/siri",
+          "notes": "Helps manufacturers assess Industry 4.0 readiness; no direct worker training component"
+        },
+        {
+          "name": "SSG WSQ \u2014 Manufacturing Skills",
+          "provider": "SSG / EDB",
+          "type": "Sector Qualification",
+          "coverage": "Partial",
+          "ai_focus": false,
+          "url": "https://www.ssg.gov.sg",
+          "notes": "Covers manufacturing operations; limited AI/robotics integration content"
+        }
+      ],
+      "gaps": [
+        {
+          "gap": "No human-robot collaboration training for assembly workers",
+          "severity": "High",
+          "workers_affected": 65000,
+          "description": "As collaborative robots (cobots) and AI-guided assembly systems are deployed in Singapore's electronics and precision engineering sectors, assembly workers need structured training in human-robot teaming \u2014 no programme currently exists."
+        },
+        {
+          "gap": "Process operators lack AI anomaly detection skills",
+          "severity": "Medium",
+          "workers_affected": 40000,
+          "description": "Chemical, petroleum, and utilities plant operators are working alongside AI predictive maintenance systems without training on AI alert interpretation, false positive management, or AI-assisted process optimisation."
+        }
+      ],
+      "coverage_score": 30,
+      "urgency": "High"
+    },
+    "Cleaners, Labourers and Related Workers": {
+      "automation_pct_2045": 42,
+      "peak_year": 2038,
+      "wave": "Mid-Late Wave",
+      "wave_color": "yellow",
+      "displacement_risk": 2.1,
+      "productivity_uplift": 2.8,
+      "programmes": [
+        {
+          "name": "NEA Environmental Services Industry Transformation Map",
+          "provider": "NEA / SSG",
+          "type": "Industry Transformation",
+          "coverage": "Partial",
+          "ai_focus": false,
+          "url": "https://www.nea.gov.sg",
+          "notes": "Covers cleaning technology adoption; robotic cleaning supervisor role emerging"
+        }
+      ],
+      "gaps": [
+        {
+          "gap": "No robotic cleaning supervisor training pathway",
+          "severity": "Medium",
+          "workers_affected": 55000,
+          "description": "As autonomous cleaning robots are deployed across Singapore's commercial and public spaces, cleaners need retraining as robot supervisors and exception handlers. NEA's ITM mentions this transition but no formal training programme exists yet."
+        }
+      ],
+      "coverage_score": 40,
+      "urgency": "Medium"
+    }
+  }
+}
