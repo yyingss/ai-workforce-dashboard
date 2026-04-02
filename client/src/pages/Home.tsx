@@ -14,11 +14,12 @@ import DemographicsSection from "@/components/DemographicsSection";
 import TopOccupations from "@/components/TopOccupations";
 import AIForceMultiplier from "@/components/AIForceMultiplier";
 import WorkforceTransformation from "@/components/WorkforceTransformation";
+import AdvancedAnalysis from "@/components/AdvancedAnalysis";
 import Methodology from "@/components/Methodology";
 import Footer from "@/components/Footer";
 import CategoryBanner from "@/components/CategoryBanner";
 
-const SECTIONS = ["ai-force-multiplier", "workforce-transformation", "overview", "treemap", "sectors", "demographics", "occupations", "methodology"];
+const SECTIONS = ["ai-force-multiplier", "advanced-analysis", "workforce-transformation", "overview", "treemap", "sectors", "demographics", "occupations", "methodology"];
 
 export default function Home() {
   const { data, loading, error } = useDashboardData();
@@ -85,6 +86,7 @@ export default function Home() {
           description="How AI augments workflows, creates new roles, and enables workers to dramatically expand their scope with targeted upskilling."
         />
         <AIForceMultiplier />
+        <AdvancedAnalysis />
 
         {/* ── WORKFORCE TRANSFORMATION ───────────────────────── */}
         <CategoryBanner

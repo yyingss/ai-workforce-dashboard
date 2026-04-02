@@ -21,6 +21,7 @@ const CATEGORIES = [
     firstSection: "ai-force-multiplier",
     sections: [
       { id: "ai-force-multiplier", label: "AI as Force Multiplier" },
+      { id: "advanced-analysis", label: "Multi-Framework Analysis" },
     ],
   },
   {

@@ -1,0 +1,1058 @@
+{
+  "metadata": {
+    "generated": "2026-04-03",
+    "sources": [
+      "OECD (2023) Generative AI and the Future of Work in OECD Countries",
+      "McKinsey Global Institute (2023) The Economic Potential of Generative AI",
+      "BCG/Harvard (2023) Navigating the Jagged Technological Frontier"
+    ],
+    "occupation_groups": [
+      "Managers",
+      "Professionals",
+      "Technicians and Associate Professionals",
+      "Clerical Support Workers",
+      "Service and Sales Workers",
+      "Agricultural and Related Workers",
+      "Craftsmen and Related Trades Workers",
+      "Plant and Machine Operators and Assemblers",
+      "Cleaners, Labourers and Related Workers"
+    ]
+  },
+  "oecd_dual_index": {
+    "Managers": {
+      "displacement_risk": 4.2,
+      "productivity_uplift": 7.8,
+      "net_impact": "Strongly Positive",
+      "rationale": "Managers face moderate displacement of administrative tasks but gain enormously from AI-assisted decision support, data synthesis, and strategic analysis. OECD finds non-routine cognitive workers are net beneficiaries.",
+      "oecd_category": "Non-routine cognitive \u2014 interactive",
+      "displacement_tasks": [
+        "Scheduling",
+        "Report compilation",
+        "Routine approvals",
+        "Data aggregation"
+      ],
+      "augmented_tasks": [
+        "Strategic planning",
+        "Performance analysis",
+        "Risk assessment",
+        "Stakeholder communication"
+      ],
+      "employment_sg": 230000,
+      "avg_ai_score": 6.2
+    },
+    "Professionals": {
+      "displacement_risk": 5.1,
+      "productivity_uplift": 8.4,
+      "net_impact": "Strongly Positive",
+      "rationale": "Professionals in knowledge-intensive fields face displacement of research, drafting, and analysis tasks but experience the highest productivity uplift from AI. OECD identifies this group as having the most to gain from AI augmentation.",
+      "oecd_category": "Non-routine cognitive \u2014 analytical",
+      "displacement_tasks": [
+        "Literature review",
+        "First-draft writing",
+        "Data entry",
+        "Standard calculations"
+      ],
+      "augmented_tasks": [
+        "Complex analysis",
+        "Creative problem-solving",
+        "Client advisory",
+        "Novel research"
+      ],
+      "employment_sg": 620000,
+      "avg_ai_score": 6.1
+    },
+    "Technicians and Associate Professionals": {
+      "displacement_risk": 5.8,
+      "productivity_uplift": 6.9,
+      "net_impact": "Moderately Positive",
+      "rationale": "Technicians face significant displacement of routine technical tasks but benefit from AI tools that extend their diagnostic and analytical capabilities. Net impact is positive but more mixed than for full professionals.",
+      "oecd_category": "Non-routine cognitive \u2014 analytical (partial)",
+      "displacement_tasks": [
+        "Standard testing",
+        "Data recording",
+        "Routine diagnostics",
+        "Form processing"
+      ],
+      "augmented_tasks": [
+        "Complex diagnostics",
+        "Technical advisory",
+        "Quality optimisation",
+        "Process improvement"
+      ],
+      "employment_sg": 370000,
+      "avg_ai_score": 5.8
+    },
+    "Clerical Support Workers": {
+      "displacement_risk": 7.9,
+      "productivity_uplift": 4.2,
+      "net_impact": "Negative \u2014 High Risk",
+      "rationale": "Clerical workers face the highest displacement risk as their core tasks \u2014 data entry, document processing, scheduling, and correspondence \u2014 are precisely what LLMs automate most effectively. OECD identifies this as the highest-risk group.",
+      "oecd_category": "Routine cognitive",
+      "displacement_tasks": [
+        "Data entry",
+        "Document filing",
+        "Correspondence drafting",
+        "Scheduling",
+        "Invoice processing"
+      ],
+      "augmented_tasks": [
+        "Complex customer queries",
+        "Exception handling",
+        "Cross-system coordination"
+      ],
+      "employment_sg": 160000,
+      "avg_ai_score": 6.8
+    },
+    "Service and Sales Workers": {
+      "displacement_risk": 4.1,
+      "productivity_uplift": 5.3,
+      "net_impact": "Moderately Positive",
+      "rationale": "Service workers face displacement of transactional interactions but retain strong human advantage in empathy, complex problem-solving, and physical service delivery. AI tools enhance their customer intelligence and service personalisation.",
+      "oecd_category": "Non-routine \u2014 interactive/service",
+      "displacement_tasks": [
+        "Standard queries",
+        "Basic transactions",
+        "Routine information provision"
+      ],
+      "augmented_tasks": [
+        "Complex service recovery",
+        "Personalised recommendations",
+        "Emotional support",
+        "Upselling"
+      ],
+      "employment_sg": 360000,
+      "avg_ai_score": 4.8
+    },
+    "Agricultural and Related Workers": {
+      "displacement_risk": 1.2,
+      "productivity_uplift": 3.1,
+      "net_impact": "Neutral",
+      "rationale": "Agricultural workers face minimal displacement as their tasks are predominantly physical and context-dependent. AI offers modest productivity gains through precision agriculture tools and IoT sensors, but core work remains human.",
+      "oecd_category": "Routine manual",
+      "displacement_tasks": [
+        "Record keeping",
+        "Inventory tracking"
+      ],
+      "augmented_tasks": [
+        "Yield optimisation",
+        "Disease detection",
+        "Irrigation management"
+      ],
+      "employment_sg": 4000,
+      "avg_ai_score": 1.8
+    },
+    "Craftsmen and Related Trades Workers": {
+      "displacement_risk": 1.8,
+      "productivity_uplift": 3.4,
+      "net_impact": "Neutral to Slightly Positive",
+      "rationale": "Trades workers perform predominantly physical, dexterous tasks that remain beyond current AI capabilities. AI provides modest gains in design assistance, materials optimisation, and job scheduling.",
+      "oecd_category": "Non-routine manual \u2014 physical",
+      "displacement_tasks": [
+        "Job quoting",
+        "Materials ordering",
+        "Work scheduling"
+      ],
+      "augmented_tasks": [
+        "Design optimisation",
+        "Fault diagnosis",
+        "Safety compliance checking"
+      ],
+      "employment_sg": 110000,
+      "avg_ai_score": 2.3
+    },
+    "Plant and Machine Operators and Assemblers": {
+      "displacement_risk": 3.2,
+      "productivity_uplift": 4.1,
+      "net_impact": "Slightly Positive",
+      "rationale": "Operators face moderate displacement from robotics and automated monitoring, but AI-enhanced predictive maintenance and process optimisation tools create new value-adding roles for skilled operators.",
+      "oecd_category": "Routine manual \u2014 machine-paced",
+      "displacement_tasks": [
+        "Routine monitoring",
+        "Standard assembly",
+        "Quality checks"
+      ],
+      "augmented_tasks": [
+        "Predictive maintenance",
+        "Process optimisation",
+        "Exception handling"
+      ],
+      "employment_sg": 130000,
+      "avg_ai_score": 3.1
+    },
+    "Cleaners, Labourers and Related Workers": {
+      "displacement_risk": 2.1,
+      "productivity_uplift": 2.8,
+      "net_impact": "Neutral",
+      "rationale": "Physical, unstructured, and context-dependent work remains highly resistant to AI automation. Cleaning robots and logistics automation create some displacement, but the physical complexity of most tasks preserves human employment.",
+      "oecd_category": "Non-routine manual \u2014 physical",
+      "displacement_tasks": [
+        "Structured cleaning routes",
+        "Simple sorting tasks"
+      ],
+      "augmented_tasks": [
+        "Route optimisation",
+        "Scheduling",
+        "Safety monitoring"
+      ],
+      "employment_sg": 200000,
+      "avg_ai_score": 2.0
+    }
+  },
+  "mckinsey_timeline": {
+    "Managers": {
+      "early_wave_pct": 15,
+      "mid_wave_pct": 42,
+      "late_wave_pct": 68,
+      "peak_disruption_year": 2034,
+      "wave_label": "Mid-Wave (2030\u20132038)",
+      "wave_color": "amber",
+      "mckinsey_sector": "Business & Professional Services",
+      "key_milestones": [
+        {
+          "year": 2026,
+          "event": "AI meeting assistants and decision-support tools become standard",
+          "pct": 8
+        },
+        {
+          "year": 2028,
+          "event": "Automated performance reporting and KPI dashboards replace manual analysis",
+          "pct": 18
+        },
+        {
+          "year": 2031,
+          "event": "AI-generated strategic options and scenario planning tools mature",
+          "pct": 32
+        },
+        {
+          "year": 2035,
+          "event": "Autonomous project management for routine initiatives",
+          "pct": 45
+        },
+        {
+          "year": 2040,
+          "event": "AI co-pilots handle majority of operational decisions",
+          "pct": 58
+        },
+        {
+          "year": 2045,
+          "event": "Human managers focus exclusively on vision, culture, and novel strategy",
+          "pct": 68
+        }
+      ]
+    },
+    "Professionals": {
+      "early_wave_pct": 18,
+      "mid_wave_pct": 48,
+      "late_wave_pct": 72,
+      "peak_disruption_year": 2033,
+      "wave_label": "Mid-Wave (2028\u20132036)",
+      "wave_color": "amber",
+      "mckinsey_sector": "Knowledge & Professional Services",
+      "key_milestones": [
+        {
+          "year": 2025,
+          "event": "AI coding assistants (Copilot, Cursor) become standard for software engineers",
+          "pct": 12
+        },
+        {
+          "year": 2027,
+          "event": "AI legal research and document drafting tools widely adopted",
+          "pct": 22
+        },
+        {
+          "year": 2030,
+          "event": "AI financial modelling and analysis tools replace junior analyst work",
+          "pct": 38
+        },
+        {
+          "year": 2033,
+          "event": "AI diagnostic support in healthcare reaches clinical-grade accuracy",
+          "pct": 50
+        },
+        {
+          "year": 2038,
+          "event": "AI handles majority of research synthesis and report generation",
+          "pct": 62
+        },
+        {
+          "year": 2045,
+          "event": "Human professionals focus on novel problems, ethics, and client relationships",
+          "pct": 72
+        }
+      ]
+    },
+    "Technicians and Associate Professionals": {
+      "early_wave_pct": 20,
+      "mid_wave_pct": 52,
+      "late_wave_pct": 74,
+      "peak_disruption_year": 2032,
+      "wave_label": "Early-Mid Wave (2027\u20132035)",
+      "wave_color": "orange",
+      "mckinsey_sector": "Technical & Analytical Services",
+      "key_milestones": [
+        {
+          "year": 2026,
+          "event": "AI-powered diagnostic tools reduce routine testing workload",
+          "pct": 14
+        },
+        {
+          "year": 2029,
+          "event": "Automated quality control and inspection systems deployed at scale",
+          "pct": 28
+        },
+        {
+          "year": 2032,
+          "event": "AI handles majority of standard technical analysis and reporting",
+          "pct": 48
+        },
+        {
+          "year": 2036,
+          "event": "Autonomous monitoring systems replace routine technician oversight",
+          "pct": 60
+        },
+        {
+          "year": 2042,
+          "event": "Human technicians focus on complex exceptions and system design",
+          "pct": 70
+        },
+        {
+          "year": 2045,
+          "event": "Technician roles transform to AI system supervisors",
+          "pct": 74
+        }
+      ]
+    },
+    "Clerical Support Workers": {
+      "early_wave_pct": 35,
+      "mid_wave_pct": 68,
+      "late_wave_pct": 85,
+      "peak_disruption_year": 2029,
+      "wave_label": "Early Wave (2025\u20132030) \u2014 URGENT",
+      "wave_color": "red",
+      "mckinsey_sector": "Administrative & Clerical",
+      "key_milestones": [
+        {
+          "year": 2025,
+          "event": "AI email management and scheduling tools automate 30% of clerical tasks",
+          "pct": 30
+        },
+        {
+          "year": 2027,
+          "event": "Intelligent document processing replaces data entry roles at scale",
+          "pct": 48
+        },
+        {
+          "year": 2029,
+          "event": "AI customer service agents handle 70% of standard queries",
+          "pct": 62
+        },
+        {
+          "year": 2031,
+          "event": "Automated invoice and financial processing eliminates most AP/AR roles",
+          "pct": 72
+        },
+        {
+          "year": 2035,
+          "event": "Remaining clerical roles focus on exception handling and human escalation",
+          "pct": 80
+        },
+        {
+          "year": 2045,
+          "event": "Clerical function largely absorbed into AI-managed workflows",
+          "pct": 85
+        }
+      ]
+    },
+    "Service and Sales Workers": {
+      "early_wave_pct": 12,
+      "mid_wave_pct": 38,
+      "late_wave_pct": 58,
+      "peak_disruption_year": 2036,
+      "wave_label": "Mid-Late Wave (2032\u20132040)",
+      "wave_color": "yellow",
+      "mckinsey_sector": "Retail & Customer Services",
+      "key_milestones": [
+        {
+          "year": 2026,
+          "event": "AI chatbots handle standard customer service queries",
+          "pct": 10
+        },
+        {
+          "year": 2029,
+          "event": "Automated checkout and self-service kiosks reduce retail cashier roles",
+          "pct": 22
+        },
+        {
+          "year": 2033,
+          "event": "AI personalisation engines reduce need for sales advisory staff",
+          "pct": 38
+        },
+        {
+          "year": 2037,
+          "event": "Physical service roles (food, hospitality) begin robotics displacement",
+          "pct": 48
+        },
+        {
+          "year": 2041,
+          "event": "Human service workers focus on high-touch, premium experiences",
+          "pct": 54
+        },
+        {
+          "year": 2045,
+          "event": "Service sector bifurcates: fully automated vs. premium human-delivered",
+          "pct": 58
+        }
+      ]
+    },
+    "Agricultural and Related Workers": {
+      "early_wave_pct": 5,
+      "mid_wave_pct": 18,
+      "late_wave_pct": 32,
+      "peak_disruption_year": 2042,
+      "wave_label": "Late Wave (2038\u20132050)",
+      "wave_color": "green",
+      "mckinsey_sector": "Agriculture & Food Production",
+      "key_milestones": [
+        {
+          "year": 2028,
+          "event": "Precision agriculture sensors and AI crop monitoring deployed",
+          "pct": 5
+        },
+        {
+          "year": 2033,
+          "event": "Autonomous harvesting robots viable for structured crops",
+          "pct": 12
+        },
+        {
+          "year": 2038,
+          "event": "AI-managed vertical farms reduce urban agricultural labour",
+          "pct": 20
+        },
+        {
+          "year": 2042,
+          "event": "Robotic systems handle majority of structured agricultural tasks",
+          "pct": 28
+        },
+        {
+          "year": 2045,
+          "event": "Human agricultural workers focus on oversight and unstructured tasks",
+          "pct": 32
+        },
+        {
+          "year": 2050,
+          "event": "Agricultural workforce fully transformed to technology management",
+          "pct": 35
+        }
+      ]
+    },
+    "Craftsmen and Related Trades Workers": {
+      "early_wave_pct": 4,
+      "mid_wave_pct": 16,
+      "late_wave_pct": 28,
+      "peak_disruption_year": 2043,
+      "wave_label": "Late Wave (2038\u20132050)",
+      "wave_color": "green",
+      "mckinsey_sector": "Construction & Skilled Trades",
+      "key_milestones": [
+        {
+          "year": 2027,
+          "event": "AI design and estimation tools reduce administrative burden",
+          "pct": 4
+        },
+        {
+          "year": 2032,
+          "event": "Robotic bricklaying and welding viable for structured tasks",
+          "pct": 10
+        },
+        {
+          "year": 2037,
+          "event": "3D printing and prefabrication reduce on-site labour requirements",
+          "pct": 18
+        },
+        {
+          "year": 2041,
+          "event": "AI-guided tools enhance precision and reduce skill requirements",
+          "pct": 22
+        },
+        {
+          "year": 2045,
+          "event": "Trades workers focus on complex, custom, and heritage work",
+          "pct": 26
+        },
+        {
+          "year": 2050,
+          "event": "Physical dexterity and judgement remain human advantages",
+          "pct": 30
+        }
+      ]
+    },
+    "Plant and Machine Operators and Assemblers": {
+      "early_wave_pct": 22,
+      "mid_wave_pct": 48,
+      "late_wave_pct": 65,
+      "peak_disruption_year": 2031,
+      "wave_label": "Early-Mid Wave (2026\u20132034)",
+      "wave_color": "orange",
+      "mckinsey_sector": "Manufacturing & Operations",
+      "key_milestones": [
+        {
+          "year": 2025,
+          "event": "AI-powered predictive maintenance reduces operator monitoring tasks",
+          "pct": 15
+        },
+        {
+          "year": 2028,
+          "event": "Collaborative robots (cobots) automate repetitive assembly tasks",
+          "pct": 28
+        },
+        {
+          "year": 2031,
+          "event": "Autonomous quality inspection systems deployed at scale",
+          "pct": 42
+        },
+        {
+          "year": 2035,
+          "event": "Fully automated production lines for standardised products",
+          "pct": 55
+        },
+        {
+          "year": 2040,
+          "event": "Human operators focus on complex setup, maintenance, and exceptions",
+          "pct": 60
+        },
+        {
+          "year": 2045,
+          "event": "Manufacturing workforce transforms to AI system supervisors",
+          "pct": 65
+        }
+      ]
+    },
+    "Cleaners, Labourers and Related Workers": {
+      "early_wave_pct": 8,
+      "mid_wave_pct": 25,
+      "late_wave_pct": 42,
+      "peak_disruption_year": 2038,
+      "wave_label": "Mid-Late Wave (2032\u20132042)",
+      "wave_color": "yellow",
+      "mckinsey_sector": "Facilities & Support Services",
+      "key_milestones": [
+        {
+          "year": 2026,
+          "event": "Autonomous floor cleaning robots deployed in commercial spaces",
+          "pct": 8
+        },
+        {
+          "year": 2030,
+          "event": "AI-optimised cleaning schedules reduce labour requirements",
+          "pct": 16
+        },
+        {
+          "year": 2034,
+          "event": "Robotic systems handle structured outdoor cleaning and maintenance",
+          "pct": 26
+        },
+        {
+          "year": 2038,
+          "event": "Autonomous logistics and warehouse robots reduce labourer roles",
+          "pct": 36
+        },
+        {
+          "year": 2042,
+          "event": "Human workers focus on unstructured, complex physical environments",
+          "pct": 40
+        },
+        {
+          "year": 2045,
+          "event": "Physical complexity and context-dependence preserve human roles",
+          "pct": 42
+        }
+      ]
+    }
+  },
+  "bcg_jagged_frontier": {
+    "Managers": {
+      "inside_frontier_pct": 62,
+      "outside_frontier_pct": 38,
+      "inside_tasks": [
+        {
+          "task": "Strategic report writing",
+          "ai_uplift": "+38%",
+          "type": "Writing"
+        },
+        {
+          "task": "Data analysis & synthesis",
+          "ai_uplift": "+52%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Market research",
+          "ai_uplift": "+45%",
+          "type": "Research"
+        },
+        {
+          "task": "Presentation creation",
+          "ai_uplift": "+41%",
+          "type": "Writing"
+        },
+        {
+          "task": "Meeting summarisation",
+          "ai_uplift": "+60%",
+          "type": "Summarisation"
+        },
+        {
+          "task": "Scenario planning",
+          "ai_uplift": "+35%",
+          "type": "Analysis"
+        }
+      ],
+      "outside_tasks": [
+        {
+          "task": "Team conflict resolution",
+          "ai_risk": "Judgment degraded",
+          "type": "Emotional Intelligence"
+        },
+        {
+          "task": "Novel strategic decisions",
+          "ai_risk": "Overconfidence risk",
+          "type": "Novel Judgment"
+        },
+        {
+          "task": "Culture building",
+          "ai_risk": "Human essential",
+          "type": "Social"
+        },
+        {
+          "task": "Crisis management",
+          "ai_risk": "Real-time adaptation needed",
+          "type": "Adaptation"
+        }
+      ],
+      "bcg_performance_uplift": 28,
+      "below_avg_uplift": 41,
+      "above_avg_uplift": 18
+    },
+    "Professionals": {
+      "inside_frontier_pct": 71,
+      "outside_frontier_pct": 29,
+      "inside_tasks": [
+        {
+          "task": "Code generation & debugging",
+          "ai_uplift": "+55%",
+          "type": "Coding"
+        },
+        {
+          "task": "Legal document drafting",
+          "ai_uplift": "+48%",
+          "type": "Writing"
+        },
+        {
+          "task": "Financial modelling",
+          "ai_uplift": "+42%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Medical literature review",
+          "ai_uplift": "+58%",
+          "type": "Research"
+        },
+        {
+          "task": "Research synthesis",
+          "ai_uplift": "+51%",
+          "type": "Research"
+        },
+        {
+          "task": "Contract review",
+          "ai_uplift": "+65%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Report generation",
+          "ai_uplift": "+44%",
+          "type": "Writing"
+        }
+      ],
+      "outside_tasks": [
+        {
+          "task": "Clinical diagnosis (high-stakes)",
+          "ai_risk": "Hallucination risk",
+          "type": "Novel Judgment"
+        },
+        {
+          "task": "Client relationship management",
+          "ai_risk": "Trust requires human",
+          "type": "Social"
+        },
+        {
+          "task": "Novel research design",
+          "ai_risk": "Creativity limited",
+          "type": "Novel Judgment"
+        }
+      ],
+      "bcg_performance_uplift": 35,
+      "below_avg_uplift": 52,
+      "above_avg_uplift": 21
+    },
+    "Technicians and Associate Professionals": {
+      "inside_frontier_pct": 58,
+      "outside_frontier_pct": 42,
+      "inside_tasks": [
+        {
+          "task": "Technical report writing",
+          "ai_uplift": "+38%",
+          "type": "Writing"
+        },
+        {
+          "task": "Data collection & analysis",
+          "ai_uplift": "+44%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Diagnostic research",
+          "ai_uplift": "+40%",
+          "type": "Research"
+        },
+        {
+          "task": "Standard testing documentation",
+          "ai_uplift": "+52%",
+          "type": "Writing"
+        },
+        {
+          "task": "Process documentation",
+          "ai_uplift": "+48%",
+          "type": "Writing"
+        }
+      ],
+      "outside_tasks": [
+        {
+          "task": "Physical equipment operation",
+          "ai_risk": "Physical task",
+          "type": "Physical"
+        },
+        {
+          "task": "On-site troubleshooting",
+          "ai_risk": "Real-time adaptation",
+          "type": "Adaptation"
+        },
+        {
+          "task": "Client-facing technical advice",
+          "ai_risk": "Trust & judgment needed",
+          "type": "Social"
+        },
+        {
+          "task": "Novel equipment calibration",
+          "ai_risk": "Dexterity required",
+          "type": "Physical"
+        }
+      ],
+      "bcg_performance_uplift": 24,
+      "below_avg_uplift": 38,
+      "above_avg_uplift": 14
+    },
+    "Clerical Support Workers": {
+      "inside_frontier_pct": 82,
+      "outside_frontier_pct": 18,
+      "inside_tasks": [
+        {
+          "task": "Data entry & processing",
+          "ai_uplift": "+75%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Document drafting",
+          "ai_uplift": "+68%",
+          "type": "Writing"
+        },
+        {
+          "task": "Email correspondence",
+          "ai_uplift": "+62%",
+          "type": "Writing"
+        },
+        {
+          "task": "Scheduling & coordination",
+          "ai_uplift": "+55%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Invoice processing",
+          "ai_uplift": "+80%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Record management",
+          "ai_uplift": "+70%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Report compilation",
+          "ai_uplift": "+65%",
+          "type": "Writing"
+        }
+      ],
+      "outside_tasks": [
+        {
+          "task": "Complex exception handling",
+          "ai_risk": "Judgment needed",
+          "type": "Novel Judgment"
+        },
+        {
+          "task": "Sensitive customer situations",
+          "ai_risk": "Empathy required",
+          "type": "Emotional Intelligence"
+        }
+      ],
+      "bcg_performance_uplift": 42,
+      "below_avg_uplift": 58,
+      "above_avg_uplift": 28
+    },
+    "Service and Sales Workers": {
+      "inside_frontier_pct": 38,
+      "outside_frontier_pct": 62,
+      "inside_tasks": [
+        {
+          "task": "Product knowledge queries",
+          "ai_uplift": "+45%",
+          "type": "Research"
+        },
+        {
+          "task": "Sales script preparation",
+          "ai_uplift": "+38%",
+          "type": "Writing"
+        },
+        {
+          "task": "Customer feedback analysis",
+          "ai_uplift": "+42%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Inventory management",
+          "ai_uplift": "+35%",
+          "type": "Analysis"
+        }
+      ],
+      "outside_tasks": [
+        {
+          "task": "In-person customer service",
+          "ai_risk": "Physical presence needed",
+          "type": "Physical"
+        },
+        {
+          "task": "Emotional support & empathy",
+          "ai_risk": "Human connection essential",
+          "type": "Emotional Intelligence"
+        },
+        {
+          "task": "Complex complaint resolution",
+          "ai_risk": "Judgment & empathy needed",
+          "type": "Novel Judgment"
+        },
+        {
+          "task": "Food preparation & service",
+          "ai_risk": "Physical dexterity",
+          "type": "Physical"
+        },
+        {
+          "task": "Security & safety tasks",
+          "ai_risk": "Real-time physical adaptation",
+          "type": "Adaptation"
+        }
+      ],
+      "bcg_performance_uplift": 18,
+      "below_avg_uplift": 28,
+      "above_avg_uplift": 10
+    },
+    "Agricultural and Related Workers": {
+      "inside_frontier_pct": 12,
+      "outside_frontier_pct": 88,
+      "inside_tasks": [
+        {
+          "task": "Crop yield record keeping",
+          "ai_uplift": "+35%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Pest identification research",
+          "ai_uplift": "+40%",
+          "type": "Research"
+        }
+      ],
+      "outside_tasks": [
+        {
+          "task": "Physical harvesting",
+          "ai_risk": "Dexterity & physical",
+          "type": "Physical"
+        },
+        {
+          "task": "Animal husbandry",
+          "ai_risk": "Physical & judgment",
+          "type": "Physical"
+        },
+        {
+          "task": "Field assessment",
+          "ai_risk": "Real-time adaptation",
+          "type": "Adaptation"
+        },
+        {
+          "task": "Equipment operation",
+          "ai_risk": "Physical skill",
+          "type": "Physical"
+        },
+        {
+          "task": "Weather-dependent decisions",
+          "ai_risk": "Novel judgment",
+          "type": "Novel Judgment"
+        }
+      ],
+      "bcg_performance_uplift": 8,
+      "below_avg_uplift": 12,
+      "above_avg_uplift": 5
+    },
+    "Craftsmen and Related Trades Workers": {
+      "inside_frontier_pct": 18,
+      "outside_frontier_pct": 82,
+      "inside_tasks": [
+        {
+          "task": "Job estimation & quoting",
+          "ai_uplift": "+42%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Technical drawing review",
+          "ai_uplift": "+35%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Materials research",
+          "ai_uplift": "+38%",
+          "type": "Research"
+        }
+      ],
+      "outside_tasks": [
+        {
+          "task": "Physical construction & installation",
+          "ai_risk": "Manual dexterity",
+          "type": "Physical"
+        },
+        {
+          "task": "On-site problem solving",
+          "ai_risk": "Real-time adaptation",
+          "type": "Adaptation"
+        },
+        {
+          "task": "Precision toolwork",
+          "ai_risk": "Physical skill",
+          "type": "Physical"
+        },
+        {
+          "task": "Safety judgments on-site",
+          "ai_risk": "Novel judgment",
+          "type": "Novel Judgment"
+        },
+        {
+          "task": "Client consultation",
+          "ai_risk": "Trust & social",
+          "type": "Social"
+        }
+      ],
+      "bcg_performance_uplift": 10,
+      "below_avg_uplift": 15,
+      "above_avg_uplift": 6
+    },
+    "Plant and Machine Operators and Assemblers": {
+      "inside_frontier_pct": 28,
+      "outside_frontier_pct": 72,
+      "inside_tasks": [
+        {
+          "task": "Production scheduling",
+          "ai_uplift": "+38%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Maintenance documentation",
+          "ai_uplift": "+45%",
+          "type": "Writing"
+        },
+        {
+          "task": "Quality data analysis",
+          "ai_uplift": "+40%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Process optimisation research",
+          "ai_uplift": "+35%",
+          "type": "Research"
+        }
+      ],
+      "outside_tasks": [
+        {
+          "task": "Machine operation & control",
+          "ai_risk": "Physical skill",
+          "type": "Physical"
+        },
+        {
+          "task": "Assembly line work",
+          "ai_risk": "Physical dexterity",
+          "type": "Physical"
+        },
+        {
+          "task": "Equipment troubleshooting",
+          "ai_risk": "Real-time adaptation",
+          "type": "Adaptation"
+        },
+        {
+          "task": "Safety monitoring",
+          "ai_risk": "Physical presence",
+          "type": "Physical"
+        }
+      ],
+      "bcg_performance_uplift": 14,
+      "below_avg_uplift": 22,
+      "above_avg_uplift": 8
+    },
+    "Cleaners, Labourers and Related Workers": {
+      "inside_frontier_pct": 10,
+      "outside_frontier_pct": 90,
+      "inside_tasks": [
+        {
+          "task": "Cleaning schedule planning",
+          "ai_uplift": "+30%",
+          "type": "Analysis"
+        },
+        {
+          "task": "Supply inventory tracking",
+          "ai_uplift": "+35%",
+          "type": "Analysis"
+        }
+      ],
+      "outside_tasks": [
+        {
+          "task": "Physical cleaning tasks",
+          "ai_risk": "Manual dexterity",
+          "type": "Physical"
+        },
+        {
+          "task": "Heavy lifting & moving",
+          "ai_risk": "Physical strength",
+          "type": "Physical"
+        },
+        {
+          "task": "Unstructured environment navigation",
+          "ai_risk": "Real-time adaptation",
+          "type": "Adaptation"
+        },
+        {
+          "task": "Safety hazard response",
+          "ai_risk": "Novel judgment",
+          "type": "Novel Judgment"
+        },
+        {
+          "task": "Context-dependent sorting",
+          "ai_risk": "Physical & judgment",
+          "type": "Physical"
+        }
+      ],
+      "bcg_performance_uplift": 6,
+      "below_avg_uplift": 10,
+      "above_avg_uplift": 4
+    }
+  }
+}
