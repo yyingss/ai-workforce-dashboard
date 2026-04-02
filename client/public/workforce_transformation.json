@@ -3,7 +3,7 @@
     {
       "id": "ai_solutions_architect",
       "title": "AI Solutions Architect",
-      "category": "Technical",
+      "category": "Technology",
       "demand_growth": "+68% by 2027",
       "sg_median_salary": "S$120,000\u2013180,000",
       "sg_job_postings_growth": "+142% (2023\u20132025)",
@@ -53,12 +53,6 @@
           "title": "Cloud Specialist",
           "ai_score": 9.2,
           "transition_effort": "Low \u2014 3\u20136 months"
-        },
-        {
-          "ssoc": "25190",
-          "title": "Software & Applications Developer",
-          "ai_score": 9.0,
-          "transition_effort": "Low \u2014 3\u20136 months"
         }
       ],
       "sg_programmes": [
@@ -72,7 +66,7 @@
     {
       "id": "ai_product_manager",
       "title": "AI Product Manager",
-      "category": "Product & Strategy",
+      "category": "Technology",
       "demand_growth": "+55% by 2027",
       "sg_median_salary": "S$100,000\u2013160,000",
       "sg_job_postings_growth": "+98% (2023\u20132025)",
@@ -103,11 +97,6 @@
           "skill": "Ethical AI & bias assessment",
           "type": "Business",
           "priority": "High"
-        },
-        {
-          "skill": "Cross-functional leadership",
-          "type": "Human",
-          "priority": "High"
         }
       ],
       "feeder_roles": [
@@ -116,12 +105,6 @@
           "title": "ICT Product Design Manager",
           "ai_score": 8.5,
           "transition_effort": "Low \u2014 3\u20136 months"
-        },
-        {
-          "ssoc": "24311",
-          "title": "Advertising & Marketing Manager",
-          "ai_score": 6.5,
-          "transition_effort": "Medium \u2014 6\u20139 months"
         },
         {
           "ssoc": "21222",
@@ -133,133 +116,53 @@
       "sg_programmes": [
         "NUS Product Management (AI Track)",
         "SMU AI for Business Leaders",
-        "SkillsFuture Career Transition Programme (SCTP) \u2014 Digital Product"
+        "SkillsFuture SCTP \u2014 Digital Product"
       ],
       "redesigned_from": "Product Manager / Business Analyst",
       "wef_category": "Technology"
     },
     {
-      "id": "human_ai_collaboration_specialist",
-      "title": "Human-AI Collaboration Specialist",
-      "category": "Organisational Design",
-      "demand_growth": "+120% by 2027",
-      "sg_median_salary": "S$80,000\u2013130,000",
-      "sg_job_postings_growth": "+210% (2023\u20132025)",
-      "description": "Redesigns workflows and job roles to optimise human-AI task allocation. Identifies where AI augments vs. replaces, designs handoff protocols, and measures productivity outcomes.",
-      "why_complementary": "Requires deep organisational knowledge, change management expertise, and empathy for worker concerns \u2014 uniquely human capabilities.",
+      "id": "mlops_engineer",
+      "title": "AI Operations Manager (MLOps)",
+      "category": "Technology",
+      "demand_growth": "+110% by 2027",
+      "sg_median_salary": "S$95,000\u2013155,000",
+      "sg_job_postings_growth": "+195% (2023\u20132025)",
+      "description": "Manages deployment, monitoring, and continuous improvement of AI models in production. Ensures model reliability, detects drift, and manages retraining pipelines.",
+      "why_complementary": "Operational judgement, incident response, and cross-team coordination require human accountability and contextual decision-making.",
       "core_skills": [
         {
-          "skill": "Workflow analysis & process redesign",
-          "type": "Business",
-          "priority": "Critical"
-        },
-        {
-          "skill": "AI tool evaluation & deployment",
+          "skill": "MLOps platforms (MLflow, Kubeflow, SageMaker)",
           "type": "Technical",
           "priority": "Critical"
         },
         {
-          "skill": "Change management & communication",
-          "type": "Human",
+          "skill": "Model monitoring & drift detection",
+          "type": "Technical",
           "priority": "Critical"
         },
         {
-          "skill": "Performance measurement & OKRs",
-          "type": "Business",
+          "skill": "CI/CD pipelines for ML",
+          "type": "Technical",
           "priority": "High"
         },
         {
-          "skill": "Job design & competency frameworks",
-          "type": "Business",
+          "skill": "Incident management & SRE",
+          "type": "Technical",
           "priority": "High"
         },
         {
-          "skill": "Training needs analysis",
+          "skill": "Cross-functional coordination",
           "type": "Human",
-          "priority": "Medium"
+          "priority": "High"
         }
       ],
       "feeder_roles": [
         {
-          "ssoc": "12131",
-          "title": "Human Resource Manager",
-          "ai_score": 6.2,
-          "transition_effort": "Medium \u2014 6\u20139 months"
-        },
-        {
-          "ssoc": "24211",
-          "title": "Management Consultant",
-          "ai_score": 6.8,
-          "transition_effort": "Medium \u2014 6\u20139 months"
-        },
-        {
-          "ssoc": "24221",
-          "title": "Training & Development Professional",
-          "ai_score": 5.5,
-          "transition_effort": "Medium \u2014 9\u201312 months"
-        }
-      ],
-      "sg_programmes": [
-        "MOM Job Redesign Grant (up to S$150K)",
-        "NTUC CTC Grant",
-        "SkillsFuture for Enterprise \u2014 Workforce Transformation"
-      ],
-      "redesigned_from": "HR Manager / Organisational Development Specialist",
-      "wef_category": "Business & Management"
-    },
-    {
-      "id": "ai_data_curator",
-      "title": "AI Data Curator & Quality Engineer",
-      "category": "Data",
-      "demand_growth": "+85% by 2027",
-      "sg_median_salary": "S$75,000\u2013120,000",
-      "sg_job_postings_growth": "+156% (2023\u20132025)",
-      "description": "Ensures AI models are trained on high-quality, representative, and ethically sourced data. Designs labelling pipelines, audits for bias, and maintains data governance frameworks.",
-      "why_complementary": "Requires contextual judgement, domain expertise, and ethical reasoning that AI cannot self-apply to its own training data.",
-      "core_skills": [
-        {
-          "skill": "Data labelling & annotation management",
-          "type": "Technical",
-          "priority": "Critical"
-        },
-        {
-          "skill": "Data quality frameworks & validation",
-          "type": "Technical",
-          "priority": "Critical"
-        },
-        {
-          "skill": "Bias detection & fairness auditing",
-          "type": "Technical",
-          "priority": "High"
-        },
-        {
-          "skill": "Domain expertise (industry-specific)",
-          "type": "Business",
-          "priority": "High"
-        },
-        {
-          "skill": "SQL & data pipeline tools",
-          "type": "Technical",
-          "priority": "High"
-        },
-        {
-          "skill": "Documentation & governance",
-          "type": "Business",
-          "priority": "Medium"
-        }
-      ],
-      "feeder_roles": [
-        {
-          "ssoc": "21231",
-          "title": "Statistical Officer / Data Analyst",
-          "ai_score": 8.5,
+          "ssoc": "25121",
+          "title": "Software Developer",
+          "ai_score": 9.0,
           "transition_effort": "Low \u2014 3\u20136 months"
-        },
-        {
-          "ssoc": "41320",
-          "title": "Data Entry Clerk",
-          "ai_score": 9.5,
-          "transition_effort": "Medium \u2014 9\u201312 months"
         },
         {
           "ssoc": "21222",
@@ -269,81 +172,302 @@
         }
       ],
       "sg_programmes": [
-        "SkillsFuture Data Engineering (Coursera/edX)",
-        "PDPC Data Protection Officer Certification",
-        "AI Singapore AI Apprenticeship Programme (AIAP)"
+        "AWS MLOps Engineering (SkillsFuture)",
+        "Google Professional MLOps Engineer",
+        "AISG AI Apprenticeship Programme"
       ],
-      "redesigned_from": "Data Analyst / Database Administrator",
+      "redesigned_from": "DevOps Engineer / Data Scientist",
       "wef_category": "Technology"
     },
     {
-      "id": "ai_ethics_governance_officer",
-      "title": "AI Ethics & Governance Officer",
-      "category": "Governance & Risk",
-      "demand_growth": "+95% by 2027",
-      "sg_median_salary": "S$90,000\u2013150,000",
-      "sg_job_postings_growth": "+178% (2023\u20132025)",
-      "description": "Develops and enforces responsible AI policies, conducts algorithmic impact assessments, and ensures compliance with Singapore's AI governance frameworks (PDPA, Model AI Governance Framework).",
-      "why_complementary": "Ethical reasoning, legal interpretation, and stakeholder trust-building are irreducibly human \u2014 AI cannot govern itself.",
+      "id": "ai_security_specialist",
+      "title": "AI Security & Red Team Specialist",
+      "category": "Technology",
+      "demand_growth": "+88% by 2027",
+      "sg_median_salary": "S$100,000\u2013160,000",
+      "sg_job_postings_growth": "+167% (2023\u20132025)",
+      "description": "Identifies vulnerabilities in AI systems including prompt injection, model poisoning, and adversarial attacks. Develops defences and conducts red-team exercises on LLM deployments.",
+      "why_complementary": "Adversarial creativity, contextual threat modelling, and ethical hacking require human ingenuity that AI cannot fully replicate against itself.",
       "core_skills": [
         {
-          "skill": "AI governance frameworks (PDPA, IMDA)",
-          "type": "Business",
-          "priority": "Critical"
-        },
-        {
-          "skill": "Algorithmic impact assessment",
+          "skill": "LLM adversarial attack techniques",
           "type": "Technical",
           "priority": "Critical"
         },
         {
-          "skill": "Risk management & compliance",
-          "type": "Business",
+          "skill": "Penetration testing & red teaming",
+          "type": "Technical",
           "priority": "Critical"
         },
         {
-          "skill": "Stakeholder engagement & policy writing",
+          "skill": "AI model security auditing",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Threat modelling & risk assessment",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Security frameworks (OWASP LLM Top 10)",
+          "type": "Technical",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "35122",
+          "title": "IT Security Technician",
+          "ai_score": 7.5,
+          "transition_effort": "Low \u2014 3\u20136 months"
+        },
+        {
+          "ssoc": "25121",
+          "title": "Software Developer",
+          "ai_score": 9.0,
+          "transition_effort": "Medium \u2014 6\u20139 months"
+        }
+      ],
+      "sg_programmes": [
+        "CREST Certified AI Security Tester",
+        "IMDA Cybersecurity Talent Programme",
+        "CSA Singapore AI Security Framework"
+      ],
+      "redesigned_from": "Cybersecurity Analyst / Penetration Tester",
+      "wef_category": "Technology"
+    },
+    {
+      "id": "ai_financial_strategist",
+      "title": "AI Financial Strategist",
+      "category": "Finance & Banking",
+      "demand_growth": "+55% by 2027",
+      "sg_median_salary": "S$110,000\u2013170,000",
+      "sg_job_postings_growth": "+112% (2023\u20132025)",
+      "description": "Uses AI-powered scenario modelling, alternative data, and real-time analytics to advise clients and leadership on strategic financial decisions. Focuses on interpretation, not computation.",
+      "why_complementary": "Client trust, fiduciary responsibility, and strategic narrative require human judgement and relationship capital that AI cannot substitute.",
+      "core_skills": [
+        {
+          "skill": "AI-powered financial modelling tools",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Alternative data & ESG analysis",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "Executive advisory & storytelling",
           "type": "Human",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Regulatory compliance (MAS)",
+          "type": "Business",
           "priority": "High"
         },
         {
-          "skill": "Technical AI literacy (model auditing)",
-          "type": "Technical",
-          "priority": "High"
-        },
-        {
-          "skill": "Legal & regulatory analysis",
+          "skill": "Scenario planning & stress testing",
           "type": "Business",
           "priority": "High"
         }
       ],
       "feeder_roles": [
         {
-          "ssoc": "24252",
-          "title": "Intellectual Property Examiner",
+          "ssoc": "24131",
+          "title": "Financial Analyst",
           "ai_score": 8.5,
-          "transition_effort": "Medium \u2014 6\u20139 months"
+          "transition_effort": "Low \u2014 3\u20136 months"
         },
         {
-          "ssoc": "24121",
-          "title": "Legal Professional",
-          "ai_score": 7.5,
+          "ssoc": "24143",
+          "title": "Financial Derivatives Dealer",
+          "ai_score": 8.5,
           "transition_effort": "Medium \u2014 6\u20139 months"
+        }
+      ],
+      "sg_programmes": [
+        "IBF-STS Financial Technology Certification",
+        "CFA Institute AI in Investment Management",
+        "MAS FinTech Talent Programme"
+      ],
+      "redesigned_from": "Financial Analyst / Investment Banker",
+      "wef_category": "Finance"
+    },
+    {
+      "id": "regtech_specialist",
+      "title": "RegTech & AI Compliance Specialist",
+      "category": "Finance & Banking",
+      "demand_growth": "+72% by 2027",
+      "sg_median_salary": "S$90,000\u2013140,000",
+      "sg_job_postings_growth": "+138% (2023\u20132025)",
+      "description": "Deploys AI-powered regulatory monitoring, transaction surveillance, and compliance reporting tools. Interprets AI-flagged anomalies and makes final compliance determinations.",
+      "why_complementary": "Regulatory interpretation, enforcement discretion, and accountability for compliance decisions are irreducibly human responsibilities.",
+      "core_skills": [
+        {
+          "skill": "AI-powered AML/KYC tools",
+          "type": "Technical",
+          "priority": "Critical"
         },
+        {
+          "skill": "MAS regulatory frameworks",
+          "type": "Business",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Transaction monitoring & surveillance",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "Risk-based compliance methodology",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Regulatory reporting & documentation",
+          "type": "Business",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
         {
           "ssoc": "24151",
           "title": "Compliance Officer",
           "ai_score": 7.8,
           "transition_effort": "Low \u2014 3\u20136 months"
+        },
+        {
+          "ssoc": "33160",
+          "title": "Financial Services Back Office Administrator",
+          "ai_score": 8.5,
+          "transition_effort": "Medium \u2014 6\u20139 months"
         }
       ],
       "sg_programmes": [
-        "IMDA AI Governance & Ethics (SkillsFuture)",
         "ISCA AI in Finance Governance",
-        "NUS Centre for Trusted Internet & Community"
+        "IBF RegTech Certification",
+        "MAS Compliance Culture Programme"
       ],
-      "redesigned_from": "Compliance Officer / Legal Counsel",
-      "wef_category": "Business & Management"
+      "redesigned_from": "Compliance Officer / AML Analyst",
+      "wef_category": "Finance"
+    },
+    {
+      "id": "ai_wealth_advisor",
+      "title": "AI-Augmented Wealth Advisor",
+      "category": "Finance & Banking",
+      "demand_growth": "+45% by 2027",
+      "sg_median_salary": "S$85,000\u2013150,000",
+      "sg_job_postings_growth": "+87% (2023\u20132025)",
+      "description": "Uses AI-powered portfolio optimisation and risk profiling tools to deliver hyper-personalised wealth management. Focuses on client relationships, life goals planning, and complex financial decisions.",
+      "why_complementary": "Emotional intelligence, trust-building, and understanding clients' life circumstances and values cannot be replicated by AI.",
+      "core_skills": [
+        {
+          "skill": "AI portfolio management platforms (Betterment, Wealthfront APIs)",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "Client relationship management",
+          "type": "Human",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Life goals financial planning",
+          "type": "Business",
+          "priority": "Critical"
+        },
+        {
+          "skill": "MAS RES licensing",
+          "type": "Business",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Behavioural finance & investor psychology",
+          "type": "Human",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "24131",
+          "title": "Financial Analyst",
+          "ai_score": 8.5,
+          "transition_effort": "Medium \u2014 6\u20139 months"
+        },
+        {
+          "ssoc": "33151",
+          "title": "Intangible Asset Valuer",
+          "ai_score": 7.5,
+          "transition_effort": "Medium \u2014 9\u201312 months"
+        }
+      ],
+      "sg_programmes": [
+        "IBF Certified Financial Planner (CFP)",
+        "MAS FinTech Talent Programme",
+        "CFA Institute Wealth Management"
+      ],
+      "redesigned_from": "Financial Adviser / Relationship Manager",
+      "wef_category": "Finance"
+    },
+    {
+      "id": "ai_legal_strategist",
+      "title": "AI-Augmented Legal Strategist",
+      "category": "Legal",
+      "demand_growth": "+52% by 2027",
+      "sg_median_salary": "S$110,000\u2013200,000",
+      "sg_job_postings_growth": "+95% (2023\u20132025)",
+      "description": "Leverages AI for contract review, legal research, and due diligence while focusing human expertise on strategy, negotiation, and client counsel. Specialises in AI/tech law as a growth area.",
+      "why_complementary": "Courtroom advocacy, client trust, ethical judgement, and accountability for legal outcomes are irreducibly human.",
+      "core_skills": [
+        {
+          "skill": "Legal AI tools (Harvey, Lexis+AI, Clio)",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Strategic legal counsel & negotiation",
+          "type": "Human",
+          "priority": "Critical"
+        },
+        {
+          "skill": "AI governance & technology law",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Client advisory & relationship management",
+          "type": "Human",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Contract lifecycle management",
+          "type": "Business",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "24121",
+          "title": "Legal Professional",
+          "ai_score": 7.5,
+          "transition_effort": "Low \u2014 3\u20136 months"
+        },
+        {
+          "ssoc": "34110",
+          "title": "Legal Associate Professional",
+          "ai_score": 8.5,
+          "transition_effort": "Medium \u2014 6\u20139 months"
+        }
+      ],
+      "sg_programmes": [
+        "Singapore Academy of Law (SAL) Tech & Law",
+        "NUS Law AI & Technology Module",
+        "SkillsFuture Legal Tech"
+      ],
+      "redesigned_from": "Lawyer / Legal Counsel",
+      "wef_category": "Legal"
     },
     {
       "id": "clinical_ai_specialist",
@@ -379,11 +503,6 @@
           "skill": "Clinical staff training",
           "type": "Human",
           "priority": "High"
-        },
-        {
-          "skill": "Regulatory compliance (MOH)",
-          "type": "Business",
-          "priority": "High"
         }
       ],
       "feeder_roles": [
@@ -398,30 +517,82 @@
           "title": "Medical Imaging Technologist",
           "ai_score": 5.8,
           "transition_effort": "Medium \u2014 6\u20139 months"
+        }
+      ],
+      "sg_programmes": [
+        "MOH/MOHT AI Programmes",
+        "NUS Health Informatics Certificate",
+        "SkillsFuture Health Sciences (AI Track)"
+      ],
+      "redesigned_from": "Nurse / Medical Technologist",
+      "wef_category": "Healthcare"
+    },
+    {
+      "id": "health_data_scientist",
+      "title": "Health Data Scientist",
+      "category": "Healthcare",
+      "demand_growth": "+80% by 2027",
+      "sg_median_salary": "S$90,000\u2013145,000",
+      "sg_job_postings_growth": "+155% (2023\u20132025)",
+      "description": "Analyses population health data, clinical trial results, and genomic datasets using AI to identify disease patterns, treatment efficacy, and health system optimisation opportunities.",
+      "why_complementary": "Clinical interpretation of data anomalies, ethical oversight of health AI, and communication with medical teams require domain expertise and human judgement.",
+      "core_skills": [
+        {
+          "skill": "Biostatistics & epidemiology",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Python/R for health data analysis",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Electronic health record (EHR) analytics",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "Clinical trial design",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Health data privacy (PDPA/HIPAA)",
+          "type": "Business",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "21222",
+          "title": "Data Scientist",
+          "ai_score": 8.7,
+          "transition_effort": "Medium \u2014 6\u20139 months"
         },
         {
           "ssoc": "22321",
           "title": "Medical Records Officer",
           "ai_score": 7.2,
-          "transition_effort": "Low \u2014 3\u20136 months"
+          "transition_effort": "Medium \u2014 9\u201312 months"
         }
       ],
       "sg_programmes": [
-        "MOH Office for Healthcare Transformation (MOHT) AI Programmes",
-        "NUS Yong Soo Lin School of Medicine \u2014 Health Informatics",
-        "SkillsFuture Health Sciences (AI Track)"
+        "NUS Saw Swee Hock School of Public Health",
+        "AISG Health AI Programme",
+        "MOH Health Informatics Scholarship"
       ],
-      "redesigned_from": "Nurse / Medical Technologist / Health Informatics Officer",
+      "redesigned_from": "Data Scientist / Biostatistician",
       "wef_category": "Healthcare"
     },
     {
-      "id": "ai_augmented_educator",
+      "id": "ai_learning_designer",
       "title": "AI-Augmented Learning Designer",
       "category": "Education",
       "demand_growth": "+48% by 2027",
       "sg_median_salary": "S$65,000\u2013100,000",
       "sg_job_postings_growth": "+88% (2023\u20132025)",
-      "description": "Designs personalised AI-powered learning experiences. Uses adaptive learning platforms, AI tutors, and data analytics to improve student outcomes while focusing educator time on mentorship and complex problem-solving.",
+      "description": "Designs personalised AI-powered learning experiences using adaptive platforms and AI tutors. Focuses educator time on mentorship, complex problem-solving, and social-emotional development.",
       "why_complementary": "Mentorship, motivation, social-emotional learning, and curriculum judgement require human presence and empathy.",
       "core_skills": [
         {
@@ -440,19 +611,9 @@
           "priority": "High"
         },
         {
-          "skill": "Curriculum development",
-          "type": "Business",
-          "priority": "High"
-        },
-        {
           "skill": "Mentoring & coaching",
           "type": "Human",
           "priority": "Critical"
-        },
-        {
-          "skill": "Accessibility & inclusive design",
-          "type": "Human",
-          "priority": "Medium"
         }
       ],
       "feeder_roles": [
@@ -463,12 +624,6 @@
           "transition_effort": "Medium \u2014 6\u20139 months"
         },
         {
-          "ssoc": "23321",
-          "title": "Secondary School Teacher",
-          "ai_score": 4.5,
-          "transition_effort": "Medium \u2014 6\u20139 months"
-        },
-        {
           "ssoc": "24221",
           "title": "Training & Development Professional",
           "ai_score": 5.5,
@@ -476,7 +631,7 @@
         }
       ],
       "sg_programmes": [
-        "MOE EdTech AI Competency Framework",
+        "MOE EdTech Masterplan 2030",
         "SkillsFuture Education Technology",
         "NTU Learning Sciences & Technologies"
       ],
@@ -484,76 +639,587 @@
       "wef_category": "Education"
     },
     {
-      "id": "ai_operations_manager",
-      "title": "AI Operations Manager (MLOps)",
-      "category": "Technical Operations",
-      "demand_growth": "+110% by 2027",
-      "sg_median_salary": "S$95,000\u2013155,000",
-      "sg_job_postings_growth": "+195% (2023\u20132025)",
-      "description": "Manages the deployment, monitoring, and continuous improvement of AI models in production. Ensures model reliability, detects drift, manages retraining pipelines, and coordinates between data science and engineering teams.",
-      "why_complementary": "Operational judgement, incident response, and cross-team coordination require human accountability and contextual decision-making.",
+      "id": "human_ai_collaboration_specialist",
+      "title": "Human-AI Collaboration Specialist",
+      "category": "Organisational Design",
+      "demand_growth": "+120% by 2027",
+      "sg_median_salary": "S$80,000\u2013130,000",
+      "sg_job_postings_growth": "+210% (2023\u20132025)",
+      "description": "Redesigns workflows and job roles to optimise human-AI task allocation. Identifies where AI augments vs. replaces, designs handoff protocols, and measures productivity outcomes.",
+      "why_complementary": "Requires deep organisational knowledge, change management expertise, and empathy for worker concerns \u2014 uniquely human capabilities.",
       "core_skills": [
         {
-          "skill": "MLOps platforms (MLflow, Kubeflow, SageMaker)",
-          "type": "Technical",
-          "priority": "Critical"
-        },
-        {
-          "skill": "Model monitoring & drift detection",
-          "type": "Technical",
-          "priority": "Critical"
-        },
-        {
-          "skill": "CI/CD pipelines for ML",
-          "type": "Technical",
-          "priority": "High"
-        },
-        {
-          "skill": "Incident management & SRE",
-          "type": "Technical",
-          "priority": "High"
-        },
-        {
-          "skill": "Cross-functional coordination",
-          "type": "Human",
-          "priority": "High"
-        },
-        {
-          "skill": "Cost optimisation & resource planning",
+          "skill": "Workflow analysis & process redesign",
           "type": "Business",
-          "priority": "Medium"
+          "priority": "Critical"
+        },
+        {
+          "skill": "AI tool evaluation & deployment",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Change management & communication",
+          "type": "Human",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Performance measurement & OKRs",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Job design & competency frameworks",
+          "type": "Business",
+          "priority": "High"
         }
       ],
       "feeder_roles": [
         {
-          "ssoc": "25121",
-          "title": "Software Developer",
-          "ai_score": 9.0,
-          "transition_effort": "Low \u2014 3\u20136 months"
+          "ssoc": "12131",
+          "title": "Human Resource Manager",
+          "ai_score": 6.2,
+          "transition_effort": "Medium \u2014 6\u20139 months"
         },
         {
-          "ssoc": "25233",
-          "title": "Automation & Orchestration Engineer",
-          "ai_score": 8.7,
-          "transition_effort": "Low \u2014 3\u20136 months"
+          "ssoc": "24211",
+          "title": "Management Consultant",
+          "ai_score": 6.8,
+          "transition_effort": "Medium \u2014 6\u20139 months"
+        }
+      ],
+      "sg_programmes": [
+        "MOM Job Redesign Grant (up to S$150K)",
+        "NTUC CTC Grant",
+        "SkillsFuture for Enterprise"
+      ],
+      "redesigned_from": "HR Manager / Organisational Development Specialist",
+      "wef_category": "Business & Management"
+    },
+    {
+      "id": "people_analytics_lead",
+      "title": "People Analytics Lead",
+      "category": "Human Resources",
+      "demand_growth": "+65% by 2027",
+      "sg_median_salary": "S$85,000\u2013130,000",
+      "sg_job_postings_growth": "+125% (2023\u20132025)",
+      "description": "Uses AI-powered workforce analytics to predict attrition, optimise talent deployment, identify skills gaps, and measure the ROI of L&D investments across the organisation.",
+      "why_complementary": "Interpreting people data requires ethical sensitivity, contextual understanding of organisational culture, and empathy that AI cannot independently apply.",
+      "core_skills": [
+        {
+          "skill": "HR analytics platforms (Workday, SAP SuccessFactors)",
+          "type": "Technical",
+          "priority": "Critical"
         },
         {
-          "ssoc": "21222",
-          "title": "Data Scientist",
-          "ai_score": 8.7,
+          "skill": "Predictive attrition modelling",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "Data visualisation & storytelling",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Workforce planning & scenario modelling",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Ethics in people data use",
+          "type": "Human",
+          "priority": "Critical"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "12131",
+          "title": "Human Resource Manager",
+          "ai_score": 6.2,
+          "transition_effort": "Medium \u2014 6\u20139 months"
+        },
+        {
+          "ssoc": "21231",
+          "title": "Statistical Officer / Data Analyst",
+          "ai_score": 8.5,
           "transition_effort": "Low \u2014 3\u20136 months"
         }
       ],
       "sg_programmes": [
-        "AWS MLOps Engineering (SkillsFuture)",
-        "Google Professional MLOps Engineer",
-        "AISG AI Apprenticeship Programme"
+        "SHRI HR Analytics Programme",
+        "SkillsFuture People Analytics",
+        "NUS Business School HR Analytics"
       ],
-      "redesigned_from": "DevOps Engineer / Data Scientist",
-      "wef_category": "Technology"
+      "redesigned_from": "HR Manager / Data Analyst",
+      "wef_category": "Business & Management"
     },
     {
-      "id": "ai_customer_experience_designer",
+      "id": "ai_content_strategist",
+      "title": "AI Content Strategist",
+      "category": "Marketing & Media",
+      "demand_growth": "+58% by 2027",
+      "sg_median_salary": "S$70,000\u2013115,000",
+      "sg_job_postings_growth": "+108% (2023\u20132025)",
+      "description": "Orchestrates AI content generation tools to produce high-volume, personalised content at scale. Focuses on brand voice, audience strategy, and quality oversight \u2014 not manual writing.",
+      "why_complementary": "Brand authenticity, cultural sensitivity, creative direction, and audience empathy require human creative judgement.",
+      "core_skills": [
+        {
+          "skill": "AI writing tools (Claude, GPT-4, Jasper)",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Content strategy & editorial planning",
+          "type": "Business",
+          "priority": "Critical"
+        },
+        {
+          "skill": "SEO & content analytics",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "Brand voice & tone management",
+          "type": "Human",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Multi-channel distribution strategy",
+          "type": "Business",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "24314",
+          "title": "Digital Marketing Professional",
+          "ai_score": 8.5,
+          "transition_effort": "Low \u2014 3\u20136 months"
+        },
+        {
+          "ssoc": "24311",
+          "title": "Marketing Manager",
+          "ai_score": 6.5,
+          "transition_effort": "Medium \u2014 6\u20139 months"
+        }
+      ],
+      "sg_programmes": [
+        "SkillsFuture Digital Marketing",
+        "Google Digital Marketing Certificate",
+        "NTUC LearningHub Content Strategy"
+      ],
+      "redesigned_from": "Copywriter / Digital Marketing Specialist",
+      "wef_category": "Marketing & Media"
+    },
+    {
+      "id": "ai_creative_director",
+      "title": "AI Creative Director",
+      "category": "Marketing & Media",
+      "demand_growth": "+42% by 2027",
+      "sg_median_salary": "S$90,000\u2013150,000",
+      "sg_job_postings_growth": "+78% (2023\u20132025)",
+      "description": "Directs AI-generated visual, video, and audio content for campaigns. Sets creative briefs, curates AI outputs, ensures brand consistency, and makes final creative decisions.",
+      "why_complementary": "Creative vision, cultural sensitivity, client relationship management, and aesthetic judgement are distinctly human capabilities.",
+      "core_skills": [
+        {
+          "skill": "AI image/video generation (Midjourney, Sora, DALL-E)",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Creative direction & brand strategy",
+          "type": "Human",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Campaign concept development",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Client presentation & pitching",
+          "type": "Human",
+          "priority": "High"
+        },
+        {
+          "skill": "IP & copyright management for AI content",
+          "type": "Business",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "24311",
+          "title": "Marketing Manager",
+          "ai_score": 6.5,
+          "transition_effort": "Medium \u2014 6\u20139 months"
+        },
+        {
+          "ssoc": "24314",
+          "title": "Digital Marketing Professional",
+          "ai_score": 8.5,
+          "transition_effort": "Low \u2014 3\u20136 months"
+        }
+      ],
+      "sg_programmes": [
+        "LASALLE AI & Creative Industries",
+        "SkillsFuture Creative Technology",
+        "NTU Wee Kim Wee School of Communication"
+      ],
+      "redesigned_from": "Art Director / Creative Manager",
+      "wef_category": "Marketing & Media"
+    },
+    {
+      "id": "ai_supply_chain_analyst",
+      "title": "AI Supply Chain Intelligence Analyst",
+      "category": "Operations & Logistics",
+      "demand_growth": "+58% by 2027",
+      "sg_median_salary": "S$75,000\u2013120,000",
+      "sg_job_postings_growth": "+102% (2023\u20132025)",
+      "description": "Uses AI-powered demand forecasting, route optimisation, and risk modelling to manage supply chain resilience. Interprets AI recommendations and makes final procurement decisions.",
+      "why_complementary": "Supplier relationships, geopolitical risk assessment, and ethical sourcing decisions require human judgement and accountability.",
+      "core_skills": [
+        {
+          "skill": "AI demand forecasting tools",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Supply chain analytics & simulation",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Procurement & vendor management",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Risk modelling & scenario planning",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Negotiation & supplier relations",
+          "type": "Human",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "13211",
+          "title": "Supply Chain Manager",
+          "ai_score": 6.0,
+          "transition_effort": "Low \u2014 3\u20136 months"
+        },
+        {
+          "ssoc": "33151",
+          "title": "Purchasing Officer",
+          "ai_score": 5.8,
+          "transition_effort": "Medium \u2014 6\u20139 months"
+        }
+      ],
+      "sg_programmes": [
+        "SkillsFuture Supply Chain Management (AI Track)",
+        "APICS CSCP Certification",
+        "EDB SIRI Programme"
+      ],
+      "redesigned_from": "Supply Chain Manager / Logistics Coordinator",
+      "wef_category": "Operations"
+    },
+    {
+      "id": "smart_port_operations_specialist",
+      "title": "Smart Port Operations Specialist",
+      "category": "Operations & Logistics",
+      "demand_growth": "+50% by 2027",
+      "sg_median_salary": "S$70,000\u2013110,000",
+      "sg_job_postings_growth": "+92% (2023\u20132025)",
+      "description": "Manages AI-powered automated port systems including autonomous cranes, AGVs, and predictive maintenance platforms. Oversees human-machine interfaces and exception handling in Singapore's world-leading port operations.",
+      "why_complementary": "Safety oversight, exception handling in complex physical environments, and stakeholder coordination require human presence and judgement.",
+      "core_skills": [
+        {
+          "skill": "Port management systems (CATOS, OPUS)",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Autonomous equipment oversight (AGVs, ARMG)",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Predictive maintenance analytics",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "Safety management & incident response",
+          "type": "Business",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Vessel scheduling & berth planning",
+          "type": "Business",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "13211",
+          "title": "Supply Chain Manager",
+          "ai_score": 6.0,
+          "transition_effort": "Medium \u2014 6\u20139 months"
+        },
+        {
+          "ssoc": "83226",
+          "title": "Private-Hire Car Driver",
+          "ai_score": 3.0,
+          "transition_effort": "High \u2014 12\u201318 months"
+        }
+      ],
+      "sg_programmes": [
+        "PSA Port Operations Training",
+        "MPA Maritime Singapore Scholarship",
+        "SkillsFuture Port Technology"
+      ],
+      "redesigned_from": "Port Operations Officer / Logistics Supervisor",
+      "wef_category": "Operations"
+    },
+    {
+      "id": "smart_manufacturing_engineer",
+      "title": "Smart Manufacturing Engineer",
+      "category": "Manufacturing",
+      "demand_growth": "+62% by 2027",
+      "sg_median_salary": "S$75,000\u2013120,000",
+      "sg_job_postings_growth": "+118% (2023\u20132025)",
+      "description": "Implements and manages AI-powered quality control, predictive maintenance, and process optimisation systems on the factory floor. Bridges IT and OT (operational technology) environments.",
+      "why_complementary": "Physical troubleshooting, safety oversight, and cross-disciplinary engineering judgement in complex manufacturing environments require human expertise.",
+      "core_skills": [
+        {
+          "skill": "Industrial IoT & sensor integration",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "AI-powered quality inspection systems",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Predictive maintenance platforms",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "OT/IT convergence & cybersecurity",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "Lean manufacturing & Six Sigma",
+          "type": "Business",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "74002",
+          "title": "Supervisor (Electrical/Electronic Trades)",
+          "ai_score": 4.5,
+          "transition_effort": "Medium \u2014 9\u201312 months"
+        },
+        {
+          "ssoc": "82139",
+          "title": "Quality Checker/Tester",
+          "ai_score": 4.5,
+          "transition_effort": "Medium \u2014 9\u201312 months"
+        }
+      ],
+      "sg_programmes": [
+        "EDB Advanced Manufacturing Training Centre",
+        "SkillsFuture Industry 4.0",
+        "NTU School of Mechanical & Aerospace Engineering"
+      ],
+      "redesigned_from": "Process Engineer / Quality Inspector",
+      "wef_category": "Manufacturing"
+    },
+    {
+      "id": "digital_twin_engineer",
+      "title": "Digital Twin & Simulation Engineer",
+      "category": "Manufacturing",
+      "demand_growth": "+75% by 2027",
+      "sg_median_salary": "S$85,000\u2013135,000",
+      "sg_job_postings_growth": "+142% (2023\u20132025)",
+      "description": "Creates and maintains AI-powered digital replicas of physical systems \u2014 factories, buildings, infrastructure \u2014 to simulate scenarios, optimise operations, and predict failures before they occur.",
+      "why_complementary": "Domain expertise in physical systems, engineering judgement, and cross-disciplinary collaboration cannot be fully automated.",
+      "core_skills": [
+        {
+          "skill": "Digital twin platforms (Siemens NX, ANSYS)",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Physics-based simulation",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "AI/ML integration with simulation",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "CAD/CAM & 3D modelling",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "Systems engineering & architecture",
+          "type": "Business",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "72000",
+          "title": "Supervisor (Metal/Machinery Trades)",
+          "ai_score": 4.5,
+          "transition_effort": "High \u2014 12\u201318 months"
+        },
+        {
+          "ssoc": "21211",
+          "title": "Mechanical Engineer",
+          "ai_score": 5.5,
+          "transition_effort": "Medium \u2014 6\u20139 months"
+        }
+      ],
+      "sg_programmes": [
+        "A*STAR Advanced Remanufacturing & Technology Centre",
+        "EDB Digital Twin Programme",
+        "NTU School of Mechanical Engineering"
+      ],
+      "redesigned_from": "Mechanical Engineer / Process Engineer",
+      "wef_category": "Manufacturing"
+    },
+    {
+      "id": "ai_policy_analyst",
+      "title": "AI Policy & Governance Analyst",
+      "category": "Government & Public Sector",
+      "demand_growth": "+95% by 2027",
+      "sg_median_salary": "S$80,000\u2013130,000",
+      "sg_job_postings_growth": "+178% (2023\u20132025)",
+      "description": "Develops and enforces responsible AI policies, conducts algorithmic impact assessments, and ensures compliance with Singapore's AI governance frameworks (PDPA, Model AI Governance Framework).",
+      "why_complementary": "Ethical reasoning, legal interpretation, and stakeholder trust-building are irreducibly human \u2014 AI cannot govern itself.",
+      "core_skills": [
+        {
+          "skill": "AI governance frameworks (PDPA, IMDA)",
+          "type": "Business",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Algorithmic impact assessment",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Policy writing & stakeholder engagement",
+          "type": "Human",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Legal & regulatory analysis",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Technical AI literacy (model auditing)",
+          "type": "Technical",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "24151",
+          "title": "Compliance Officer",
+          "ai_score": 7.8,
+          "transition_effort": "Low \u2014 3\u20136 months"
+        },
+        {
+          "ssoc": "24121",
+          "title": "Legal Professional",
+          "ai_score": 7.5,
+          "transition_effort": "Medium \u2014 6\u20139 months"
+        }
+      ],
+      "sg_programmes": [
+        "IMDA AI Governance & Ethics (SkillsFuture)",
+        "NUS Centre for Trusted Internet & Community",
+        "LKY School of Public Policy AI Module"
+      ],
+      "redesigned_from": "Policy Analyst / Compliance Officer",
+      "wef_category": "Government"
+    },
+    {
+      "id": "smart_city_data_analyst",
+      "title": "Smart City Data Analyst",
+      "category": "Government & Public Sector",
+      "demand_growth": "+68% by 2027",
+      "sg_median_salary": "S$75,000\u2013120,000",
+      "sg_job_postings_growth": "+130% (2023\u20132025)",
+      "description": "Analyses data from Singapore's Smart Nation sensor networks, public transport systems, and urban infrastructure to optimise city services and inform policy decisions.",
+      "why_complementary": "Contextual interpretation of urban data, community engagement, and policy translation require human judgement and local knowledge.",
+      "core_skills": [
+        {
+          "skill": "Geospatial analytics (GIS, QGIS)",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "IoT sensor data processing",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "Urban planning fundamentals",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Data visualisation & public communication",
+          "type": "Human",
+          "priority": "High"
+        },
+        {
+          "skill": "Government data governance (PDPA)",
+          "type": "Business",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "21231",
+          "title": "Statistical Officer / Data Analyst",
+          "ai_score": 8.5,
+          "transition_effort": "Low \u2014 3\u20136 months"
+        },
+        {
+          "ssoc": "21211",
+          "title": "Civil/Structural Engineer",
+          "ai_score": 5.5,
+          "transition_effort": "Medium \u2014 9\u201312 months"
+        }
+      ],
+      "sg_programmes": [
+        "GovTech Smart Nation Fellowship",
+        "SLA GeoSpace Academy",
+        "NUS Urban Analytics Lab"
+      ],
+      "redesigned_from": "Data Analyst / Urban Planner",
+      "wef_category": "Government"
+    },
+    {
+      "id": "ai_cx_designer",
       "title": "AI Customer Experience Designer",
       "category": "Customer & Service",
       "demand_growth": "+62% by 2027",
@@ -583,11 +1249,6 @@
           "priority": "High"
         },
         {
-          "skill": "CRM & customer data platforms",
-          "type": "Technical",
-          "priority": "High"
-        },
-        {
           "skill": "Empathy & service design",
           "type": "Human",
           "priority": "Critical"
@@ -605,12 +1266,6 @@
           "title": "Digital Marketing Professional",
           "ai_score": 8.5,
           "transition_effort": "Low \u2014 3\u20136 months"
-        },
-        {
-          "ssoc": "24311",
-          "title": "Marketing Manager",
-          "ai_score": 6.5,
-          "transition_effort": "Medium \u2014 6\u20139 months"
         }
       ],
       "sg_programmes": [
@@ -622,73 +1277,410 @@
       "wef_category": "Customer Service"
     },
     {
-      "id": "ai_supply_chain_analyst",
-      "title": "AI Supply Chain Intelligence Analyst",
-      "category": "Operations & Logistics",
-      "demand_growth": "+58% by 2027",
-      "sg_median_salary": "S$75,000\u2013120,000",
-      "sg_job_postings_growth": "+102% (2023\u20132025)",
-      "description": "Uses AI-powered demand forecasting, route optimisation, and risk modelling to manage supply chain resilience. Interprets AI recommendations and makes final procurement and logistics decisions.",
-      "why_complementary": "Supplier relationships, geopolitical risk assessment, and ethical sourcing decisions require human judgement and accountability.",
+      "id": "ai_retail_merchandiser",
+      "title": "AI-Augmented Retail Merchandiser",
+      "category": "Retail",
+      "demand_growth": "+38% by 2027",
+      "sg_median_salary": "S$55,000\u201390,000",
+      "sg_job_postings_growth": "+65% (2023\u20132025)",
+      "description": "Uses AI-powered demand forecasting, dynamic pricing, and visual merchandising tools to optimise product assortment and inventory. Focuses on supplier relationships and trend interpretation.",
+      "why_complementary": "Trend spotting, supplier negotiation, and understanding cultural consumer preferences require human insight and relationship skills.",
       "core_skills": [
         {
-          "skill": "AI demand forecasting tools",
+          "skill": "AI-powered demand forecasting (Blue Yonder, o9)",
           "type": "Technical",
           "priority": "Critical"
         },
         {
-          "skill": "Supply chain analytics & simulation",
+          "skill": "Dynamic pricing & markdown optimisation",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "Supplier negotiation",
+          "type": "Human",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Consumer trend analysis",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Visual merchandising & planogram",
+          "type": "Business",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "52199",
+          "title": "Retail Sales Worker n.e.c.",
+          "ai_score": 2.5,
+          "transition_effort": "High \u2014 12\u201318 months"
+        },
+        {
+          "ssoc": "13211",
+          "title": "Supply Chain Manager",
+          "ai_score": 6.0,
+          "transition_effort": "Medium \u2014 6\u20139 months"
+        }
+      ],
+      "sg_programmes": [
+        "SkillsFuture Retail Industry (AI Track)",
+        "Singapore Retailers Association Training",
+        "NTUC LearningHub Retail Analytics"
+      ],
+      "redesigned_from": "Retail Buyer / Merchandiser",
+      "wef_category": "Retail"
+    },
+    {
+      "id": "bim_ai_specialist",
+      "title": "BIM & AI Construction Specialist",
+      "category": "Construction",
+      "demand_growth": "+55% by 2027",
+      "sg_median_salary": "S$70,000\u2013115,000",
+      "sg_job_postings_growth": "+98% (2023\u20132025)",
+      "description": "Uses AI-enhanced Building Information Modelling (BIM) to optimise construction design, detect clashes, manage project timelines, and improve safety compliance on Singapore's major infrastructure projects.",
+      "why_complementary": "On-site safety oversight, stakeholder coordination, and contextual engineering judgement in complex built environments require human expertise.",
+      "core_skills": [
+        {
+          "skill": "BIM platforms (Revit, Navisworks, BIM 360)",
           "type": "Technical",
           "priority": "Critical"
         },
         {
-          "skill": "Procurement & vendor management",
-          "type": "Business",
-          "priority": "High"
-        },
-        {
-          "skill": "Risk modelling & scenario planning",
-          "type": "Business",
-          "priority": "High"
-        },
-        {
-          "skill": "ERP systems (SAP, Oracle)",
+          "skill": "AI clash detection & design optimisation",
           "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Construction project management",
+          "type": "Business",
           "priority": "High"
         },
         {
-          "skill": "Negotiation & supplier relations",
+          "skill": "Building regulations & safety standards",
+          "type": "Business",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Stakeholder coordination",
           "type": "Human",
           "priority": "High"
         }
       ],
       "feeder_roles": [
         {
-          "ssoc": "13211",
-          "title": "Supply Chain Manager",
-          "ai_score": 6.0,
-          "transition_effort": "Low \u2014 3\u20136 months"
-        },
-        {
-          "ssoc": "33151",
-          "title": "Purchasing Officer",
-          "ai_score": 5.8,
+          "ssoc": "21211",
+          "title": "Civil/Structural Engineer",
+          "ai_score": 5.5,
           "transition_effort": "Medium \u2014 6\u20139 months"
         },
         {
-          "ssoc": "21231",
-          "title": "Data Analyst",
-          "ai_score": 8.5,
-          "transition_effort": "Low \u2014 3\u20136 months"
+          "ssoc": "72000",
+          "title": "Supervisor (Metal/Machinery Trades)",
+          "ai_score": 4.5,
+          "transition_effort": "High \u2014 12\u201318 months"
         }
       ],
       "sg_programmes": [
-        "SkillsFuture Supply Chain Management (AI Track)",
-        "APICS CSCP Certification",
-        "EDB Smart Industry Readiness Index (SIRI) Programme"
+        "BCA Academy BIM Courses",
+        "SkillsFuture Construction Technology",
+        "NUS School of Design & Environment"
       ],
-      "redesigned_from": "Supply Chain Manager / Logistics Coordinator",
-      "wef_category": "Operations"
+      "redesigned_from": "Civil Engineer / Quantity Surveyor",
+      "wef_category": "Construction"
+    },
+    {
+      "id": "ai_sustainability_analyst",
+      "title": "AI Sustainability & ESG Analyst",
+      "category": "Sustainability",
+      "demand_growth": "+85% by 2027",
+      "sg_median_salary": "S$75,000\u2013125,000",
+      "sg_job_postings_growth": "+158% (2023\u20132025)",
+      "description": "Uses AI to monitor, measure, and report on ESG metrics across supply chains and operations. Identifies decarbonisation opportunities and advises on Singapore's Green Plan 2030 compliance.",
+      "why_complementary": "Stakeholder engagement, materiality assessment, and ethical judgement in sustainability trade-offs require human accountability.",
+      "core_skills": [
+        {
+          "skill": "ESG data platforms (Workiva, Persefoni)",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Carbon accounting & lifecycle analysis",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Singapore Green Plan 2030 frameworks",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Sustainability reporting (GRI, TCFD, ISSB)",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Stakeholder engagement & materiality",
+          "type": "Human",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "21231",
+          "title": "Statistical Officer / Data Analyst",
+          "ai_score": 8.5,
+          "transition_effort": "Medium \u2014 6\u20139 months"
+        },
+        {
+          "ssoc": "24131",
+          "title": "Financial Analyst",
+          "ai_score": 8.5,
+          "transition_effort": "Medium \u2014 6\u20139 months"
+        }
+      ],
+      "sg_programmes": [
+        "NUS Sustainability Programme",
+        "SkillsFuture Green Economy",
+        "SGX ESG Reporting Academy"
+      ],
+      "redesigned_from": "Environmental Consultant / Financial Analyst",
+      "wef_category": "Sustainability"
+    },
+    {
+      "id": "ai_data_curator",
+      "title": "AI Data Curator & Quality Engineer",
+      "category": "Data",
+      "demand_growth": "+85% by 2027",
+      "sg_median_salary": "S$75,000\u2013120,000",
+      "sg_job_postings_growth": "+156% (2023\u20132025)",
+      "description": "Ensures AI models are trained on high-quality, representative, and ethically sourced data. Designs labelling pipelines, audits for bias, and maintains data governance frameworks.",
+      "why_complementary": "Contextual judgement, domain expertise, and ethical reasoning that AI cannot self-apply to its own training data.",
+      "core_skills": [
+        {
+          "skill": "Data labelling & annotation management",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Data quality frameworks & validation",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Bias detection & fairness auditing",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "SQL & data pipeline tools",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "Documentation & governance",
+          "type": "Business",
+          "priority": "Medium"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "21231",
+          "title": "Statistical Officer / Data Analyst",
+          "ai_score": 8.5,
+          "transition_effort": "Low \u2014 3\u20136 months"
+        },
+        {
+          "ssoc": "41320",
+          "title": "Data Entry Clerk",
+          "ai_score": 9.5,
+          "transition_effort": "Medium \u2014 9\u201312 months"
+        }
+      ],
+      "sg_programmes": [
+        "SkillsFuture Data Engineering",
+        "PDPC Data Protection Officer Certification",
+        "AISG AI Apprenticeship Programme (AIAP)"
+      ],
+      "redesigned_from": "Data Analyst / Database Administrator",
+      "wef_category": "Technology"
+    },
+    {
+      "id": "ai_pharmacy_specialist",
+      "title": "AI-Augmented Clinical Pharmacist",
+      "category": "Healthcare",
+      "demand_growth": "+40% by 2027",
+      "sg_median_salary": "S$70,000\u2013110,000",
+      "sg_job_postings_growth": "+72% (2023\u20132025)",
+      "description": "Uses AI-powered drug interaction checking, dosage optimisation, and medication adherence monitoring to improve patient outcomes. Focuses on complex medication counselling and clinical decision support.",
+      "why_complementary": "Patient counselling, complex polypharmacy decisions, and accountability for medication safety require pharmacist expertise and empathy.",
+      "core_skills": [
+        {
+          "skill": "AI-powered drug interaction tools",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Clinical pharmacology",
+          "type": "Business",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Medication therapy management",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Patient counselling & communication",
+          "type": "Human",
+          "priority": "Critical"
+        },
+        {
+          "skill": "MOH pharmaceutical regulations",
+          "type": "Business",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "22131",
+          "title": "Medical Imaging Technologist",
+          "ai_score": 5.8,
+          "transition_effort": "High \u2014 12\u201318 months"
+        },
+        {
+          "ssoc": "22211",
+          "title": "Registered Nurse",
+          "ai_score": 4.5,
+          "transition_effort": "High \u2014 12\u201318 months"
+        }
+      ],
+      "sg_programmes": [
+        "NUS Pharmacy AI Integration Module",
+        "MOH Clinical Pharmacy Programme",
+        "SHPA Clinical Pharmacy Certification"
+      ],
+      "redesigned_from": "Pharmacist / Clinical Pharmacy Technician",
+      "wef_category": "Healthcare"
+    },
+    {
+      "id": "autonomous_vehicle_supervisor",
+      "title": "Autonomous Vehicle Operations Supervisor",
+      "category": "Transportation",
+      "demand_growth": "+90% by 2027",
+      "sg_median_salary": "S$60,000\u201395,000",
+      "sg_job_postings_growth": "+175% (2023\u20132025)",
+      "description": "Monitors fleets of autonomous buses, taxis, and delivery robots across Singapore's roads. Handles edge cases, safety incidents, and regulatory compliance for LTA-approved AV operations.",
+      "why_complementary": "Safety accountability, emergency response, and regulatory compliance for autonomous systems require human oversight and decision-making.",
+      "core_skills": [
+        {
+          "skill": "Autonomous vehicle monitoring platforms",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Traffic management & incident response",
+          "type": "Business",
+          "priority": "Critical"
+        },
+        {
+          "skill": "LTA AV regulatory framework",
+          "type": "Business",
+          "priority": "High"
+        },
+        {
+          "skill": "Remote vehicle operation (teleop)",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "Safety management systems",
+          "type": "Business",
+          "priority": "Critical"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "83226",
+          "title": "Private-Hire Car Driver",
+          "ai_score": 3.0,
+          "transition_effort": "Medium \u2014 9\u201312 months"
+        },
+        {
+          "ssoc": "83224",
+          "title": "Ambulance Driver",
+          "ai_score": 3.0,
+          "transition_effort": "Medium \u2014 9\u201312 months"
+        }
+      ],
+      "sg_programmes": [
+        "LTA AV Operator Certification",
+        "SkillsFuture Transport Technology",
+        "SMRT/SBS Transit AV Training Programme"
+      ],
+      "redesigned_from": "Bus Driver / Taxi Driver / Logistics Driver",
+      "wef_category": "Transportation"
+    },
+    {
+      "id": "smart_kitchen_operations_manager",
+      "title": "Smart Kitchen Operations Manager",
+      "category": "Food & Hospitality",
+      "demand_growth": "+35% by 2027",
+      "sg_median_salary": "S$55,000\u201385,000",
+      "sg_job_postings_growth": "+62% (2023\u20132025)",
+      "description": "Manages AI-powered kitchen automation, robotic cooking assistants, and AI-driven menu optimisation. Oversees food safety compliance and ensures quality in AI-assisted food preparation.",
+      "why_complementary": "Culinary creativity, food safety accountability, guest experience management, and team leadership require human expertise.",
+      "core_skills": [
+        {
+          "skill": "Kitchen automation systems management",
+          "type": "Technical",
+          "priority": "Critical"
+        },
+        {
+          "skill": "AI-powered menu & inventory optimisation",
+          "type": "Technical",
+          "priority": "High"
+        },
+        {
+          "skill": "Food safety & hygiene (SFA standards)",
+          "type": "Business",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Team leadership & training",
+          "type": "Human",
+          "priority": "Critical"
+        },
+        {
+          "skill": "Guest experience management",
+          "type": "Human",
+          "priority": "High"
+        }
+      ],
+      "feeder_roles": [
+        {
+          "ssoc": "51201",
+          "title": "Chef",
+          "ai_score": 2.5,
+          "transition_effort": "Medium \u2014 9\u201312 months"
+        },
+        {
+          "ssoc": "51211",
+          "title": "Cook",
+          "ai_score": 2.0,
+          "transition_effort": "High \u2014 12\u201318 months"
+        }
+      ],
+      "sg_programmes": [
+        "At-Sunrice GlobalChef Academy Smart Kitchen",
+        "SkillsFuture Hospitality Technology",
+        "SFA Food Safety Management"
+      ],
+      "redesigned_from": "Head Chef / Kitchen Manager",
+      "wef_category": "Hospitality"
     }
   ],
   "job_redesign_blueprints": [
@@ -767,7 +1759,7 @@
         "AI tool orchestration",
         "System design at scale"
       ],
-      "wage_impact": "+25\u201340% for those who upskill; displacement risk for those who don't",
+      "wage_impact": "+25\u201340% for those who upskill",
       "timeline_to_redesign": "6\u201312 months",
       "sg_support": "IMDA TeSA, SkillsFuture AI Coding Bootcamps",
       "deloitte_4r": "Redesign + Reskill"
@@ -779,8 +1771,8 @@
       "ai_score": 8.5,
       "sector": "Finance",
       "sg_employment": 38000,
-      "redesigned_role": "AI-Augmented Financial Strategist",
-      "redesign_driver": "AI automates data gathering, ratio analysis, and report generation \u2014 freeing analysts for strategic interpretation and client advisory",
+      "redesigned_role": "AI Financial Strategist",
+      "redesign_driver": "AI automates data gathering, ratio analysis, and report generation \u2014 freeing analysts for strategic interpretation",
       "task_before": [
         {
           "task": "Data collection & cleaning",
@@ -835,7 +1827,7 @@
           "type": "Retained"
         }
       ],
-      "scope_expansion": "Analyst can now cover 3\u00d7 more companies with deeper qualitative insights, moving toward Associate/VP-level work",
+      "scope_expansion": "Analyst can cover 3\u00d7 more companies with deeper qualitative insights, moving toward Associate/VP-level work",
       "new_skills_needed": [
         "AI-powered financial modelling tools",
         "ESG data analysis",
@@ -1085,7 +2077,7 @@
       "sector": "Education",
       "sg_employment": 55000,
       "redesigned_role": "AI-Augmented Learning Facilitator",
-      "redesign_driver": "AI handles lesson content generation, assessment marking, and personalised practice \u2014 teachers focus on mentorship, critical thinking, and social-emotional development",
+      "redesign_driver": "AI handles lesson content generation, assessment marking, and personalised practice \u2014 teachers focus on mentorship and social-emotional development",
       "task_before": [
         {
           "task": "Lesson preparation & content creation",
@@ -1151,6 +2143,921 @@
       "timeline_to_redesign": "6\u201312 months",
       "sg_support": "MOE EdTech Masterplan 2030, SkillsFuture Education Technology",
       "deloitte_4r": "Redesign + Reskill"
+    },
+    {
+      "id": "nurse",
+      "original_role": "Registered Nurse",
+      "ssoc": "22211",
+      "ai_score": 4.5,
+      "sector": "Healthcare",
+      "sg_employment": 68000,
+      "redesigned_role": "AI-Augmented Clinical Nurse Specialist",
+      "redesign_driver": "AI handles documentation (70% time saving), vital sign monitoring, and medication reconciliation \u2014 nurses focus on complex care and patient relationships",
+      "task_before": [
+        {
+          "task": "Clinical documentation & notes",
+          "pct": 30,
+          "fate": "Automated"
+        },
+        {
+          "task": "Vital sign monitoring & alerts",
+          "pct": 20,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Medication administration",
+          "pct": 15,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Patient assessment & care planning",
+          "pct": 20,
+          "fate": "Elevated"
+        },
+        {
+          "task": "Patient education & emotional support",
+          "pct": 15,
+          "fate": "Elevated"
+        }
+      ],
+      "task_after": [
+        {
+          "task": "Complex patient assessment & care planning",
+          "pct": 35,
+          "type": "Elevated"
+        },
+        {
+          "task": "Patient education & emotional support",
+          "pct": 30,
+          "type": "Elevated"
+        },
+        {
+          "task": "AI clinical alert review & response",
+          "pct": 15,
+          "type": "New"
+        },
+        {
+          "task": "Care coordination & discharge planning",
+          "pct": 15,
+          "type": "Elevated"
+        },
+        {
+          "task": "Clinical quality improvement",
+          "pct": 5,
+          "type": "New"
+        }
+      ],
+      "scope_expansion": "Nurse can manage 20\u201330% more patients safely; career path to Clinical AI Specialist and Nurse Practitioner roles",
+      "new_skills_needed": [
+        "AI clinical decision support tools",
+        "Health informatics",
+        "Advanced patient assessment",
+        "Care coordination"
+      ],
+      "wage_impact": "+15\u201335% for nurses who move into specialist or informatics roles",
+      "timeline_to_redesign": "9\u201312 months",
+      "sg_support": "MOH Nursing Transformation Programme, MOHT AI in Healthcare",
+      "deloitte_4r": "Redesign + Reskill + Redeploy"
+    },
+    {
+      "id": "accountant",
+      "original_role": "Accountant",
+      "ssoc": "24111",
+      "ai_score": 8.0,
+      "sector": "Finance",
+      "sg_employment": 52000,
+      "redesigned_role": "AI-Augmented Financial Controller",
+      "redesign_driver": "AI automates bookkeeping, reconciliation, and standard reporting \u2014 accountants focus on interpretation, advisory, and financial strategy",
+      "task_before": [
+        {
+          "task": "Bookkeeping & data entry",
+          "pct": 30,
+          "fate": "Automated"
+        },
+        {
+          "task": "Bank reconciliation",
+          "pct": 15,
+          "fate": "Automated"
+        },
+        {
+          "task": "Standard financial reporting",
+          "pct": 20,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Tax compliance",
+          "pct": 15,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Financial analysis & advisory",
+          "pct": 20,
+          "fate": "Elevated"
+        }
+      ],
+      "task_after": [
+        {
+          "task": "Strategic financial advisory",
+          "pct": 35,
+          "type": "Elevated"
+        },
+        {
+          "task": "AI output validation & audit oversight",
+          "pct": 20,
+          "type": "New"
+        },
+        {
+          "task": "Complex tax planning & structuring",
+          "pct": 20,
+          "type": "Elevated"
+        },
+        {
+          "task": "Business partnering & decision support",
+          "pct": 20,
+          "type": "New"
+        },
+        {
+          "task": "Regulatory compliance oversight",
+          "pct": 5,
+          "type": "Retained"
+        }
+      ],
+      "scope_expansion": "Accountant can serve 2\u20133\u00d7 more clients; career path to CFO advisory and financial controller roles",
+      "new_skills_needed": [
+        "AI accounting tools (Xero AI, QuickBooks AI)",
+        "Financial storytelling",
+        "Business partnering",
+        "Data analytics"
+      ],
+      "wage_impact": "+20\u201340% for accountants who move into advisory and controller roles",
+      "timeline_to_redesign": "6\u20139 months",
+      "sg_support": "ISCA Digital Finance Programme, SkillsFuture Accounting Technology",
+      "deloitte_4r": "Redesign + Reskill"
+    },
+    {
+      "id": "marketing_manager",
+      "original_role": "Marketing Manager",
+      "ssoc": "24311",
+      "ai_score": 6.5,
+      "sector": "Marketing",
+      "sg_employment": 35000,
+      "redesigned_role": "AI-Orchestrated Growth Marketer",
+      "redesign_driver": "AI handles content creation, A/B testing, audience segmentation, and campaign optimisation \u2014 marketers focus on strategy and brand building",
+      "task_before": [
+        {
+          "task": "Content creation & copywriting",
+          "pct": 25,
+          "fate": "Automated"
+        },
+        {
+          "task": "Campaign execution & optimisation",
+          "pct": 20,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Audience segmentation & targeting",
+          "pct": 15,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Brand strategy & positioning",
+          "pct": 20,
+          "fate": "Elevated"
+        },
+        {
+          "task": "Agency & stakeholder management",
+          "pct": 20,
+          "fate": "Elevated"
+        }
+      ],
+      "task_after": [
+        {
+          "task": "Brand strategy & creative direction",
+          "pct": 35,
+          "type": "Elevated"
+        },
+        {
+          "task": "AI campaign orchestration & oversight",
+          "pct": 20,
+          "type": "New"
+        },
+        {
+          "task": "Customer insight & market research",
+          "pct": 20,
+          "type": "Elevated"
+        },
+        {
+          "task": "Agency & partner management",
+          "pct": 15,
+          "type": "Retained"
+        },
+        {
+          "task": "AI content quality & brand compliance",
+          "pct": 10,
+          "type": "New"
+        }
+      ],
+      "scope_expansion": "Marketing team of 5 can now execute campaigns at the scale of a team of 15; marketer becomes a strategic brand builder",
+      "new_skills_needed": [
+        "AI marketing platforms (HubSpot AI, Salesforce Einstein)",
+        "Prompt engineering for marketing",
+        "Brand strategy",
+        "Data-driven decision making"
+      ],
+      "wage_impact": "+20\u201335% for marketers who develop AI orchestration and brand strategy skills",
+      "timeline_to_redesign": "6\u20139 months",
+      "sg_support": "SkillsFuture Digital Marketing, Google Marketing Platform Certification",
+      "deloitte_4r": "Redesign + Reskill"
+    },
+    {
+      "id": "supply_chain_manager",
+      "original_role": "Supply Chain Manager",
+      "ssoc": "13211",
+      "ai_score": 6.0,
+      "sector": "Logistics",
+      "sg_employment": 42000,
+      "redesigned_role": "AI-Augmented Supply Chain Strategist",
+      "redesign_driver": "AI handles demand forecasting, route optimisation, and inventory management \u2014 supply chain managers focus on resilience strategy and supplier relationships",
+      "task_before": [
+        {
+          "task": "Demand forecasting & planning",
+          "pct": 30,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Inventory management",
+          "pct": 20,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Supplier communication",
+          "pct": 15,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Risk assessment & contingency planning",
+          "pct": 15,
+          "fate": "Elevated"
+        },
+        {
+          "task": "Strategic sourcing & negotiations",
+          "pct": 20,
+          "fate": "Elevated"
+        }
+      ],
+      "task_after": [
+        {
+          "task": "Resilience strategy & risk management",
+          "pct": 30,
+          "type": "Elevated"
+        },
+        {
+          "task": "Strategic supplier partnerships",
+          "pct": 25,
+          "type": "Elevated"
+        },
+        {
+          "task": "AI forecast validation & exception handling",
+          "pct": 20,
+          "type": "New"
+        },
+        {
+          "task": "Sustainability & ESG in supply chain",
+          "pct": 15,
+          "type": "New"
+        },
+        {
+          "task": "Cross-functional leadership",
+          "pct": 10,
+          "type": "Retained"
+        }
+      ],
+      "scope_expansion": "Manager can oversee 40% more SKUs and suppliers; focus shifts to strategic resilience and ESG compliance",
+      "new_skills_needed": [
+        "AI supply chain platforms",
+        "Geopolitical risk analysis",
+        "ESG supply chain standards",
+        "Scenario planning"
+      ],
+      "wage_impact": "+20\u201335% for those who develop strategic and ESG capabilities",
+      "timeline_to_redesign": "6\u201312 months",
+      "sg_support": "EDB SIRI Programme, SkillsFuture Supply Chain Management",
+      "deloitte_4r": "Redesign + Reskill + Rebalance"
+    },
+    {
+      "id": "data_entry_clerk",
+      "original_role": "Data Entry Clerk",
+      "ssoc": "41320",
+      "ai_score": 9.5,
+      "sector": "Clerical",
+      "sg_employment": 25000,
+      "redesigned_role": "AI Data Quality Specialist",
+      "redesign_driver": "AI automates 90%+ of routine data entry \u2014 remaining human role is exception handling, quality assurance, and AI output validation",
+      "task_before": [
+        {
+          "task": "Manual data entry & transcription",
+          "pct": 70,
+          "fate": "Automated"
+        },
+        {
+          "task": "Data verification & error checking",
+          "pct": 20,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Filing & record management",
+          "pct": 10,
+          "fate": "Automated"
+        }
+      ],
+      "task_after": [
+        {
+          "task": "AI output validation & exception handling",
+          "pct": 40,
+          "type": "New"
+        },
+        {
+          "task": "Data quality auditing & reporting",
+          "pct": 30,
+          "type": "New"
+        },
+        {
+          "task": "Process documentation & improvement",
+          "pct": 20,
+          "type": "New"
+        },
+        {
+          "task": "Stakeholder data query resolution",
+          "pct": 10,
+          "type": "Elevated"
+        }
+      ],
+      "scope_expansion": "Role transforms from data inputter to data quality guardian \u2014 critical for AI model accuracy",
+      "new_skills_needed": [
+        "Data quality frameworks",
+        "AI tool oversight",
+        "SQL basics",
+        "Process documentation"
+      ],
+      "wage_impact": "+15\u201325% for those who transition to Data Quality Specialist roles",
+      "timeline_to_redesign": "9\u201312 months",
+      "sg_support": "SkillsFuture Digital Literacy, NTUC LearningHub Data Management",
+      "deloitte_4r": "Redesign + Reskill + Redeploy"
+    },
+    {
+      "id": "quality_inspector",
+      "original_role": "Quality Inspector / Checker",
+      "ssoc": "82139",
+      "ai_score": 4.5,
+      "sector": "Manufacturing",
+      "sg_employment": 18000,
+      "redesigned_role": "AI-Augmented Quality Systems Specialist",
+      "redesign_driver": "AI vision systems handle routine visual inspection \u2014 human quality specialists focus on exception analysis, process improvement, and supplier quality management",
+      "task_before": [
+        {
+          "task": "Visual inspection of products",
+          "pct": 50,
+          "fate": "Automated"
+        },
+        {
+          "task": "Measurement & testing",
+          "pct": 20,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Defect documentation",
+          "pct": 15,
+          "fate": "Automated"
+        },
+        {
+          "task": "Process compliance checking",
+          "pct": 15,
+          "fate": "Augmented"
+        }
+      ],
+      "task_after": [
+        {
+          "task": "AI inspection system oversight & calibration",
+          "pct": 30,
+          "type": "New"
+        },
+        {
+          "task": "Root cause analysis & corrective action",
+          "pct": 30,
+          "type": "Elevated"
+        },
+        {
+          "task": "Supplier quality management",
+          "pct": 20,
+          "type": "Elevated"
+        },
+        {
+          "task": "Quality system improvement (ISO, Six Sigma)",
+          "pct": 20,
+          "type": "New"
+        }
+      ],
+      "scope_expansion": "Inspector can oversee 5\u00d7 more production lines with AI vision; focus shifts to systemic quality improvement",
+      "new_skills_needed": [
+        "AI vision inspection systems",
+        "Root cause analysis",
+        "Six Sigma / Lean",
+        "Supplier quality auditing"
+      ],
+      "wage_impact": "+20\u201335% for those who move into Quality Systems Specialist roles",
+      "timeline_to_redesign": "9\u201312 months",
+      "sg_support": "EDB Advanced Manufacturing Training Centre, SkillsFuture Quality Management",
+      "deloitte_4r": "Redesign + Reskill"
+    },
+    {
+      "id": "security_officer",
+      "original_role": "Security Officer",
+      "ssoc": "54111",
+      "ai_score": 3.5,
+      "sector": "Security",
+      "sg_employment": 38000,
+      "redesigned_role": "AI-Augmented Security Operations Specialist",
+      "redesign_driver": "AI-powered CCTV analytics, facial recognition, and anomaly detection handle routine surveillance \u2014 security officers focus on response, investigation, and community relations",
+      "task_before": [
+        {
+          "task": "CCTV monitoring & surveillance",
+          "pct": 40,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Access control management",
+          "pct": 20,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Patrol & physical presence",
+          "pct": 25,
+          "fate": "Elevated"
+        },
+        {
+          "task": "Incident response & reporting",
+          "pct": 15,
+          "fate": "Elevated"
+        }
+      ],
+      "task_after": [
+        {
+          "task": "AI alert triage & incident response",
+          "pct": 35,
+          "type": "New"
+        },
+        {
+          "task": "Physical patrol & community relations",
+          "pct": 25,
+          "type": "Elevated"
+        },
+        {
+          "task": "Investigation & evidence management",
+          "pct": 20,
+          "type": "Elevated"
+        },
+        {
+          "task": "AI system oversight & calibration",
+          "pct": 15,
+          "type": "New"
+        },
+        {
+          "task": "Emergency coordination",
+          "pct": 5,
+          "type": "Retained"
+        }
+      ],
+      "scope_expansion": "Officer can monitor 3\u00d7 more area with AI assistance; role evolves toward investigation and community safety specialist",
+      "new_skills_needed": [
+        "AI surveillance system operation",
+        "Incident investigation",
+        "Emergency response",
+        "Community policing"
+      ],
+      "wage_impact": "+15\u201325% for those who develop AI operations and investigation skills",
+      "timeline_to_redesign": "6\u20139 months",
+      "sg_support": "PLRD Security Workforce Transformation, SkillsFuture Security Technology",
+      "deloitte_4r": "Redesign + Reskill"
+    },
+    {
+      "id": "bus_driver",
+      "original_role": "Bus Driver",
+      "ssoc": "83211",
+      "ai_score": 2.5,
+      "sector": "Transportation",
+      "sg_employment": 22000,
+      "redesigned_role": "Autonomous Vehicle Operations Supervisor",
+      "redesign_driver": "LTA's AV pilot programmes and Singapore's smart mobility roadmap will progressively automate bus operations \u2014 drivers transition to supervisory and exception-handling roles",
+      "task_before": [
+        {
+          "task": "Manual vehicle operation",
+          "pct": 70,
+          "fate": "Automated"
+        },
+        {
+          "task": "Passenger assistance & safety",
+          "pct": 15,
+          "fate": "Elevated"
+        },
+        {
+          "task": "Route navigation & timing",
+          "pct": 10,
+          "fate": "Automated"
+        },
+        {
+          "task": "Incident reporting",
+          "pct": 5,
+          "fate": "Augmented"
+        }
+      ],
+      "task_after": [
+        {
+          "task": "AV fleet monitoring & remote oversight",
+          "pct": 40,
+          "type": "New"
+        },
+        {
+          "task": "Passenger safety & emergency response",
+          "pct": 25,
+          "type": "Elevated"
+        },
+        {
+          "task": "AV exception handling & teleop",
+          "pct": 20,
+          "type": "New"
+        },
+        {
+          "task": "Regulatory compliance & reporting",
+          "pct": 15,
+          "type": "New"
+        }
+      ],
+      "scope_expansion": "One supervisor can oversee a fleet of 10\u201320 AVs vs. driving a single bus; role becomes safety-critical operations",
+      "new_skills_needed": [
+        "AV monitoring platforms",
+        "Remote vehicle operation",
+        "Safety management",
+        "LTA regulatory compliance"
+      ],
+      "wage_impact": "+20\u201335% for those who transition to AV Operations Supervisor roles",
+      "timeline_to_redesign": "12\u201318 months",
+      "sg_support": "LTA AV Operator Certification, SMRT/SBS Transit Reskilling Programme",
+      "deloitte_4r": "Redesign + Reskill + Redeploy"
+    },
+    {
+      "id": "journalist",
+      "original_role": "Journalist / Reporter",
+      "ssoc": "26411",
+      "ai_score": 7.0,
+      "sector": "Media",
+      "sg_employment": 8000,
+      "redesigned_role": "AI-Augmented Investigative Journalist",
+      "redesign_driver": "AI handles routine news summarisation, data journalism, and content formatting \u2014 journalists focus on investigation, source relationships, and narrative storytelling",
+      "task_before": [
+        {
+          "task": "Routine news writing & summarisation",
+          "pct": 35,
+          "fate": "Automated"
+        },
+        {
+          "task": "Data research & fact-checking",
+          "pct": 25,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Source interviews & relationship building",
+          "pct": 20,
+          "fate": "Elevated"
+        },
+        {
+          "task": "Investigative reporting",
+          "pct": 15,
+          "fate": "Elevated"
+        },
+        {
+          "task": "Content formatting & publishing",
+          "pct": 5,
+          "fate": "Automated"
+        }
+      ],
+      "task_after": [
+        {
+          "task": "Investigative reporting & source development",
+          "pct": 40,
+          "type": "Elevated"
+        },
+        {
+          "task": "AI-assisted data journalism & visualisation",
+          "pct": 25,
+          "type": "New"
+        },
+        {
+          "task": "Long-form narrative storytelling",
+          "pct": 20,
+          "type": "Elevated"
+        },
+        {
+          "task": "AI content verification & fact-checking",
+          "pct": 15,
+          "type": "New"
+        }
+      ],
+      "scope_expansion": "Journalist can produce 3\u00d7 more stories; focus shifts to high-impact investigative and narrative work that AI cannot replicate",
+      "new_skills_needed": [
+        "AI-assisted research tools",
+        "Data journalism & visualisation",
+        "Investigative techniques",
+        "AI content verification"
+      ],
+      "wage_impact": "+15\u201330% for journalists who specialise in investigative and data journalism",
+      "timeline_to_redesign": "6\u20139 months",
+      "sg_support": "Nanyang Technological University Wee Kim Wee School, SkillsFuture Media Technology",
+      "deloitte_4r": "Redesign + Reskill"
+    },
+    {
+      "id": "chef",
+      "original_role": "Chef / Cook",
+      "ssoc": "51201",
+      "ai_score": 2.5,
+      "sector": "Food & Hospitality",
+      "sg_employment": 45000,
+      "redesigned_role": "Smart Kitchen Operations Manager",
+      "redesign_driver": "AI-powered robotic cooking assistants, automated prep systems, and AI menu optimisation tools are entering Singapore's F&B sector \u2014 chefs transition to creative direction and operations management",
+      "task_before": [
+        {
+          "task": "Repetitive food preparation & mise en place",
+          "pct": 40,
+          "fate": "Automated"
+        },
+        {
+          "task": "Recipe execution & cooking",
+          "pct": 25,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Menu planning & costing",
+          "pct": 15,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Kitchen team management",
+          "pct": 15,
+          "fate": "Elevated"
+        },
+        {
+          "task": "Food safety & quality control",
+          "pct": 5,
+          "fate": "Elevated"
+        }
+      ],
+      "task_after": [
+        {
+          "task": "Menu innovation & culinary creativity",
+          "pct": 30,
+          "type": "Elevated"
+        },
+        {
+          "task": "Kitchen automation oversight",
+          "pct": 25,
+          "type": "New"
+        },
+        {
+          "task": "Team leadership & training",
+          "pct": 25,
+          "type": "Elevated"
+        },
+        {
+          "task": "AI-assisted menu optimisation & costing",
+          "pct": 15,
+          "type": "New"
+        },
+        {
+          "task": "Food safety & quality standards",
+          "pct": 5,
+          "type": "Retained"
+        }
+      ],
+      "scope_expansion": "Chef can manage a larger kitchen operation with fewer staff; focus shifts to creative direction and guest experience",
+      "new_skills_needed": [
+        "Kitchen automation systems",
+        "AI menu analytics",
+        "Team leadership",
+        "Cost management"
+      ],
+      "wage_impact": "+15\u201325% for chefs who develop automation management and leadership skills",
+      "timeline_to_redesign": "9\u201312 months",
+      "sg_support": "At-Sunrice GlobalChef Academy, SkillsFuture Hospitality Technology, WDA Workforce Skills Qualifications",
+      "deloitte_4r": "Redesign + Reskill"
+    },
+    {
+      "id": "civil_engineer",
+      "original_role": "Civil / Structural Engineer",
+      "ssoc": "21211",
+      "ai_score": 5.5,
+      "sector": "Construction",
+      "sg_employment": 28000,
+      "redesigned_role": "AI-Augmented BIM & Digital Engineering Specialist",
+      "redesign_driver": "AI-enhanced BIM, generative design, and structural simulation tools automate routine calculations and drawing production \u2014 engineers focus on complex problem-solving and project leadership",
+      "task_before": [
+        {
+          "task": "Routine structural calculations",
+          "pct": 30,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Drawing production & documentation",
+          "pct": 25,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Site inspections & supervision",
+          "pct": 20,
+          "fate": "Elevated"
+        },
+        {
+          "task": "Client consultation & project management",
+          "pct": 15,
+          "fate": "Elevated"
+        },
+        {
+          "task": "Regulatory submissions",
+          "pct": 10,
+          "fate": "Augmented"
+        }
+      ],
+      "task_after": [
+        {
+          "task": "Complex structural design & innovation",
+          "pct": 30,
+          "type": "Elevated"
+        },
+        {
+          "task": "AI-enhanced BIM & digital twin management",
+          "pct": 25,
+          "type": "New"
+        },
+        {
+          "task": "Project leadership & stakeholder management",
+          "pct": 25,
+          "type": "Elevated"
+        },
+        {
+          "task": "Sustainability & green building design",
+          "pct": 15,
+          "type": "New"
+        },
+        {
+          "task": "Regulatory compliance oversight",
+          "pct": 5,
+          "type": "Retained"
+        }
+      ],
+      "scope_expansion": "Engineer can manage 30% more projects simultaneously; focus shifts to innovation and sustainable design",
+      "new_skills_needed": [
+        "BIM platforms (Revit, Navisworks)",
+        "AI generative design tools",
+        "Sustainability engineering",
+        "Digital project management"
+      ],
+      "wage_impact": "+20\u201335% for engineers who develop BIM and digital engineering skills",
+      "timeline_to_redesign": "9\u201312 months",
+      "sg_support": "BCA Academy BIM Courses, SkillsFuture Construction Technology, NUS School of Design & Environment",
+      "deloitte_4r": "Redesign + Reskill"
+    },
+    {
+      "id": "social_worker",
+      "original_role": "Social Worker",
+      "ssoc": "26321",
+      "ai_score": 3.8,
+      "sector": "Social Services",
+      "sg_employment": 12000,
+      "redesigned_role": "AI-Augmented Social Care Coordinator",
+      "redesign_driver": "AI handles case documentation, risk screening, and resource matching \u2014 social workers focus on complex intervention, advocacy, and relationship-based support",
+      "task_before": [
+        {
+          "task": "Case documentation & reporting",
+          "pct": 30,
+          "fate": "Automated"
+        },
+        {
+          "task": "Risk screening & assessment",
+          "pct": 20,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Resource referral & coordination",
+          "pct": 15,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Direct client counselling & support",
+          "pct": 25,
+          "fate": "Elevated"
+        },
+        {
+          "task": "Community outreach",
+          "pct": 10,
+          "fate": "Elevated"
+        }
+      ],
+      "task_after": [
+        {
+          "task": "Complex case intervention & advocacy",
+          "pct": 40,
+          "type": "Elevated"
+        },
+        {
+          "task": "Relationship-based therapeutic support",
+          "pct": 30,
+          "type": "Elevated"
+        },
+        {
+          "task": "AI risk assessment oversight",
+          "pct": 15,
+          "type": "New"
+        },
+        {
+          "task": "Community programme design",
+          "pct": 15,
+          "type": "New"
+        }
+      ],
+      "scope_expansion": "Social worker can manage 25% more cases with AI documentation support; focus shifts to high-impact direct intervention",
+      "new_skills_needed": [
+        "AI case management tools",
+        "Advanced counselling techniques",
+        "Community programme design",
+        "Data-driven social work"
+      ],
+      "wage_impact": "+15\u201325% for social workers who develop specialist intervention and programme design skills",
+      "timeline_to_redesign": "9\u201312 months",
+      "sg_support": "MSF Social Service Institute, SkillsFuture Social Services",
+      "deloitte_4r": "Redesign + Reskill"
+    },
+    {
+      "id": "landscape_worker",
+      "original_role": "Landscape / Horticultural Worker",
+      "ssoc": "61133",
+      "ai_score": 1.0,
+      "sector": "Horticulture",
+      "sg_employment": 15000,
+      "redesigned_role": "Smart Horticulture & Urban Farm Technician",
+      "redesign_driver": "Singapore's urban farming push (30 by 30 food security goal) and smart greenhouses use AI-powered growing systems, sensor monitoring, and precision irrigation",
+      "task_before": [
+        {
+          "task": "Manual planting & maintenance",
+          "pct": 50,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Watering & fertilising",
+          "pct": 25,
+          "fate": "Automated"
+        },
+        {
+          "task": "Pest & disease inspection",
+          "pct": 15,
+          "fate": "Augmented"
+        },
+        {
+          "task": "Harvest & post-harvest handling",
+          "pct": 10,
+          "fate": "Augmented"
+        }
+      ],
+      "task_after": [
+        {
+          "task": "Smart growing system monitoring & management",
+          "pct": 35,
+          "type": "New"
+        },
+        {
+          "task": "AI crop health analysis & intervention",
+          "pct": 25,
+          "type": "New"
+        },
+        {
+          "task": "Precision agriculture & data recording",
+          "pct": 20,
+          "type": "New"
+        },
+        {
+          "task": "Specialised plant care & propagation",
+          "pct": 20,
+          "type": "Elevated"
+        }
+      ],
+      "scope_expansion": "Worker can manage a smart greenhouse producing 10\u00d7 more yield per sqm; role becomes technology-enabled food production specialist",
+      "new_skills_needed": [
+        "IoT sensor systems for agriculture",
+        "AI crop monitoring tools",
+        "Hydroponics & vertical farming",
+        "Data recording & analysis"
+      ],
+      "wage_impact": "+25\u201340% for workers who transition to Smart Horticulture Technician roles",
+      "timeline_to_redesign": "12\u201318 months",
+      "sg_support": "SFA Agri-Food Innovation & Technology Programme, SkillsFuture Agri-Food Technology, Temasek Polytechnic Urban Agriculture",
+      "deloitte_4r": "Redesign + Reskill + Redeploy"
     }
   ],
   "progression_pathways": [
@@ -1183,7 +3090,7 @@
         },
         {
           "step": 2,
-          "title": "Specialise in LLM Integration",
+          "title": "LLM Integration Specialist",
           "duration": "3\u20134 months",
           "actions": [
             "Build RAG systems and AI agents",
@@ -1239,7 +3146,7 @@
           "title": "AI Tools for Finance",
           "duration": "2\u20133 months",
           "actions": [
-            "Master AI-powered financial modelling tools (Bloomberg AI, Refinitiv)",
+            "Master AI-powered financial modelling tools",
             "Learn Python for financial data analysis",
             "Complete IBF AI in Finance module"
           ],
@@ -1358,7 +3265,7 @@
           "duration": "3\u20134 months",
           "actions": [
             "Complete HL7/FHIR healthcare data standards training",
-            "Learn electronic health record (EHR) analytics",
+            "Learn EHR analytics",
             "Understand AI diagnostic tools in clinical use"
           ],
           "outcome": "Informatically-capable nurse",
@@ -1411,7 +3318,7 @@
           "duration": "3\u20134 months",
           "actions": [
             "Complete MOE EdTech Competency Framework modules",
-            "Experiment with AI tutoring tools (Khan Academy AI, Khanmigo)",
+            "Experiment with AI tutoring tools (Khanmigo, Synthesis)",
             "Learn learning analytics basics"
           ],
           "outcome": "AI-enabled educator",
@@ -1495,21 +3402,722 @@
           "programme": "SHRI HR Transformation Programme, NUS Business School"
         }
       ]
+    },
+    {
+      "id": "data_entry_to_quality_specialist",
+      "pathway_name": "Data Entry Clerk \u2192 AI Data Quality Specialist",
+      "from_role": "Data Entry Clerk",
+      "from_ssoc": "41320",
+      "from_ai_score": 9.5,
+      "from_median_salary": "S$28,000",
+      "to_role": "AI Data Quality Specialist",
+      "to_median_salary": "S$55,000",
+      "to_demand_growth": "+85%",
+      "skills_similarity": 0.45,
+      "wage_uplift": "+96%",
+      "total_timeline": "12\u201318 months",
+      "sg_workers_on_path": 25000,
+      "steps": [
+        {
+          "step": 1,
+          "title": "Digital Literacy Upgrade",
+          "duration": "3\u20134 months",
+          "actions": [
+            "Complete SkillsFuture Digital Literacy Programme",
+            "Learn Excel advanced functions and basic SQL",
+            "Understand AI automation tools (RPA basics)"
+          ],
+          "outcome": "Digitally-capable clerk",
+          "programme": "SkillsFuture Digital Literacy (S$500 credit)"
+        },
+        {
+          "step": 2,
+          "title": "Data Management Skills",
+          "duration": "4\u20136 months",
+          "actions": [
+            "Complete data management fundamentals course",
+            "Learn data quality frameworks (DAMA-DMBOK)",
+            "Practice AI output validation exercises"
+          ],
+          "outcome": "Junior Data Quality Analyst",
+          "programme": "NTUC LearningHub Data Management"
+        },
+        {
+          "step": 3,
+          "title": "AI Quality Specialisation",
+          "duration": "5\u20138 months",
+          "actions": [
+            "Manage AI data pipeline quality for a business unit",
+            "Document and improve data quality processes",
+            "Obtain DAMA Certified Data Management Professional (CDMP)"
+          ],
+          "outcome": "AI Data Quality Specialist",
+          "programme": "SkillsFuture Data Engineering (Intermediate)"
+        }
+      ]
+    },
+    {
+      "id": "accountant_to_financial_controller",
+      "pathway_name": "Accountant \u2192 AI-Augmented Financial Controller",
+      "from_role": "Accountant",
+      "from_ssoc": "24111",
+      "from_ai_score": 8.0,
+      "from_median_salary": "S$55,000",
+      "to_role": "AI-Augmented Financial Controller",
+      "to_median_salary": "S$110,000",
+      "to_demand_growth": "+45%",
+      "skills_similarity": 0.7,
+      "wage_uplift": "+100%",
+      "total_timeline": "12\u201318 months",
+      "sg_workers_on_path": 52000,
+      "steps": [
+        {
+          "step": 1,
+          "title": "AI Accounting Tools Mastery",
+          "duration": "2\u20133 months",
+          "actions": [
+            "Master Xero AI, QuickBooks AI, and SAP S/4HANA",
+            "Complete ISCA Digital Finance Programme",
+            "Learn Python for financial automation"
+          ],
+          "outcome": "AI-enabled accountant",
+          "programme": "ISCA Digital Finance Programme"
+        },
+        {
+          "step": 2,
+          "title": "Business Partnering Skills",
+          "duration": "4\u20136 months",
+          "actions": [
+            "Shadow a CFO or Financial Controller",
+            "Lead a cost reduction or efficiency project",
+            "Develop financial storytelling and presentation skills"
+          ],
+          "outcome": "Senior Accountant / Finance Business Partner",
+          "programme": "ICAEW Business Finance Professional"
+        },
+        {
+          "step": 3,
+          "title": "Controller Transition",
+          "duration": "6\u20139 months",
+          "actions": [
+            "Manage month-end close process with AI tools",
+            "Develop internal controls framework",
+            "Oversee AI audit and compliance processes"
+          ],
+          "outcome": "AI-Augmented Financial Controller",
+          "programme": "NUS Business School Finance Leadership Programme"
+        }
+      ]
+    },
+    {
+      "id": "security_officer_to_ai_ops",
+      "pathway_name": "Security Officer \u2192 AI Security Operations Specialist",
+      "from_role": "Security Officer",
+      "from_ssoc": "54111",
+      "from_ai_score": 3.5,
+      "from_median_salary": "S$28,000",
+      "to_role": "AI Security Operations Specialist",
+      "to_median_salary": "S$55,000",
+      "to_demand_growth": "+50%",
+      "skills_similarity": 0.52,
+      "wage_uplift": "+96%",
+      "total_timeline": "12\u201318 months",
+      "sg_workers_on_path": 38000,
+      "steps": [
+        {
+          "step": 1,
+          "title": "Technology Literacy",
+          "duration": "3\u20134 months",
+          "actions": [
+            "Complete SkillsFuture Digital Literacy",
+            "Learn CCTV analytics and access control systems",
+            "Understand AI surveillance fundamentals"
+          ],
+          "outcome": "Tech-enabled security officer",
+          "programme": "SkillsFuture Digital Literacy"
+        },
+        {
+          "step": 2,
+          "title": "AI Security Systems Training",
+          "duration": "4\u20136 months",
+          "actions": [
+            "Complete PLRD Security Technology Course",
+            "Learn AI alert triage and incident management",
+            "Obtain WSQ Security Supervisor certification"
+          ],
+          "outcome": "Security Technology Specialist",
+          "programme": "PLRD Security Workforce Transformation Programme"
+        },
+        {
+          "step": 3,
+          "title": "Operations Specialist Role",
+          "duration": "5\u20138 months",
+          "actions": [
+            "Manage AI surveillance system for a facility",
+            "Lead incident response team",
+            "Develop security operations procedures"
+          ],
+          "outcome": "AI Security Operations Specialist",
+          "programme": "SkillsFuture Security Technology (Advanced)"
+        }
+      ]
+    },
+    {
+      "id": "bus_driver_to_av_supervisor",
+      "pathway_name": "Bus Driver \u2192 Autonomous Vehicle Operations Supervisor",
+      "from_role": "Bus Driver",
+      "from_ssoc": "83211",
+      "from_ai_score": 2.5,
+      "from_median_salary": "S$30,000",
+      "to_role": "AV Operations Supervisor",
+      "to_median_salary": "S$55,000",
+      "to_demand_growth": "+90%",
+      "skills_similarity": 0.42,
+      "wage_uplift": "+83%",
+      "total_timeline": "12\u201318 months",
+      "sg_workers_on_path": 22000,
+      "steps": [
+        {
+          "step": 1,
+          "title": "Digital & Technology Foundations",
+          "duration": "3\u20134 months",
+          "actions": [
+            "Complete SkillsFuture Digital Literacy",
+            "Learn basic IT systems and monitoring tools",
+            "Understand autonomous vehicle technology fundamentals"
+          ],
+          "outcome": "Digitally-capable driver",
+          "programme": "SkillsFuture Digital Literacy + SMRT/SBS Transit Training"
+        },
+        {
+          "step": 2,
+          "title": "AV Operations Training",
+          "duration": "4\u20136 months",
+          "actions": [
+            "Complete LTA AV Operator Certification programme",
+            "Learn remote vehicle monitoring platforms",
+            "Practice emergency response procedures for AV incidents"
+          ],
+          "outcome": "AV Operations Trainee",
+          "programme": "LTA AV Operator Certification"
+        },
+        {
+          "step": 3,
+          "title": "Supervisor Qualification",
+          "duration": "5\u20138 months",
+          "actions": [
+            "Supervise a fleet of 5\u201310 AVs under mentorship",
+            "Develop incident response playbooks",
+            "Obtain WSQ Transport Operations Supervisor qualification"
+          ],
+          "outcome": "AV Operations Supervisor",
+          "programme": "SMRT/SBS Transit AV Supervisor Programme"
+        }
+      ]
+    },
+    {
+      "id": "quality_inspector_to_systems_specialist",
+      "pathway_name": "Quality Inspector \u2192 AI Quality Systems Specialist",
+      "from_role": "Quality Inspector",
+      "from_ssoc": "82139",
+      "from_ai_score": 4.5,
+      "from_median_salary": "S$35,000",
+      "to_role": "AI Quality Systems Specialist",
+      "to_median_salary": "S$70,000",
+      "to_demand_growth": "+62%",
+      "skills_similarity": 0.55,
+      "wage_uplift": "+100%",
+      "total_timeline": "12\u201318 months",
+      "sg_workers_on_path": 18000,
+      "steps": [
+        {
+          "step": 1,
+          "title": "Quality Systems Foundations",
+          "duration": "3\u20134 months",
+          "actions": [
+            "Complete ISO 9001 Lead Auditor certification",
+            "Learn Six Sigma Green Belt methodology",
+            "Understand AI vision inspection systems"
+          ],
+          "outcome": "Quality Systems-aware inspector",
+          "programme": "EDB Advanced Manufacturing Training Centre"
+        },
+        {
+          "step": 2,
+          "title": "AI Quality Tools",
+          "duration": "4\u20136 months",
+          "actions": [
+            "Train on AI vision inspection platforms",
+            "Learn statistical process control with AI tools",
+            "Complete root cause analysis methodology training"
+          ],
+          "outcome": "AI Quality Technician",
+          "programme": "SkillsFuture Quality Management (AI Track)"
+        },
+        {
+          "step": 3,
+          "title": "Systems Specialist Role",
+          "duration": "5\u20138 months",
+          "actions": [
+            "Lead AI quality system implementation for a production line",
+            "Develop supplier quality management programme",
+            "Obtain Six Sigma Black Belt or equivalent"
+          ],
+          "outcome": "AI Quality Systems Specialist",
+          "programme": "NTU/NUS Manufacturing Engineering Programme"
+        }
+      ]
+    },
+    {
+      "id": "chef_to_smart_kitchen_manager",
+      "pathway_name": "Chef \u2192 Smart Kitchen Operations Manager",
+      "from_role": "Chef",
+      "from_ssoc": "51201",
+      "from_ai_score": 2.5,
+      "from_median_salary": "S$38,000",
+      "to_role": "Smart Kitchen Operations Manager",
+      "to_median_salary": "S$65,000",
+      "to_demand_growth": "+35%",
+      "skills_similarity": 0.5,
+      "wage_uplift": "+71%",
+      "total_timeline": "12\u201318 months",
+      "sg_workers_on_path": 45000,
+      "steps": [
+        {
+          "step": 1,
+          "title": "Technology & Business Foundations",
+          "duration": "3\u20134 months",
+          "actions": [
+            "Complete SkillsFuture F&B Technology course",
+            "Learn kitchen management software (Toast, Square)",
+            "Understand AI menu analytics and food costing tools"
+          ],
+          "outcome": "Tech-enabled chef",
+          "programme": "SkillsFuture Hospitality Technology"
+        },
+        {
+          "step": 2,
+          "title": "Kitchen Automation Management",
+          "duration": "4\u20136 months",
+          "actions": [
+            "Train on robotic cooking assistant systems",
+            "Learn AI inventory and waste management tools",
+            "Complete food safety management certification (FSMS)"
+          ],
+          "outcome": "Kitchen Automation Specialist",
+          "programme": "At-Sunrice GlobalChef Academy Smart Kitchen Programme"
+        },
+        {
+          "step": 3,
+          "title": "Operations Manager Role",
+          "duration": "5\u20138 months",
+          "actions": [
+            "Manage a smart kitchen operation end-to-end",
+            "Lead kitchen team through automation transition",
+            "Develop standard operating procedures for AI-assisted kitchen"
+          ],
+          "outcome": "Smart Kitchen Operations Manager",
+          "programme": "WSQ Food Services Management (Advanced)"
+        }
+      ]
+    },
+    {
+      "id": "journalist_to_data_journalist",
+      "pathway_name": "Journalist \u2192 AI-Augmented Investigative Data Journalist",
+      "from_role": "Journalist / Reporter",
+      "from_ssoc": "26411",
+      "from_ai_score": 7.0,
+      "from_median_salary": "S$45,000",
+      "to_role": "AI-Augmented Investigative Journalist",
+      "to_median_salary": "S$75,000",
+      "to_demand_growth": "+35%",
+      "skills_similarity": 0.68,
+      "wage_uplift": "+67%",
+      "total_timeline": "9\u201315 months",
+      "sg_workers_on_path": 8000,
+      "steps": [
+        {
+          "step": 1,
+          "title": "Data Journalism Foundations",
+          "duration": "2\u20133 months",
+          "actions": [
+            "Learn Python/R for data analysis and visualisation",
+            "Complete data journalism course (Knight Center)",
+            "Master AI research tools (Perplexity, Elicit)"
+          ],
+          "outcome": "Data-capable journalist",
+          "programme": "Knight Center Data Journalism (online, SkillsFuture-fundable)"
+        },
+        {
+          "step": 2,
+          "title": "Investigative Techniques",
+          "duration": "3\u20134 months",
+          "actions": [
+            "Complete investigative journalism training",
+            "Learn OSINT (open-source intelligence) techniques",
+            "Build network of sources in specialist areas"
+          ],
+          "outcome": "Investigative Journalist",
+          "programme": "NTU Wee Kim Wee School Journalism Programme"
+        },
+        {
+          "step": 3,
+          "title": "AI-Augmented Journalism",
+          "duration": "4\u20138 months",
+          "actions": [
+            "Produce a major data-driven investigative piece",
+            "Build AI content verification workflow",
+            "Develop expertise in a high-impact beat (AI policy, climate, finance)"
+          ],
+          "outcome": "AI-Augmented Investigative Journalist",
+          "programme": "Reuters Institute Digital News Fellowship"
+        }
+      ]
+    },
+    {
+      "id": "landscape_to_smart_horticulture",
+      "pathway_name": "Landscape Worker \u2192 Smart Horticulture Technician",
+      "from_role": "Landscape / Horticultural Worker",
+      "from_ssoc": "61133",
+      "from_ai_score": 1.0,
+      "from_median_salary": "S$22,000",
+      "to_role": "Smart Horticulture Technician",
+      "to_median_salary": "S$45,000",
+      "to_demand_growth": "+50%",
+      "skills_similarity": 0.45,
+      "wage_uplift": "+105%",
+      "total_timeline": "12\u201318 months",
+      "sg_workers_on_path": 15000,
+      "steps": [
+        {
+          "step": 1,
+          "title": "Agri-Tech Foundations",
+          "duration": "3\u20134 months",
+          "actions": [
+            "Complete SFA Agri-Food Technology course",
+            "Learn IoT sensor basics and data recording",
+            "Understand hydroponics and vertical farming systems"
+          ],
+          "outcome": "Agri-tech aware worker",
+          "programme": "SFA Agri-Food Innovation & Technology Programme"
+        },
+        {
+          "step": 2,
+          "title": "Smart Growing Systems",
+          "duration": "4\u20136 months",
+          "actions": [
+            "Train on smart greenhouse monitoring platforms",
+            "Learn AI crop health analysis tools",
+            "Complete precision agriculture certification"
+          ],
+          "outcome": "Smart Horticulture Operator",
+          "programme": "Temasek Polytechnic Urban Agriculture Programme"
+        },
+        {
+          "step": 3,
+          "title": "Technician Role",
+          "duration": "5\u20138 months",
+          "actions": [
+            "Manage a smart greenhouse or vertical farm unit",
+            "Analyse crop data and optimise growing conditions",
+            "Train junior workers on smart systems"
+          ],
+          "outcome": "Smart Horticulture Technician",
+          "programme": "SkillsFuture Agri-Food Technology (Advanced)"
+        }
+      ]
+    },
+    {
+      "id": "social_worker_to_ai_care_coordinator",
+      "pathway_name": "Social Worker \u2192 AI-Augmented Social Care Coordinator",
+      "from_role": "Social Worker",
+      "from_ssoc": "26321",
+      "from_ai_score": 3.8,
+      "from_median_salary": "S$48,000",
+      "to_role": "AI-Augmented Social Care Coordinator",
+      "to_median_salary": "S$72,000",
+      "to_demand_growth": "+40%",
+      "skills_similarity": 0.65,
+      "wage_uplift": "+50%",
+      "total_timeline": "9\u201315 months",
+      "sg_workers_on_path": 12000,
+      "steps": [
+        {
+          "step": 1,
+          "title": "Digital Social Work",
+          "duration": "2\u20133 months",
+          "actions": [
+            "Complete MSF Digital Social Work module",
+            "Learn AI case management platforms",
+            "Understand data-driven social work approaches"
+          ],
+          "outcome": "Digitally-enabled social worker",
+          "programme": "MSF Social Service Institute Digital Programme"
+        },
+        {
+          "step": 2,
+          "title": "Advanced Intervention Skills",
+          "duration": "3\u20134 months",
+          "actions": [
+            "Complete advanced counselling certification",
+            "Learn community programme design methodology",
+            "Study AI risk assessment tools and their limitations"
+          ],
+          "outcome": "Specialist Social Worker",
+          "programme": "NUS Social Work Advanced Practice Certificate"
+        },
+        {
+          "step": 3,
+          "title": "Care Coordinator Role",
+          "duration": "4\u20138 months",
+          "actions": [
+            "Lead a community care programme using AI tools",
+            "Develop data-driven intervention models",
+            "Mentor junior social workers on AI-assisted practice"
+          ],
+          "outcome": "AI-Augmented Social Care Coordinator",
+          "programme": "SkillsFuture Social Services (Advanced)"
+        }
+      ]
+    },
+    {
+      "id": "civil_engineer_to_bim_specialist",
+      "pathway_name": "Civil Engineer \u2192 AI BIM & Digital Engineering Specialist",
+      "from_role": "Civil / Structural Engineer",
+      "from_ssoc": "21211",
+      "from_ai_score": 5.5,
+      "from_median_salary": "S$60,000",
+      "to_role": "AI BIM & Digital Engineering Specialist",
+      "to_median_salary": "S$100,000",
+      "to_demand_growth": "+55%",
+      "skills_similarity": 0.65,
+      "wage_uplift": "+67%",
+      "total_timeline": "12\u201318 months",
+      "sg_workers_on_path": 28000,
+      "steps": [
+        {
+          "step": 1,
+          "title": "BIM Foundations",
+          "duration": "3\u20134 months",
+          "actions": [
+            "Complete BCA Academy BIM Professional certification",
+            "Master Revit and Navisworks",
+            "Understand AI clash detection and design optimisation"
+          ],
+          "outcome": "BIM-capable engineer",
+          "programme": "BCA Academy BIM Professional Certification"
+        },
+        {
+          "step": 2,
+          "title": "Digital Engineering Skills",
+          "duration": "4\u20136 months",
+          "actions": [
+            "Learn AI generative design tools (Autodesk Generative Design)",
+            "Complete digital twin fundamentals course",
+            "Lead a BIM implementation on a live project"
+          ],
+          "outcome": "Digital Engineering Specialist",
+          "programme": "SkillsFuture Construction Technology (Advanced)"
+        },
+        {
+          "step": 3,
+          "title": "Senior Specialist Role",
+          "duration": "5\u20138 months",
+          "actions": [
+            "Lead BIM coordination for a major infrastructure project",
+            "Develop BIM standards and workflows for the organisation",
+            "Obtain BIM Manager certification"
+          ],
+          "outcome": "AI BIM & Digital Engineering Specialist",
+          "programme": "NUS School of Design & Environment Digital Engineering"
+        }
+      ]
+    },
+    {
+      "id": "marketing_to_ai_growth",
+      "pathway_name": "Marketing Manager \u2192 AI-Orchestrated Growth Marketer",
+      "from_role": "Marketing Manager",
+      "from_ssoc": "24311",
+      "from_ai_score": 6.5,
+      "from_median_salary": "S$72,000",
+      "to_role": "AI Growth Marketer",
+      "to_median_salary": "S$115,000",
+      "to_demand_growth": "+58%",
+      "skills_similarity": 0.7,
+      "wage_uplift": "+60%",
+      "total_timeline": "9\u201315 months",
+      "sg_workers_on_path": 35000,
+      "steps": [
+        {
+          "step": 1,
+          "title": "AI Marketing Tools Mastery",
+          "duration": "2\u20133 months",
+          "actions": [
+            "Master AI marketing platforms (HubSpot AI, Salesforce Einstein)",
+            "Learn prompt engineering for marketing content",
+            "Complete Google AI-Powered Performance Ads certification"
+          ],
+          "outcome": "AI-enabled marketer",
+          "programme": "Google Marketing Platform Certification"
+        },
+        {
+          "step": 2,
+          "title": "Data-Driven Marketing",
+          "duration": "3\u20134 months",
+          "actions": [
+            "Build attribution modelling and marketing analytics skills",
+            "Lead a data-driven campaign with AI personalisation",
+            "Complete Meta Blueprint AI Advertising certification"
+          ],
+          "outcome": "Senior AI Marketer",
+          "programme": "SkillsFuture Digital Marketing (Advanced)"
+        },
+        {
+          "step": 3,
+          "title": "Growth Strategy Leadership",
+          "duration": "4\u20138 months",
+          "actions": [
+            "Own full-funnel growth strategy for a product or business unit",
+            "Build AI content factory and brand compliance framework",
+            "Present AI marketing ROI to C-suite"
+          ],
+          "outcome": "AI-Orchestrated Growth Marketer",
+          "programme": "NUS Business School Digital Marketing Leadership"
+        }
+      ]
+    },
+    {
+      "id": "supply_chain_to_resilience_strategist",
+      "pathway_name": "Supply Chain Manager \u2192 AI Supply Chain Resilience Strategist",
+      "from_role": "Supply Chain Manager",
+      "from_ssoc": "13211",
+      "from_ai_score": 6.0,
+      "from_median_salary": "S$75,000",
+      "to_role": "AI Supply Chain Resilience Strategist",
+      "to_median_salary": "S$120,000",
+      "to_demand_growth": "+58%",
+      "skills_similarity": 0.68,
+      "wage_uplift": "+60%",
+      "total_timeline": "9\u201315 months",
+      "sg_workers_on_path": 42000,
+      "steps": [
+        {
+          "step": 1,
+          "title": "AI Supply Chain Tools",
+          "duration": "2\u20133 months",
+          "actions": [
+            "Master AI demand forecasting platforms (Blue Yonder, o9)",
+            "Learn supply chain simulation and digital twin tools",
+            "Complete APICS CSCP certification"
+          ],
+          "outcome": "AI-enabled supply chain manager",
+          "programme": "APICS CSCP Certification"
+        },
+        {
+          "step": 2,
+          "title": "Resilience & ESG Skills",
+          "duration": "3\u20134 months",
+          "actions": [
+            "Complete geopolitical risk analysis training",
+            "Learn ESG supply chain standards (GRI, CDP)",
+            "Build scenario planning and stress testing skills"
+          ],
+          "outcome": "Supply Chain Risk Specialist",
+          "programme": "EDB SIRI Programme"
+        },
+        {
+          "step": 3,
+          "title": "Strategist Role",
+          "duration": "4\u20138 months",
+          "actions": [
+            "Lead supply chain resilience programme for the organisation",
+            "Develop ESG supplier scorecard and compliance framework",
+            "Present supply chain strategy to board"
+          ],
+          "outcome": "AI Supply Chain Resilience Strategist",
+          "programme": "NUS Business School Supply Chain Management"
+        }
+      ]
+    },
+    {
+      "id": "compliance_to_regtech",
+      "pathway_name": "Compliance Officer \u2192 RegTech & AI Compliance Specialist",
+      "from_role": "Compliance Officer",
+      "from_ssoc": "24151",
+      "from_ai_score": 7.8,
+      "from_median_salary": "S$70,000",
+      "to_role": "RegTech & AI Compliance Specialist",
+      "to_median_salary": "S$115,000",
+      "to_demand_growth": "+72%",
+      "skills_similarity": 0.72,
+      "wage_uplift": "+64%",
+      "total_timeline": "9\u201312 months",
+      "sg_workers_on_path": 22000,
+      "steps": [
+        {
+          "step": 1,
+          "title": "RegTech Tools Mastery",
+          "duration": "2\u20133 months",
+          "actions": [
+            "Complete IBF RegTech Certification",
+            "Master AI-powered AML/KYC platforms",
+            "Learn MAS regulatory technology frameworks"
+          ],
+          "outcome": "RegTech-capable compliance officer",
+          "programme": "IBF RegTech Certification"
+        },
+        {
+          "step": 2,
+          "title": "AI Compliance Specialisation",
+          "duration": "3\u20134 months",
+          "actions": [
+            "Lead AI-powered transaction monitoring implementation",
+            "Develop AI compliance testing methodology",
+            "Complete ISCA AI in Finance Governance module"
+          ],
+          "outcome": "AI Compliance Specialist",
+          "programme": "ISCA AI in Finance Governance"
+        },
+        {
+          "step": 3,
+          "title": "Senior Specialist Role",
+          "duration": "4\u20135 months",
+          "actions": [
+            "Advise on AI governance and regulatory compliance for new products",
+            "Build AI compliance framework for the organisation",
+            "Present to MAS or board on AI risk management"
+          ],
+          "outcome": "RegTech & AI Compliance Specialist",
+          "programme": "MAS Compliance Culture Programme (Advanced)"
+        }
+      ]
     }
   ],
   "summary": {
-    "total_emerging_roles": 10,
-    "total_redesign_blueprints": 6,
-    "total_pathways": 6,
-    "total_workers_on_pathways": 329000,
+    "total_emerging_roles": 29,
+    "total_blueprints": 19,
+    "total_pathways": 19,
+    "total_sg_workers_on_pathways": 691000,
     "avg_wage_uplift": "47\u2013181%",
-    "avg_transition_timeline": "9\u201324 months",
-    "sg_grant_support": "Up to S$150,000 per company (MOM Job Redesign Grant)",
-    "wef_net_new_jobs_2030": "78 million globally",
-    "sg_workers_benefiting_from_redesign_grants": 13000,
-    "key_insight": "AI is not eliminating jobs wholesale \u2014 it is restructuring task composition within roles. Workers who develop AI fluency and complementary human skills will see 47\u2013181% wage uplift. The critical window for upskilling is 2025\u20132027.",
-    "mckinsey_finding": "70%+ of today's skills remain relevant in AI-augmented work; demand for AI fluency has grown 7\u00d7 in 2 years",
-    "wef_finding": "39% of key job skills will change by 2030; technological skills growing fastest",
-    "singapore_context": "MOM Job Redesign Grant covers 70% of costs up to S$150K; 13,000+ workers targeted; NTUC CTC Grant requires measurable worker outcomes including wage increases"
+    "sectors_covered": [
+      "Construction",
+      "Customer & Service",
+      "Data",
+      "Education",
+      "Finance & Banking",
+      "Food & Hospitality",
+      "Government & Public Sector",
+      "Healthcare",
+      "Human Resources",
+      "Legal",
+      "Manufacturing",
+      "Marketing & Media",
+      "Operations & Logistics",
+      "Organisational Design",
+      "Retail",
+      "Sustainability",
+      "Technology",
+      "Transportation"
+    ]
   }
 }

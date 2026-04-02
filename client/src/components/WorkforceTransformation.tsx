@@ -117,16 +117,31 @@ interface TransformationData {
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 
 const categoryIcon: Record<string, React.ComponentType<{ className?: string }>> = {
+  "Technology": Cpu,
   "Technical": Cpu,
   "Product & Strategy": Target,
   "Organisational Design": Users,
+  "Human Resources": Users,
   "Data": BarChart3,
   "Governance & Risk": ShieldCheck,
+  "Finance & Banking": BarChart3,
+  "Finance": BarChart3,
   "Healthcare": Stethoscope,
   "Education": BookOpen,
+  "Legal": Scale,
   "Technical Operations": Wrench,
+  "Manufacturing": Wrench,
+  "Construction": Building2,
   "Customer & Service": Headphones,
+  "Customer Service": Headphones,
   "Operations & Logistics": Building2,
+  "Marketing & Media": Star,
+  "Retail": Star,
+  "Government & Public Sector": ShieldCheck,
+  "Sustainability": Heart,
+  "Transportation": Code2,
+  "Food & Hospitality": Heart,
+  "Social Services": Heart,
 };
 
 const skillTypeColor: Record<string, string> = {
@@ -671,7 +686,7 @@ export default function WorkforceTransformation() {
           {[
             { label: "Emerging AI Roles", value: data.summary.total_emerging_roles, unit: "roles identified", color: "text-violet-400" },
             { label: "Job Redesign Blueprints", value: data.summary.total_redesign_blueprints, unit: "role transformations", color: "text-amber-400" },
-            { label: "SG Workers on Pathways", value: "329K", unit: "workers covered", color: "text-emerald-400" },
+            { label: "SG Workers on Pathways", value: "691K", unit: "workers covered", color: "text-emerald-400" },
             { label: "Avg Wage Uplift Potential", value: "47–181%", unit: "after AI upskilling", color: "text-sky-400" },
           ].map((s, i) => (
             <div key={i} className="rounded-2xl border border-white/8 bg-white/[0.02] p-4">
