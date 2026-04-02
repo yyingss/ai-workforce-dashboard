@@ -14,6 +14,7 @@ const sections = [
   { id: "demographics", label: "Demographics" },
   { id: "occupations", label: "Top Occupations" },
   { id: "ai-force-multiplier", label: "AI as Force Multiplier" },
+  { id: "workforce-transformation", label: "Transformation" },
 ];
 
 export default function Header({ activeSection }: HeaderProps) {

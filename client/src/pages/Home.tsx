@@ -13,9 +13,10 @@ import SectorsChart from "@/components/SectorsChart";
 import DemographicsSection from "@/components/DemographicsSection";
 import TopOccupations from "@/components/TopOccupations";
 import AIForceMultiplier from "@/components/AIForceMultiplier";
+import WorkforceTransformation from "@/components/WorkforceTransformation";
 import Footer from "@/components/Footer";
 
-const SECTIONS = ["overview", "treemap", "sectors", "demographics", "occupations", "ai-force-multiplier"];
+const SECTIONS = ["overview", "treemap", "sectors", "demographics", "occupations", "ai-force-multiplier", "workforce-transformation"];
 
 export default function Home() {
   const { data, loading, error } = useDashboardData();
@@ -79,6 +80,7 @@ export default function Home() {
         <TopOccupations top={data.topExposed.top} least={data.topExposed.least} />
         <div className="section-divider container" />
         <AIForceMultiplier />
+        <WorkforceTransformation />
       </main>
 
       <Footer />

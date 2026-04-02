@@ -120,8 +120,8 @@ function WorkflowCard({ wf, active, onClick }: { wf: WorkflowCategory; active: b
           </div>
           <div className="text-xs text-white/35 mt-0.5 font-mono">{fmt(wf.sg_workers_affected)} SG workers</div>
         </div>
-        <div className={`shrink-0 text-xs font-bold font-mono px-2 py-0.5 rounded ${active ? "text-sky-400 bg-sky-400/15" : "text-white/30 bg-white/5"}`}>
-          {wf.productivity_gain.split(",")[0].split("–")[0].replace("+", "+")}
+        <div className={`shrink-0 text-xs font-bold font-mono px-2 py-0.5 rounded max-w-[90px] text-right leading-tight ${active ? "text-sky-400 bg-sky-400/15" : "text-white/30 bg-white/5"}`}>
+          {wf.productivity_gain.split(",")[0].split(";")[0].trim()}
         </div>
       </div>
     </button>
