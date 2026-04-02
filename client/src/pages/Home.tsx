@@ -16,6 +16,7 @@ import AIForceMultiplier from "@/components/AIForceMultiplier";
 import WorkforceTransformation from "@/components/WorkforceTransformation";
 import Methodology from "@/components/Methodology";
 import Footer from "@/components/Footer";
+import CategoryBanner from "@/components/CategoryBanner";
 
 const SECTIONS = ["overview", "treemap", "sectors", "demographics", "occupations", "ai-force-multiplier", "workforce-transformation", "methodology"];
 
@@ -77,16 +78,34 @@ export default function Home() {
       <Header activeSection={activeSection} />
 
       <main>
+        {/* ── EXPOSURE STUDY ─────────────────────────────────── */}
+        <CategoryBanner
+          label="Exposure Study"
+          color="teal"
+          description="AI exposure scores across 1,001 SSOC occupations, employment distribution, and demographic breakdowns."
+        />
         <HeroStats stats={data.summary} />
-        <div className="section-divider container" />
         <TreemapChart nodes={data.treemap} />
         <SectorsChart groupExposure={data.demographics.group_exposure} />
         <DemographicsSection data={data.demographics} />
         <TopOccupations top={data.topExposed.top} least={data.topExposed.least} />
-        <div className="section-divider container" />
-        <AIForceMultiplier />
-        <WorkforceTransformation />
         <Methodology />
+
+        {/* ── RESEARCH INSIGHT ───────────────────────────────── */}
+        <CategoryBanner
+          label="Research Insight"
+          color="amber"
+          description="How AI augments workflows, creates new roles, and enables workers to dramatically expand their scope with targeted upskilling."
+        />
+        <AIForceMultiplier />
+
+        {/* ── WORKFORCE TRANSFORMATION ───────────────────────── */}
+        <CategoryBanner
+          label="Workforce Transformation"
+          color="violet"
+          description="Emerging AI-complementary roles, job redesign blueprints, and structured progression pathways for 691K Singapore workers."
+        />
+        <WorkforceTransformation />
       </main>
 
       <Footer />
