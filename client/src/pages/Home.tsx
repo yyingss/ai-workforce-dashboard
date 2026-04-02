@@ -1,10 +1,10 @@
 /**
  * Home — AI Workforce Impact Dashboard
- * Dark Intelligence Dashboard: Space Grotesk + JetBrains Mono
+ * Dark Intelligence Dashboard: Aptos / Plus Jakarta Sans + JetBrains Mono
  * Charcoal background, teal→amber→crimson exposure spectrum
  */
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { useDashboardData } from "@/hooks/useData";
 import Header from "@/components/Header";
 import HeroStats from "@/components/HeroStats";
@@ -22,26 +22,30 @@ const SECTIONS = ["overview", "treemap", "sectors", "demographics", "occupations
 export default function Home() {
   const { data, loading, error } = useDashboardData();
   const [activeSection, setActiveSection] = useState("overview");
-  const observerRef = useRef<IntersectionObserver | null>(null);
-
   useEffect(() => {
-    observerRef.current = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setActiveSection(entry.target.id);
+    if (!data) return;
+
+    // Use scroll position to determine which section is currently in view.
+    // We pick the section whose top edge is closest to (but not past) 25% down the viewport.
+    const handleScroll = () => {
+      const offset = window.innerHeight * 0.25 + 56; // 56px = header height
+      let current = SECTIONS[0];
+      for (const id of SECTIONS) {
+        const el = document.getElementById(id);
+        if (el) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top <= offset) {
+            current = id;
           }
-        });
-      },
-      { threshold: 0.3, rootMargin: "-80px 0px -40% 0px" }
-    );
+        }
+      }
+      setActiveSection(current);
+    };
 
-    SECTIONS.forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) observerRef.current?.observe(el);
-    });
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    handleScroll(); // run once on mount
 
-    return () => observerRef.current?.disconnect();
+    return () => window.removeEventListener("scroll", handleScroll);
   }, [data]);
 
   if (loading) {

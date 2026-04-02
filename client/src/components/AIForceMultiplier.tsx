@@ -1,6 +1,6 @@
 /**
  * AI as Force Multiplier — Three-panel research section
- * Design: Dark Intelligence Dashboard — Space Grotesk + JetBrains Mono
+ * Design: Dark Intelligence Dashboard — Aptos / Plus Jakarta Sans + JetBrains Mono
  *
  * Panel 1: AI-Augmented Workflows (8 workflow domains with productivity evidence)
  * Panel 2: Newly Created AI Roles (8 emerging job titles)
@@ -384,7 +384,7 @@ export default function AIForceMultiplier() {
         <p className="text-xs uppercase tracking-[0.2em] text-white/30 mb-3 font-mono">RESEARCH INSIGHT</p>
         <h2
           className="text-3xl md:text-4xl font-bold text-white mb-4"
-          style={{ fontFamily: "Space Grotesk, sans-serif" }}
+          style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
         >
           AI as a Force Multiplier
         </h2>
@@ -458,7 +458,7 @@ export default function AIForceMultiplier() {
                       <Icon className="w-5 h-5 text-sky-400" />
                     </div>
                     <div>
-                      <h3 className="text-white font-bold text-lg" style={{ fontFamily: "Space Grotesk, sans-serif" }}>
+                      <h3 className="text-white font-bold text-lg" style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}>
                         {wf.category}
                       </h3>
                       <div className="text-sky-400 font-mono text-sm font-bold">{wf.productivity_gain}</div>

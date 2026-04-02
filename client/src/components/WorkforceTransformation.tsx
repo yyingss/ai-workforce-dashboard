@@ -1,6 +1,6 @@
 /**
  * WorkforceTransformation.tsx
- * Design: Dark Intelligence Dashboard — Space Grotesk headers, JetBrains Mono data
+ * Design: Dark Intelligence Dashboard — Aptos headers, JetBrains Mono data
  * Three-panel section:
  *   1. Emerging AI-Complementary Roles — skill profiles, salary, demand growth
  *   2. Job Redesign Blueprints — before/after task composition with Sankey-style bars

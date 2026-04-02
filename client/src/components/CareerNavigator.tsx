@@ -1,6 +1,6 @@
 /**
  * Career Transition Navigator
- * Design: Dark Intelligence Dashboard — Space Grotesk + JetBrains Mono
+ * Design: Dark Intelligence Dashboard — Aptos / Plus Jakarta Sans + JetBrains Mono
  * Charcoal background, teal→amber→crimson AI exposure spectrum
  *
  * Allows users to search any SSOC occupation and see:
@@ -279,7 +279,7 @@ export default function CareerNavigator() {
       {/* Section header */}
       <div className="text-center mb-12">
         <p className="text-xs uppercase tracking-[0.2em] text-white/30 mb-3 font-mono">CAREER TRANSITION NAVIGATOR</p>
-        <h2 className="text-3xl md:text-4xl font-bold text-white mb-4" style={{ fontFamily: "Space Grotesk, sans-serif" }}>
+        <h2 className="text-3xl md:text-4xl font-bold text-white mb-4" style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}>
           AI-Powered Reskilling Pathways
         </h2>
         <p className="text-white/50 max-w-2xl mx-auto text-base leading-relaxed">
@@ -301,7 +301,7 @@ export default function CareerNavigator() {
               onFocus={() => setShowDropdown(true)}
               placeholder="Search any occupation — e.g. 'accountant', 'data analyst', 'clerk'…"
               className="w-full pl-11 pr-4 py-3.5 bg-white/5 border border-white/15 rounded-xl text-white placeholder-white/25 text-sm focus:outline-none focus:border-white/35 focus:bg-white/8 transition-all"
-              style={{ fontFamily: "Space Grotesk, sans-serif" }}
+              style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
             />
             {selected && (
               <div className="absolute right-3 flex items-center gap-2">
@@ -361,7 +361,7 @@ export default function CareerNavigator() {
                 <ArrowRight className="w-3 h-3 text-white/20" />
                 <span className="text-white/30 text-xs">Current Role</span>
               </div>
-              <h3 className="text-white text-xl font-bold" style={{ fontFamily: "Space Grotesk, sans-serif" }}>
+              <h3 className="text-white text-xl font-bold" style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}>
                 {selected.title}
               </h3>
             </div>

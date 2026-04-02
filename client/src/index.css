@@ -1,7 +1,7 @@
 /* 
  * AI Workforce Impact Dashboard — Dark Intelligence Theme
  * Design: Dark terminal aesthetic with teal→amber→crimson exposure spectrum
- * Fonts: Space Grotesk (headers/UI) + JetBrains Mono (numbers/codes)
+ * Fonts: Aptos / Plus Jakarta Sans (headers/UI) + JetBrains Mono (numbers/codes)
  */
 
 @import "tailwindcss";
@@ -97,7 +97,7 @@
   }
   body {
     @apply bg-background text-foreground;
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: 'Aptos', 'Plus Jakarta Sans', sans-serif;
   }
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
