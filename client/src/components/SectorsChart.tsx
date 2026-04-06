@@ -112,7 +112,7 @@ export default function SectorsChart({ groupExposure }: SectorsChartProps) {
                         className="h-full rounded transition-all duration-700"
                         style={{
                           width: `${barWidth}%`,
-                          background: `linear-gradient(to right, ${color}50, ${color}90)`,
+                          background: `linear-gradient(to right, ${color.replace('rgb(', 'rgba(').replace(')', ', 0.3)')}, ${color.replace('rgb(', 'rgba(').replace(')', ', 0.6)')})`,
                         }}
                       />
                       <div className="absolute inset-0 flex items-center px-2">
