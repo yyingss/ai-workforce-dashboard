@@ -46,7 +46,7 @@ interface CustomTooltipProps {
 function ScoreTooltip({ active, payload, label }: CustomTooltipProps) {
   if (!active || !payload?.length) return null;
   return (
-    <div className="bg-card border border-white/15 rounded-lg p-3 shadow-xl text-xs">
+    <div className="bg-card border border-slate-300 rounded-lg p-3 shadow-xl text-xs">
       <div className="font-medium text-foreground mb-1">{label}</div>
       {payload.map((p: any, i: number) => (
         <div key={i} className="flex items-center gap-2">
@@ -105,11 +105,11 @@ export default function DemographicsSection({ data }: DemographicsSectionProps) 
         {/* Section header */}
         <div className="mb-8">
           <div className="flex items-center gap-2 mb-3">
-            <div className="h-px flex-1 bg-white/8" />
+            <div className="h-px flex-1 bg-slate-200" />
             <span className="text-xs font-mono text-muted-foreground uppercase tracking-widest px-2">
               Demographic Breakdown
             </span>
-            <div className="h-px flex-1 bg-white/8" />
+            <div className="h-px flex-1 bg-slate-200" />
           </div>
           <h2 className="text-2xl font-bold text-foreground">
             Employment by Demographic
@@ -123,7 +123,7 @@ export default function DemographicsSection({ data }: DemographicsSectionProps) 
         {/* Charts grid */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           {/* Age Chart */}
-          <div className="bg-card rounded-lg border border-white/8 p-5">
+          <div className="bg-card rounded-lg border border-slate-200 p-5">
             <div className="mb-4">
               <h3 className="text-base font-semibold text-foreground">By Age Group</h3>
               <p className="text-xs text-muted-foreground mt-0.5">
@@ -179,7 +179,7 @@ export default function DemographicsSection({ data }: DemographicsSectionProps) 
           </div>
 
           {/* Qualification Chart */}
-          <div className="bg-card rounded-lg border border-white/8 p-5">
+          <div className="bg-card rounded-lg border border-slate-200 p-5">
             <div className="mb-4">
               <h3 className="text-base font-semibold text-foreground">By Highest Qualification</h3>
               <p className="text-xs text-muted-foreground mt-0.5">
@@ -235,7 +235,7 @@ export default function DemographicsSection({ data }: DemographicsSectionProps) 
           </div>
 
           {/* Gender Section */}
-          <div className="bg-card rounded-lg border border-white/8 p-5">
+          <div className="bg-card rounded-lg border border-slate-200 p-5">
             <div className="mb-4">
               <h3 className="text-base font-semibold text-foreground">By Gender</h3>
               <p className="text-xs text-muted-foreground mt-0.5">
@@ -263,7 +263,7 @@ export default function DemographicsSection({ data }: DemographicsSectionProps) 
                       {g.weighted_ai_score.toFixed(2)}
                     </div>
                     <div className="text-xs text-muted-foreground mt-1">AI Exposure Score</div>
-                    <div className="mt-3 pt-3 border-t border-white/8">
+                    <div className="mt-3 pt-3 border-t border-slate-200">
                       <div className="text-lg font-bold text-foreground font-mono">
                         {formatNumber(g.employed)}
                       </div>
@@ -284,7 +284,7 @@ export default function DemographicsSection({ data }: DemographicsSectionProps) 
                     {femaleData?.weighted_ai_score.toFixed(2)}/10
                   </span>
                 </div>
-                <div className="h-2 bg-white/5 rounded overflow-hidden">
+                <div className="h-2 bg-slate-100 rounded overflow-hidden">
                   <div
                     className="h-full rounded"
                     style={{
@@ -301,7 +301,7 @@ export default function DemographicsSection({ data }: DemographicsSectionProps) 
                     {maleData?.weighted_ai_score.toFixed(2)}/10
                   </span>
                 </div>
-                <div className="h-2 bg-white/5 rounded overflow-hidden">
+                <div className="h-2 bg-slate-100 rounded overflow-hidden">
                   <div
                     className="h-full rounded"
                     style={{
@@ -320,7 +320,7 @@ export default function DemographicsSection({ data }: DemographicsSectionProps) 
           </div>
 
           {/* Occupation Group Radar */}
-          <div className="bg-card rounded-lg border border-white/8 p-5">
+          <div className="bg-card rounded-lg border border-slate-200 p-5">
             <div className="mb-4">
               <h3 className="text-base font-semibold text-foreground">
                 AI Exposure by Occupation Group

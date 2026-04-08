@@ -4,7 +4,7 @@
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/8 py-8 mt-4">
+    <footer className="border-t border-slate-200 py-8 mt-4">
       <div className="container">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs text-muted-foreground">
           <div>
@@ -59,7 +59,7 @@ export default function Footer() {
             </p>
           </div>
         </div>
-        <div className="mt-6 pt-4 border-t border-white/8 flex items-center justify-between">
+        <div className="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between">
           <span className="text-xs text-muted-foreground font-mono">
             AI Workforce Impact Dashboard · Singapore 2024 · Data as of June 2024
           </span>

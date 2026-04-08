@@ -41,13 +41,13 @@ export default function HeroLanding() {
       <div className="relative z-10 flex-1 flex flex-col justify-center py-12">
         {/* Eyebrow */}
         <div className="flex items-center gap-3 mb-6">
-          <span className="w-8 h-px bg-teal-500/60" />
+          <span className="w-8 h-px bg-teal-400" />
           <span className="text-xs font-mono text-teal-400 uppercase tracking-[0.2em]">Singapore · 2024 · SSOC 2024</span>
         </div>
 
         {/* Headline */}
         <h1
-          className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-[1.1] mb-6 max-w-4xl"
+          className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 leading-[1.1] mb-6 max-w-4xl"
           style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
         >
           AI Impact on <br />
@@ -57,8 +57,8 @@ export default function HeroLanding() {
         </h1>
 
         {/* Sub-headline */}
-        <p className="text-white/50 text-base md:text-lg leading-relaxed max-w-2xl mb-10">
-          A comprehensive study scoring all <span className="text-white/80">1,001 SSOC occupations</span> against
+        <p className="text-slate-500 text-base md:text-lg leading-relaxed max-w-2xl mb-10">
+          A comprehensive study scoring all <span className="text-slate-700">1,001 SSOC occupations</span> against
           the Anthropic AI exposure framework, cross-referenced with OECD, McKinsey, and BCG research —
           and mapping structured transformation pathways for Singapore's workforce.
         </p>
@@ -66,11 +66,11 @@ export default function HeroLanding() {
         {/* KPI row */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-12 max-w-3xl">
           {KPIS.map((kpi, i) => (
-            <div key={i} className="p-4 rounded-xl border border-white/8 bg-white/[0.02]">
+            <div key={i} className="p-4 rounded-xl border border-slate-200 bg-white">
               <div className={`text-2xl md:text-3xl font-bold font-mono ${kpi.color}`}>
                 {kpi.value}<span className="text-lg">{kpi.unit}</span>
               </div>
-              <div className="text-xs text-white/40 mt-1 leading-tight">{kpi.label}</div>
+              <div className="text-xs text-slate-400 mt-1 leading-tight">{kpi.label}</div>
             </div>
           ))}
         </div>
@@ -78,21 +78,21 @@ export default function HeroLanding() {
         {/* Section guide */}
         <div className="flex flex-col sm:flex-row gap-3 mb-10">
           {SECTIONS.map((s, i) => (
-            <div key={i} className="flex items-center gap-2.5 px-4 py-2.5 rounded-lg border border-white/8 bg-white/[0.02]">
+            <div key={i} className="flex items-center gap-2.5 px-4 py-2.5 rounded-lg border border-slate-200 bg-white">
               <span className={`w-2 h-2 rounded-full ${s.dot} shrink-0`} />
               <div>
                 <div className={`text-xs font-semibold ${s.color}`}>{s.label}</div>
-                <div className="text-xs text-white/30">{s.desc}</div>
+                <div className="text-xs text-slate-400">{s.desc}</div>
               </div>
             </div>
           ))}
         </div>
 
         {/* Sources */}
-        <div className="flex flex-wrap items-center gap-2 text-xs text-white/25">
+        <div className="flex flex-wrap items-center gap-2 text-xs text-slate-400">
           <span>Sources:</span>
           {["Anthropic 2024", "OECD 2023", "McKinsey MGI 2023", "BCG / Harvard 2023", "MOM LFS 2024", "SkillsFuture SG"].map((s, i) => (
-            <span key={i} className="px-2 py-0.5 rounded border border-white/10 text-white/35">{s}</span>
+            <span key={i} className="px-2 py-0.5 rounded border border-slate-200 text-slate-400">{s}</span>
           ))}
         </div>
       </div>
@@ -101,7 +101,7 @@ export default function HeroLanding() {
       <div className="relative z-10 flex justify-center pb-4">
         <button
           onClick={scrollToFirst}
-          className="flex flex-col items-center gap-2 text-white/20 hover:text-white/50 transition-colors group"
+          className="flex flex-col items-center gap-2 text-slate-300 hover:text-slate-500 transition-colors group"
           aria-label="Scroll to research"
         >
           <span className="text-xs font-mono uppercase tracking-widest">Explore Research</span>

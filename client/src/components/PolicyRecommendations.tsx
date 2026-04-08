@@ -80,9 +80,9 @@ const POLICY_RECS: PolicyRec[] = [
 ];
 
 const PRIORITY_CONFIG = {
-  critical: { label: "Critical Priority", bg: "bg-red-500/10", text: "text-red-400", border: "border-red-500/30" },
-  high: { label: "High Priority", bg: "bg-amber-500/10", text: "text-amber-400", border: "border-amber-500/30" },
-  medium: { label: "Medium Priority", bg: "bg-emerald-500/10", text: "text-emerald-400", border: "border-emerald-500/30" },
+  critical: { label: "Critical Priority", bg: "bg-red-100", text: "text-red-400", border: "border-red-200" },
+  high: { label: "High Priority", bg: "bg-amber-100", text: "text-amber-400", border: "border-amber-200" },
+  medium: { label: "Medium Priority", bg: "bg-emerald-100", text: "text-emerald-400", border: "border-emerald-500/30" },
 };
 
 export default function PolicyRecommendations() {
@@ -91,16 +91,16 @@ export default function PolicyRecommendations() {
       {/* Section header */}
       <div className="mb-12">
         <div className="flex items-center gap-3 mb-4">
-          <span className="w-8 h-px bg-emerald-500/60" />
+          <span className="w-8 h-px bg-emerald-400" />
           <span className="text-xs font-mono text-emerald-400 uppercase tracking-[0.2em]">06</span>
         </div>
         <h2
-          className="text-3xl md:text-4xl font-bold text-white mb-4"
+          className="text-3xl md:text-4xl font-bold text-slate-900 mb-4"
           style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
         >
           What Is the Best Policy Mix?
         </h2>
-        <p className="text-white/50 text-sm md:text-base leading-relaxed max-w-3xl">
+        <p className="text-slate-500 text-sm md:text-base leading-relaxed max-w-3xl">
           The evidence points to six policy interventions that would reduce the cost of AI transition
           while maximising workforce output. Three are critical priorities requiring immediate action;
           two are high-priority structural reforms; one is a medium-priority administrative update.
@@ -111,12 +111,12 @@ export default function PolicyRecommendations() {
       <div className="space-y-4 mb-14">
         {POLICY_RECS.map((p, i) => {
           const colorMap: Record<string, { border: string; bg: string; text: string; iconBg: string }> = {
-            teal: { border: "border-teal-500/20", bg: "bg-teal-500/[0.03]", text: "text-teal-300", iconBg: "bg-teal-500/10" },
-            red: { border: "border-red-500/20", bg: "bg-red-500/[0.03]", text: "text-red-300", iconBg: "bg-red-500/10" },
-            violet: { border: "border-violet-500/20", bg: "bg-violet-500/[0.03]", text: "text-violet-300", iconBg: "bg-violet-500/10" },
-            amber: { border: "border-amber-500/20", bg: "bg-amber-500/[0.03]", text: "text-amber-300", iconBg: "bg-amber-500/10" },
-            emerald: { border: "border-emerald-500/20", bg: "bg-emerald-500/[0.03]", text: "text-emerald-300", iconBg: "bg-emerald-500/10" },
-            orange: { border: "border-orange-500/20", bg: "bg-orange-500/[0.03]", text: "text-orange-300", iconBg: "bg-orange-500/10" },
+            teal: { border: "border-teal-200", bg: "bg-teal-50", text: "text-teal-700", iconBg: "bg-teal-100" },
+            red: { border: "border-red-200", bg: "bg-red-50", text: "text-red-700", iconBg: "bg-red-100" },
+            violet: { border: "border-violet-200", bg: "bg-violet-50", text: "text-violet-700", iconBg: "bg-violet-100" },
+            amber: { border: "border-amber-200", bg: "bg-amber-50", text: "text-amber-700", iconBg: "bg-amber-100" },
+            emerald: { border: "border-emerald-200", bg: "bg-emerald-50", text: "text-emerald-700", iconBg: "bg-emerald-100" },
+            orange: { border: "border-orange-200", bg: "bg-orange-50", text: "text-orange-700", iconBg: "bg-orange-100" },
           };
           const c = colorMap[p.color];
           const pr = PRIORITY_CONFIG[p.priority];
@@ -138,21 +138,21 @@ export default function PolicyRecommendations() {
               </div>
 
               {/* Rationale */}
-              <p className="text-xs text-white/50 leading-relaxed mb-4">{p.rationale}</p>
+              <p className="text-xs text-slate-500 leading-relaxed mb-4">{p.rationale}</p>
 
               {/* Details grid */}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-                <div className="p-3 rounded-lg bg-white/[0.03] border border-white/6">
-                  <div className="text-[10px] font-mono text-white/30 uppercase tracking-wider mb-1.5">Mechanism</div>
-                  <p className="text-xs text-white/50 leading-relaxed">{p.mechanism}</p>
+                <div className="p-3 rounded-lg bg-slate-50 border border-slate-200">
+                  <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mb-1.5">Mechanism</div>
+                  <p className="text-xs text-slate-500 leading-relaxed">{p.mechanism}</p>
                 </div>
-                <div className="p-3 rounded-lg bg-white/[0.03] border border-white/6">
-                  <div className="text-[10px] font-mono text-white/30 uppercase tracking-wider mb-1.5">Expected Impact</div>
-                  <p className="text-xs text-white/50 leading-relaxed">{p.expectedImpact}</p>
+                <div className="p-3 rounded-lg bg-slate-50 border border-slate-200">
+                  <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mb-1.5">Expected Impact</div>
+                  <p className="text-xs text-slate-500 leading-relaxed">{p.expectedImpact}</p>
                 </div>
-                <div className="p-3 rounded-lg bg-white/[0.03] border border-white/6">
-                  <div className="text-[10px] font-mono text-white/30 uppercase tracking-wider mb-1.5">Cost Efficiency</div>
-                  <p className="text-xs text-white/50 leading-relaxed">{p.costEfficiency}</p>
+                <div className="p-3 rounded-lg bg-slate-50 border border-slate-200">
+                  <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mb-1.5">Cost Efficiency</div>
+                  <p className="text-xs text-slate-500 leading-relaxed">{p.costEfficiency}</p>
                 </div>
               </div>
             </div>
@@ -161,47 +161,47 @@ export default function PolicyRecommendations() {
       </div>
 
       {/* Summary framework */}
-      <div className="p-6 rounded-xl border border-white/10 bg-white/[0.02]">
-        <h3 className="text-sm font-semibold text-white/80 mb-4">Policy Framework Summary</h3>
+      <div className="p-6 rounded-xl border border-slate-200 bg-white">
+        <h3 className="text-sm font-semibold text-slate-700 mb-4">Policy Framework Summary</h3>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div className="p-4 rounded-lg border border-red-500/15 bg-red-500/[0.03]">
+          <div className="p-4 rounded-lg border border-red-500/15 bg-red-50">
             <div className="text-xs font-mono text-red-400 uppercase tracking-wider mb-2">Immediate (0-12 months)</div>
             <div className="space-y-2">
-              <div className="flex items-start gap-2 text-xs text-white/50">
+              <div className="flex items-start gap-2 text-xs text-slate-500">
                 <CheckCircle2 className="w-3.5 h-3.5 text-red-400 mt-0.5 shrink-0" />
                 <span>AI literacy as national baseline</span>
               </div>
-              <div className="flex items-start gap-2 text-xs text-white/50">
+              <div className="flex items-start gap-2 text-xs text-slate-500">
                 <CheckCircle2 className="w-3.5 h-3.5 text-red-400 mt-0.5 shrink-0" />
                 <span>Contract worker displacement fund</span>
               </div>
-              <div className="flex items-start gap-2 text-xs text-white/50">
+              <div className="flex items-start gap-2 text-xs text-slate-500">
                 <CheckCircle2 className="w-3.5 h-3.5 text-red-400 mt-0.5 shrink-0" />
                 <span>Retraining tax credit</span>
               </div>
             </div>
           </div>
-          <div className="p-4 rounded-lg border border-amber-500/15 bg-amber-500/[0.03]">
+          <div className="p-4 rounded-lg border border-amber-200 bg-amber-50">
             <div className="text-xs font-mono text-amber-400 uppercase tracking-wider mb-2">Structural (1-3 years)</div>
             <div className="space-y-2">
-              <div className="flex items-start gap-2 text-xs text-white/50">
+              <div className="flex items-start gap-2 text-xs text-slate-500">
                 <CheckCircle2 className="w-3.5 h-3.5 text-amber-400 mt-0.5 shrink-0" />
                 <span>Scale polytechnic AI COIs</span>
               </div>
-              <div className="flex items-start gap-2 text-xs text-white/50">
+              <div className="flex items-start gap-2 text-xs text-slate-500">
                 <CheckCircle2 className="w-3.5 h-3.5 text-amber-400 mt-0.5 shrink-0" />
                 <span>Sector-specific AI workforce plans</span>
               </div>
             </div>
           </div>
-          <div className="p-4 rounded-lg border border-emerald-500/15 bg-emerald-500/[0.03]">
+          <div className="p-4 rounded-lg border border-emerald-200 bg-emerald-50">
             <div className="text-xs font-mono text-emerald-400 uppercase tracking-wider mb-2">Foundational (3-5 years)</div>
             <div className="space-y-2">
-              <div className="flex items-start gap-2 text-xs text-white/50">
+              <div className="flex items-start gap-2 text-xs text-slate-500">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 mt-0.5 shrink-0" />
                 <span>SSOC AI task recognition</span>
               </div>
-              <div className="flex items-start gap-2 text-xs text-white/50">
+              <div className="flex items-start gap-2 text-xs text-slate-500">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 mt-0.5 shrink-0" />
                 <span>Full AI literacy integration in education</span>
               </div>

@@ -20,7 +20,7 @@ const DIMENSIONS = [
     weight: 25,
     icon: FileText,
     color: "text-violet-400",
-    bg: "bg-violet-500/10 border-violet-500/20",
+    bg: "bg-violet-100 border-violet-200",
     description:
       "Is the primary output of the role fundamentally digital — text, code, data, images, audio — or is it physical? Roles whose entire work product exists as digital information score highest.",
     low: "Physical output: bricklaying, surgery, food preparation, physical security patrol",
@@ -32,7 +32,7 @@ const DIMENSIONS = [
     weight: 20,
     icon: Cpu,
     color: "text-sky-400",
-    bg: "bg-sky-500/10 border-sky-500/20",
+    bg: "bg-sky-100 border-sky-200",
     description:
       "Can the tasks within the role be expressed as clear rules, patterns, or instructions that an LLM can follow? Highly structured, rule-based cognitive tasks score higher than tasks requiring tacit, embodied, or contextual judgment.",
     low: "Tacit judgment: emergency triage, skilled trades diagnosis, social work case assessment",
@@ -44,7 +44,7 @@ const DIMENSIONS = [
     weight: 20,
     icon: BarChart3,
     color: "text-amber-400",
-    bg: "bg-amber-500/10 border-amber-500/20",
+    bg: "bg-amber-100 border-amber-200",
     description:
       "What proportion of working time involves reading, writing, analysing, or synthesising information? Roles that are primarily information-processing — rather than physical manipulation or interpersonal service — are more exposed.",
     low: "Primarily physical: machine operation, construction, food service, cleaning",
@@ -56,7 +56,7 @@ const DIMENSIONS = [
     weight: 15,
     icon: Users,
     color: "text-emerald-400",
-    bg: "bg-emerald-500/10 border-emerald-500/20",
+    bg: "bg-emerald-100 border-emerald-200",
     description:
       "Does the role require high-trust, emotionally complex, or legally accountable human-to-human interaction that cannot be delegated to AI? Roles requiring physical presence, empathy, or fiduciary accountability score lower.",
     low: "High human dependency: counsellor, nurse, judge, teacher (classroom), social worker",
@@ -68,7 +68,7 @@ const DIMENSIONS = [
     weight: 10,
     icon: Zap,
     color: "text-rose-400",
-    bg: "bg-rose-500/10 border-rose-500/20",
+    bg: "bg-rose-500/10 border-rose-200",
     description:
       "Does the role require novel problem-solving, strategic decision-making under uncertainty, or creative originality that goes beyond pattern-matching? Roles requiring genuine novelty and accountability score lower.",
     low: "High originality required: CEO strategy, R&D scientist, architect, artist, policy maker",
@@ -80,7 +80,7 @@ const DIMENSIONS = [
     weight: 10,
     icon: Scale,
     color: "text-teal-400",
-    bg: "bg-teal-500/10 border-teal-500/20",
+    bg: "bg-teal-100 border-teal-200",
     description:
       "Are mature AI tools already available — or rapidly emerging — that directly address the core tasks of this role? Roles with active, production-ready AI tooling score higher than those where AI is still experimental.",
     low: "No mature AI tools: plumber, electrician, chef, physiotherapist",
@@ -129,7 +129,7 @@ const ANCHORS = [
     label: "Moderate-High",
     color: "bg-amber-500",
     text: "text-amber-400",
-    border: "border-amber-500/30",
+    border: "border-amber-200",
     bg: "bg-amber-500/8",
     examples: ["Accountant (2411)", "HR manager (1212)", "Marketing manager (1221)", "Civil engineer (2142)"],
     rationale:
@@ -140,7 +140,7 @@ const ANCHORS = [
     label: "High",
     color: "bg-orange-500",
     text: "text-orange-400",
-    border: "border-orange-500/30",
+    border: "border-orange-200",
     bg: "bg-orange-500/8",
     examples: ["Software developer (2512)", "Financial analyst (2413)", "Paralegal (3411)", "Data analyst (2123)", "Digital marketer (2431)"],
     rationale:
@@ -151,7 +151,7 @@ const ANCHORS = [
     label: "Very High",
     color: "bg-red-500",
     text: "text-red-400",
-    border: "border-red-500/30",
+    border: "border-red-200",
     bg: "bg-red-500/8",
     examples: ["Medical transcriptionist (4121)", "Data entry clerk (4132)", "AI/ML engineer (2514)", "Applications programmer (2514)"],
     rationale:
@@ -242,18 +242,18 @@ export default function Methodology() {
   const [expandedStep, setExpandedStep] = useState<number | null>(1);
 
   return (
-    <section id="methodology" className="py-20 border-t border-white/5">
+    <section id="methodology" className="py-20 border-t border-slate-100">
       <div className="max-w-6xl mx-auto px-4">
 
         {/* Section header */}
         <div className="mb-12">
-          <div className="text-[10px] font-mono text-white/30 uppercase tracking-[0.2em] mb-3">
+          <div className="text-[10px] font-mono text-slate-400 uppercase tracking-[0.2em] mb-3">
             SSOC 2024 · MOM LFS · Anthropic Framework
           </div>
-          <h2 className="text-3xl font-bold text-white mb-3" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
+          <h2 className="text-3xl font-bold text-slate-900 mb-3" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
             Exposure Score Methodology
           </h2>
-          <p className="text-white/50 text-sm leading-relaxed max-w-2xl">
+          <p className="text-slate-500 text-sm leading-relaxed max-w-2xl">
             Each of the 1,001 SSOC 2024 occupations was scored 0–10 on AI exposure using a
             six-dimension rubric operationalised from Anthropic's Labor Market Impacts research (2025).
             Scores reflect the theoretical degree to which an occupation's tasks can be performed or
@@ -262,8 +262,8 @@ export default function Methodology() {
         </div>
 
         {/* Score scale visual */}
-        <div className="rounded-2xl border border-white/8 bg-white/[0.02] p-6 mb-10">
-          <div className="text-[10px] font-mono text-white/30 uppercase tracking-wider mb-4">Score Scale — 0 to 10</div>
+        <div className="rounded-2xl border border-slate-200 bg-white p-6 mb-10">
+          <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mb-4">Score Scale — 0 to 10</div>
           <div className="flex gap-0.5 h-8 rounded-lg overflow-hidden mb-4">
             {ANCHORS.map((a) => (
               <div key={a.range} className={`${a.color} flex-1 opacity-85`} />
@@ -273,10 +273,10 @@ export default function Methodology() {
             {ANCHORS.map((a) => (
               <div key={a.range} className={`rounded-xl border ${a.border} ${a.bg} p-3`}>
                 <div className={`text-xs font-bold font-mono ${a.text} mb-0.5`}>{a.range}</div>
-                <div className="text-[10px] font-semibold text-white/70 mb-1.5">{a.label}</div>
+                <div className="text-[10px] font-semibold text-slate-600 mb-1.5">{a.label}</div>
                 <div className="space-y-0.5">
                   {a.examples.slice(0, 2).map((ex, i) => (
-                    <div key={i} className="text-[9px] text-white/35 font-mono leading-tight">{ex}</div>
+                    <div key={i} className="text-[9px] text-slate-400 font-mono leading-tight">{ex}</div>
                   ))}
                 </div>
               </div>
@@ -291,45 +291,45 @@ export default function Methodology() {
           <div>
             <div className="flex items-center gap-2 mb-4">
               <Scale className="w-4 h-4 text-violet-400" />
-              <h3 className="text-sm font-bold text-white" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
+              <h3 className="text-sm font-bold text-slate-900" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
                 Six Scoring Dimensions
               </h3>
-              <span className="text-[10px] font-mono text-white/30 ml-auto">Weighted composite 0–10</span>
+              <span className="text-[10px] font-mono text-slate-400 ml-auto">Weighted composite 0–10</span>
             </div>
             <div className="space-y-2">
               {DIMENSIONS.map((dim) => {
                 const Icon = dim.icon;
                 const open = expandedDim === dim.id;
                 return (
-                  <div key={dim.id} className={`rounded-xl border ${open ? dim.bg : "border-white/8 bg-white/[0.02]"} overflow-hidden transition-all`}>
+                  <div key={dim.id} className={`rounded-xl border ${open ? dim.bg : "border-slate-200 bg-white"} overflow-hidden transition-all`}>
                     <button
                       className="w-full flex items-center gap-3 p-3 text-left"
                       onClick={() => setExpandedDim(open ? null : dim.id)}
                     >
-                      <div className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 ${open ? dim.bg : "bg-white/5"}`}>
-                        <Icon className={`w-3.5 h-3.5 ${open ? dim.color : "text-white/30"}`} />
+                      <div className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 ${open ? dim.bg : "bg-slate-100"}`}>
+                        <Icon className={`w-3.5 h-3.5 ${open ? dim.color : "text-slate-400"}`} />
                       </div>
                       <div className="flex-1 min-w-0">
-                        <div className={`text-xs font-semibold ${open ? "text-white" : "text-white/60"}`}>{dim.label}</div>
+                        <div className={`text-xs font-semibold ${open ? "text-slate-900" : "text-slate-500"}`}>{dim.label}</div>
                       </div>
                       <div className="flex items-center gap-2 shrink-0">
-                        <div className={`text-[10px] font-mono ${open ? dim.color : "text-white/25"}`}>{dim.weight}%</div>
+                        <div className={`text-[10px] font-mono ${open ? dim.color : "text-slate-400"}`}>{dim.weight}%</div>
                         {open
-                          ? <ChevronUp className="w-3 h-3 text-white/30" />
-                          : <ChevronDown className="w-3 h-3 text-white/20" />}
+                          ? <ChevronUp className="w-3 h-3 text-slate-400" />
+                          : <ChevronDown className="w-3 h-3 text-slate-300" />}
                       </div>
                     </button>
                     {open && (
                       <div className="px-3 pb-3 space-y-2.5">
-                        <p className="text-xs text-white/55 leading-relaxed">{dim.description}</p>
+                        <p className="text-xs text-slate-500 leading-relaxed">{dim.description}</p>
                         <div className="grid grid-cols-2 gap-2">
-                          <div className="rounded-lg bg-teal-500/8 border border-teal-500/15 p-2.5">
+                          <div className="rounded-lg bg-teal-500/8 border border-teal-200 p-2.5">
                             <div className="text-[9px] font-mono text-teal-400/60 uppercase tracking-wider mb-1">Low Exposure</div>
-                            <p className="text-[10px] text-white/45 leading-relaxed">{dim.low}</p>
+                            <p className="text-[10px] text-slate-500 leading-relaxed">{dim.low}</p>
                           </div>
                           <div className="rounded-lg bg-red-500/8 border border-red-500/15 p-2.5">
                             <div className="text-[9px] font-mono text-red-400/60 uppercase tracking-wider mb-1">High Exposure</div>
-                            <p className="text-[10px] text-white/45 leading-relaxed">{dim.high}</p>
+                            <p className="text-[10px] text-slate-500 leading-relaxed">{dim.high}</p>
                           </div>
                         </div>
                       </div>
@@ -344,10 +344,10 @@ export default function Methodology() {
           <div>
             <div className="flex items-center gap-2 mb-4">
               <BookOpen className="w-4 h-4 text-amber-400" />
-              <h3 className="text-sm font-bold text-white" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
+              <h3 className="text-sm font-bold text-slate-900" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
                 Anchor Examples & Rationale
               </h3>
-              <span className="text-[10px] font-mono text-white/30 ml-auto">From Anthropic benchmark</span>
+              <span className="text-[10px] font-mono text-slate-400 ml-auto">From Anthropic benchmark</span>
             </div>
             <div className="space-y-2">
               {ANCHORS.map((a) => (
@@ -360,10 +360,10 @@ export default function Methodology() {
                     <div className="flex-1 min-w-0">
                       <div className="flex flex-wrap gap-1 mb-1.5">
                         {a.examples.map((ex, i) => (
-                          <span key={i} className="text-[9px] font-mono text-white/40 bg-white/5 px-1.5 py-0.5 rounded">{ex}</span>
+                          <span key={i} className="text-[9px] font-mono text-slate-400 bg-slate-100 px-1.5 py-0.5 rounded">{ex}</span>
                         ))}
                       </div>
-                      <p className="text-[10px] text-white/45 leading-relaxed">{a.rationale}</p>
+                      <p className="text-[10px] text-slate-500 leading-relaxed">{a.rationale}</p>
                     </div>
                   </div>
                 </div>
@@ -376,7 +376,7 @@ export default function Methodology() {
         <div className="mb-10">
           <div className="flex items-center gap-2 mb-4">
             <Cpu className="w-4 h-4 text-sky-400" />
-            <h3 className="text-sm font-bold text-white" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
+            <h3 className="text-sm font-bold text-slate-900" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
               Scoring Process
             </h3>
           </div>
@@ -390,16 +390,16 @@ export default function Methodology() {
                   className={`text-left rounded-xl border p-4 transition-all ${
                     open
                       ? "border-sky-500/30 bg-sky-500/8"
-                      : "border-white/8 bg-white/[0.02] hover:border-white/15"
+                      : "border-slate-200 bg-white hover:border-slate-300"
                   }`}
                 >
                   <div className="flex items-start gap-3">
-                    <div className={`shrink-0 w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-bold font-mono ${open ? "bg-sky-500/30 text-sky-300" : "bg-white/8 text-white/30"}`}>
+                    <div className={`shrink-0 w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-bold font-mono ${open ? "bg-sky-500/30 text-sky-700" : "bg-slate-200 text-slate-400"}`}>
                       {s.step}
                     </div>
                     <div className="flex-1 min-w-0">
-                      <div className={`text-xs font-semibold mb-1 ${open ? "text-white" : "text-white/60"}`}>{s.title}</div>
-                      {open && <p className="text-[10px] text-white/45 leading-relaxed">{s.detail}</p>}
+                      <div className={`text-xs font-semibold mb-1 ${open ? "text-slate-900" : "text-slate-500"}`}>{s.title}</div>
+                      {open && <p className="text-[10px] text-slate-500 leading-relaxed">{s.detail}</p>}
                     </div>
                   </div>
                 </button>
@@ -411,8 +411,8 @@ export default function Methodology() {
         {/* Limitations & Caveats */}
         <div>
           <div className="flex items-center gap-2 mb-4">
-            <Info className="w-4 h-4 text-white/40" />
-            <h3 className="text-sm font-bold text-white" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
+            <Info className="w-4 h-4 text-slate-400" />
+            <h3 className="text-sm font-bold text-slate-900" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
               Limitations & Caveats
             </h3>
           </div>
@@ -420,12 +420,12 @@ export default function Methodology() {
             {LIMITATIONS.map((l, i) => {
               const Icon = l.icon;
               return (
-                <div key={i} className="rounded-xl border border-white/8 bg-white/[0.02] p-4">
+                <div key={i} className="rounded-xl border border-slate-200 bg-white p-4">
                   <div className="flex items-start gap-2.5">
                     <Icon className={`w-4 h-4 shrink-0 mt-0.5 ${l.color}`} />
                     <div>
-                      <div className="text-xs font-semibold text-white/70 mb-1">{l.title}</div>
-                      <p className="text-[10px] text-white/40 leading-relaxed">{l.text}</p>
+                      <div className="text-xs font-semibold text-slate-600 mb-1">{l.title}</div>
+                      <p className="text-[10px] text-slate-400 leading-relaxed">{l.text}</p>
                     </div>
                   </div>
                 </div>
@@ -435,37 +435,37 @@ export default function Methodology() {
         </div>
 
         {/* Formula box */}
-        <div className="mt-8 rounded-2xl border border-white/8 bg-white/[0.02] p-5">
-          <div className="text-[10px] font-mono text-white/30 uppercase tracking-wider mb-3">Composite Score Formula</div>
-          <div className="font-mono text-sm text-white/70 leading-loose">
-            <span className="text-violet-300">AI_Exposure</span>
-            <span className="text-white/30"> = </span>
-            <span className="text-sky-300">0.25</span>
-            <span className="text-white/30"> × </span>
-            <span className="text-white/60">WorkProductDigitality</span>
-            <span className="text-white/30"> + </span>
-            <span className="text-sky-300">0.20</span>
-            <span className="text-white/30"> × </span>
-            <span className="text-white/60">TaskCodifiability</span>
-            <span className="text-white/30"> + </span>
-            <span className="text-sky-300">0.20</span>
-            <span className="text-white/30"> × </span>
-            <span className="text-white/60">InfoProcessingIntensity</span>
+        <div className="mt-8 rounded-2xl border border-slate-200 bg-white p-5">
+          <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mb-3">Composite Score Formula</div>
+          <div className="font-mono text-sm text-slate-600 leading-loose">
+            <span className="text-violet-700">AI_Exposure</span>
+            <span className="text-slate-400"> = </span>
+            <span className="text-sky-700">0.25</span>
+            <span className="text-slate-400"> × </span>
+            <span className="text-slate-500">WorkProductDigitality</span>
+            <span className="text-slate-400"> + </span>
+            <span className="text-sky-700">0.20</span>
+            <span className="text-slate-400"> × </span>
+            <span className="text-slate-500">TaskCodifiability</span>
+            <span className="text-slate-400"> + </span>
+            <span className="text-sky-700">0.20</span>
+            <span className="text-slate-400"> × </span>
+            <span className="text-slate-500">InfoProcessingIntensity</span>
             <br />
-            <span className="text-white/30 ml-32">+ </span>
-            <span className="text-sky-300">0.15</span>
-            <span className="text-white/30"> × </span>
-            <span className="text-white/60">(1 − HumanInteractionReq)</span>
-            <span className="text-white/30"> + </span>
-            <span className="text-sky-300">0.10</span>
-            <span className="text-white/30"> × </span>
-            <span className="text-white/60">(1 − CreativeJudgment)</span>
-            <span className="text-white/30"> + </span>
-            <span className="text-sky-300">0.10</span>
-            <span className="text-white/30"> × </span>
-            <span className="text-white/60">AIToolAccessibility</span>
+            <span className="text-slate-400 ml-32">+ </span>
+            <span className="text-sky-700">0.15</span>
+            <span className="text-slate-400"> × </span>
+            <span className="text-slate-500">(1 − HumanInteractionReq)</span>
+            <span className="text-slate-400"> + </span>
+            <span className="text-sky-700">0.10</span>
+            <span className="text-slate-400"> × </span>
+            <span className="text-slate-500">(1 − CreativeJudgment)</span>
+            <span className="text-slate-400"> + </span>
+            <span className="text-sky-700">0.10</span>
+            <span className="text-slate-400"> × </span>
+            <span className="text-slate-500">AIToolAccessibility</span>
           </div>
-          <div className="mt-3 text-[10px] text-white/30 font-mono">
+          <div className="mt-3 text-[10px] text-slate-400 font-mono">
             All sub-dimensions scored 0–10 · Composite rounded to 1 decimal place · Scored by GPT-4.1-mini with Anthropic anchor calibration
           </div>
         </div>

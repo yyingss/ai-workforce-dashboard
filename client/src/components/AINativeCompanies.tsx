@@ -110,16 +110,16 @@ export default function AINativeCompanies() {
       {/* Section header */}
       <div className="mb-12">
         <div className="flex items-center gap-3 mb-4">
-          <span className="w-8 h-px bg-amber-500/60" />
+          <span className="w-8 h-px bg-amber-400" />
           <span className="text-xs font-mono text-amber-400 uppercase tracking-[0.2em]">02</span>
         </div>
         <h2
-          className="text-3xl md:text-4xl font-bold text-white mb-4"
+          className="text-3xl md:text-4xl font-bold text-slate-900 mb-4"
           style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
         >
           What Do AI-Native Companies Look Like?
         </h2>
-        <p className="text-white/50 text-sm md:text-base leading-relaxed max-w-3xl">
+        <p className="text-slate-500 text-sm md:text-base leading-relaxed max-w-3xl">
           Award winners and COE builders reveal a consistent pattern: AI-native companies don't just adopt
           technology — they restructure how work is organised, how talent is sourced, and how humans and
           AI systems collaborate. Here are the defining traits, drawn from Singapore's leading examples.
@@ -131,14 +131,14 @@ export default function AINativeCompanies() {
         {AI_NATIVE_TRAITS.map((t) => {
           const Icon = t.icon;
           return (
-            <div key={t.trait} className="p-5 rounded-xl border border-white/8 bg-white/[0.02]">
+            <div key={t.trait} className="p-5 rounded-xl border border-slate-200 bg-white">
               <div className="flex items-center gap-3 mb-3">
-                <div className="w-8 h-8 rounded-lg bg-amber-500/10 flex items-center justify-center shrink-0">
+                <div className="w-8 h-8 rounded-lg bg-amber-100 flex items-center justify-center shrink-0">
                   <Icon className="w-4 h-4 text-amber-400" />
                 </div>
-                <h3 className="text-sm font-semibold text-white/85">{t.trait}</h3>
+                <h3 className="text-sm font-semibold text-slate-800">{t.trait}</h3>
               </div>
-              <p className="text-xs text-white/45 leading-relaxed">{t.description}</p>
+              <p className="text-xs text-slate-500 leading-relaxed">{t.description}</p>
             </div>
           );
         })}
@@ -147,8 +147,8 @@ export default function AINativeCompanies() {
       {/* Case studies */}
       <div className="mb-6">
         <div className="flex items-center gap-3 mb-6">
-          <span className="w-6 h-px bg-white/20" />
-          <h3 className="text-xs font-mono text-white/40 uppercase tracking-[0.15em]">Case Studies from Award Winners</h3>
+          <span className="w-6 h-px bg-slate-300" />
+          <h3 className="text-xs font-mono text-slate-400 uppercase tracking-[0.15em]">Case Studies from Award Winners</h3>
         </div>
 
         {/* Company selector */}
@@ -159,8 +159,8 @@ export default function AINativeCompanies() {
               onClick={() => setSelectedCase(i)}
               className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-all border ${
                 selectedCase === i
-                  ? `${c.color} border-current bg-white/5`
-                  : "text-white/40 border-white/8 hover:border-white/15 hover:text-white/60"
+                  ? `${c.color} border-current bg-slate-100`
+                  : "text-slate-400 border-slate-200 hover:border-slate-300 hover:text-slate-500"
               }`}
             >
               {c.company}
@@ -169,34 +169,34 @@ export default function AINativeCompanies() {
         </div>
 
         {/* Selected case detail */}
-        <div className={`rounded-xl border ${cs.color === "text-amber-400" ? "border-amber-500/20" : cs.color === "text-teal-400" ? "border-teal-500/20" : cs.color === "text-violet-400" ? "border-violet-500/20" : cs.color === "text-emerald-400" ? "border-emerald-500/20" : "border-pink-500/20"} bg-white/[0.02] p-6`}>
+        <div className={`rounded-xl border ${cs.color === "text-amber-400" ? "border-amber-200" : cs.color === "text-teal-400" ? "border-teal-200" : cs.color === "text-violet-400" ? "border-violet-200" : cs.color === "text-emerald-400" ? "border-emerald-200" : "border-pink-500/20"} bg-white p-6`}>
           <div className="flex flex-col md:flex-row md:items-start gap-6">
             {/* Left: Info */}
             <div className="flex-1">
               <div className="flex items-center gap-3 mb-1">
                 <h4 className={`text-xl font-bold ${cs.color}`}>{cs.company}</h4>
-                <span className="px-2 py-0.5 rounded text-[10px] font-mono text-white/40 border border-white/10">
+                <span className="px-2 py-0.5 rounded text-[10px] font-mono text-slate-400 border border-slate-200">
                   {cs.sector}
                 </span>
               </div>
-              <div className="text-xs text-white/35 mb-4">
+              <div className="text-xs text-slate-400 mb-4">
                 <Award className="w-3 h-3 inline mr-1" />
                 {cs.award} ({cs.awardYear})
               </div>
 
               <div className="space-y-4">
                 <div>
-                  <div className="text-[10px] font-mono text-white/30 uppercase tracking-wider mb-1">AI Initiative</div>
-                  <p className="text-xs text-white/60 leading-relaxed">{cs.aiInitiative}</p>
+                  <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mb-1">AI Initiative</div>
+                  <p className="text-xs text-slate-500 leading-relaxed">{cs.aiInitiative}</p>
                 </div>
                 <div>
-                  <div className="text-[10px] font-mono text-white/30 uppercase tracking-wider mb-1">Workforce Impact</div>
-                  <p className="text-xs text-white/60 leading-relaxed">{cs.workforceImpact}</p>
+                  <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mb-1">Workforce Impact</div>
+                  <p className="text-xs text-slate-500 leading-relaxed">{cs.workforceImpact}</p>
                 </div>
                 {cs.paradox && (
-                  <div className="p-3 rounded-lg border border-amber-500/15 bg-amber-500/[0.03]">
+                  <div className="p-3 rounded-lg border border-amber-200 bg-amber-50">
                     <div className="text-[10px] font-mono text-amber-400/60 uppercase tracking-wider mb-1">The Paradox</div>
-                    <p className="text-xs text-amber-200/60 leading-relaxed">{cs.paradox}</p>
+                    <p className="text-xs text-amber-600/60 leading-relaxed">{cs.paradox}</p>
                   </div>
                 )}
               </div>
@@ -204,9 +204,9 @@ export default function AINativeCompanies() {
 
             {/* Right: Key metric */}
             <div className="md:w-44 shrink-0">
-              <div className="p-5 rounded-xl border border-white/8 bg-white/[0.02] text-center">
+              <div className="p-5 rounded-xl border border-slate-200 bg-white text-center">
                 <div className={`text-3xl font-bold font-mono ${cs.color} mb-1`}>{cs.keyMetric}</div>
-                <div className="text-xs text-white/40">{cs.metricLabel}</div>
+                <div className="text-xs text-slate-400">{cs.metricLabel}</div>
               </div>
             </div>
           </div>
@@ -214,18 +214,18 @@ export default function AINativeCompanies() {
       </div>
 
       {/* SGTech AI-Ready Initiative */}
-      <div className="mt-10 p-5 rounded-xl border border-violet-500/15 bg-violet-500/[0.03]">
+      <div className="mt-10 p-5 rounded-xl border border-violet-200 bg-violet-50">
         <div className="flex items-start gap-3">
           <Zap className="w-4 h-4 text-violet-400 mt-0.5 shrink-0" />
           <div>
-            <h4 className="text-sm font-semibold text-violet-300 mb-2">For SMEs: SGTech AI-Ready Enterprise Initiative (2026)</h4>
-            <p className="text-xs text-white/50 leading-relaxed mb-3">
+            <h4 className="text-sm font-semibold text-violet-700 mb-2">For SMEs: SGTech AI-Ready Enterprise Initiative (2026)</h4>
+            <p className="text-xs text-slate-500 leading-relaxed mb-3">
               Not every company can build a 150-person COE like Razer. SGTech launched a structured three-stage
-              pathway — <span className="text-violet-300">Foundation → Engagement → Operation</span> — with hands-on
+              pathway — <span className="text-violet-700">Foundation → Engagement → Operation</span> — with hands-on
               workshops, expert clinics, and workflow-mapping guidance. Founding partners include Alibaba Cloud,
               AWS, and Singtel Stack-EZ.
             </p>
-            <p className="text-xs text-white/35 leading-relaxed">
+            <p className="text-xs text-slate-400 leading-relaxed">
               This initiative addresses the critical finding that AI literacy is 5× lower at SMBs than at large
               enterprises. It provides the structured support that award-winning companies built internally but
               that most SMEs cannot resource on their own.

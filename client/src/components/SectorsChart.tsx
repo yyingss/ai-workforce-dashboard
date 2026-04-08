@@ -1,6 +1,6 @@
 /**
  * SectorsChart — Employment in AI-Exposed Sectors
- * Design: Dark Intelligence Dashboard
+ * Design: Professional Light Theme
  *
  * Upgraded to a dual-axis matrix: AI exposure score (x) vs employment share (y),
  * with a horizontal bar chart for the ranked breakdown.
@@ -47,10 +47,10 @@ export default function SectorsChart({ groupExposure }: SectorsChartProps) {
   const getQuadrant = (g: GroupExposure) => {
     const highScore = g.avg_score >= avgScore;
     const highEmp = g.employment >= avgEmp;
-    if (highScore && highEmp) return { label: "Priority Focus", color: "text-red-400", bg: "bg-red-500/10 border-red-500/30" };
-    if (highScore && !highEmp) return { label: "Monitor", color: "text-amber-400", bg: "bg-amber-500/10 border-amber-500/30" };
-    if (!highScore && highEmp) return { label: "Moderate Risk", color: "text-blue-400", bg: "bg-blue-500/10 border-blue-500/30" };
-    return { label: "Low Risk", color: "text-teal-400", bg: "bg-teal-500/10 border-teal-500/30" };
+    if (highScore && highEmp) return { label: "Priority Focus", color: "text-red-600", bg: "bg-red-100 border-red-200" };
+    if (highScore && !highEmp) return { label: "Monitor", color: "text-amber-600", bg: "bg-amber-100 border-amber-200" };
+    if (!highScore && highEmp) return { label: "Moderate Risk", color: "text-blue-600", bg: "bg-blue-500/10 border-blue-500/30" };
+    return { label: "Low Risk", color: "text-teal-600", bg: "bg-teal-100 border-teal-500/30" };
   };
 
   return (
@@ -58,14 +58,14 @@ export default function SectorsChart({ groupExposure }: SectorsChartProps) {
       <div className="container">
         {/* Section header */}
         <div className="mb-10">
-          <p className="text-xs uppercase tracking-[0.2em] text-white/30 mb-2 font-mono">AI-Exposed Sectors</p>
+          <p className="text-xs uppercase tracking-[0.2em] text-slate-400 mb-2 font-mono">AI-Exposed Sectors</p>
           <h2
-            className="text-2xl md:text-3xl font-bold text-white mb-3"
+            className="text-2xl md:text-3xl font-bold text-slate-900 mb-3"
             style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
           >
             Employment in AI-Exposed Sectors
           </h2>
-          <p className="text-white/50 max-w-2xl text-sm leading-relaxed">
+          <p className="text-slate-500 max-w-2xl text-sm leading-relaxed">
             Nine major occupation groups ranked by AI exposure score. Bar width reflects total employment;
             the risk quadrant classifies each group by both exposure level and workforce scale.
           </p>
@@ -85,14 +85,14 @@ export default function SectorsChart({ groupExposure }: SectorsChartProps) {
                 <div
                   key={group.group}
                   className={`rounded-xl border p-3 transition-all cursor-pointer ${
-                    isHovered ? "border-white/20 bg-white/5" : "border-white/5 bg-white/[0.02] hover:border-white/10"
+                    isHovered ? "border-slate-300 bg-slate-100" : "border-slate-100 bg-white hover:border-slate-200"
                   }`}
                   onMouseEnter={() => setHovered(group.group)}
                   onMouseLeave={() => setHovered(null)}
                 >
                   <div className="flex items-center gap-3 mb-2">
-                    <span className="text-xs font-mono text-white/25 w-4 shrink-0">{i + 1}</span>
-                    <span className="text-sm font-medium text-white/90 flex-1 truncate">{group.group}</span>
+                    <span className="text-xs font-mono text-slate-400 w-4 shrink-0">{i + 1}</span>
+                    <span className="text-sm font-medium text-slate-800 flex-1 truncate">{group.group}</span>
                     <span className={`text-xs px-2 py-0.5 rounded-full border ${quad.bg} ${quad.color} font-medium shrink-0`}>
                       {quad.label}
                     </span>
@@ -107,7 +107,7 @@ export default function SectorsChart({ groupExposure }: SectorsChartProps) {
                   {/* Bar */}
                   <div className="flex items-center gap-3">
                     <div className="w-4 shrink-0" />
-                    <div className="flex-1 h-5 bg-white/5 rounded overflow-hidden relative">
+                    <div className="flex-1 h-5 bg-slate-100 rounded overflow-hidden relative">
                       <div
                         className="h-full rounded transition-all duration-700"
                         style={{
@@ -116,7 +116,7 @@ export default function SectorsChart({ groupExposure }: SectorsChartProps) {
                         }}
                       />
                       <div className="absolute inset-0 flex items-center px-2">
-                        <span className="text-xs font-mono text-white/60 ml-auto">
+                        <span className="text-xs font-mono text-slate-500 ml-auto">
                           {formatNumber(group.employment)} · {empShare.toFixed(1)}%
                         </span>
                       </div>
@@ -125,7 +125,7 @@ export default function SectorsChart({ groupExposure }: SectorsChartProps) {
 
                   {/* Hover detail */}
                   {isHovered && (
-                    <div className="mt-2 ml-7 text-xs text-white/40 leading-relaxed">
+                    <div className="mt-2 ml-7 text-xs text-slate-400 leading-relaxed">
                       {RISK_LABELS[group.group] || `${group.occ_count} occupations · ${group.high_exposure_pct.toFixed(0)}% score ≥ 6`}
                     </div>
                   )}
@@ -137,18 +137,18 @@ export default function SectorsChart({ groupExposure }: SectorsChartProps) {
           {/* Right: summary cards */}
           <div className="flex flex-col gap-4">
             {/* Quadrant legend */}
-            <div className="rounded-xl border border-white/8 bg-white/[0.02] p-4">
-              <p className="text-xs font-mono uppercase tracking-widest text-white/30 mb-3">Risk Quadrants</p>
+            <div className="rounded-xl border border-slate-200 bg-white p-4">
+              <p className="text-xs font-mono uppercase tracking-widest text-slate-400 mb-3">Risk Quadrants</p>
               <div className="space-y-2">
                 {[
-                  { label: "Priority Focus", color: "text-red-400", bg: "bg-red-500/10 border-red-500/30", desc: "High exposure + large workforce" },
-                  { label: "Monitor", color: "text-amber-400", bg: "bg-amber-500/10 border-amber-500/30", desc: "High exposure + smaller workforce" },
-                  { label: "Moderate Risk", color: "text-blue-400", bg: "bg-blue-500/10 border-blue-500/30", desc: "Lower exposure + large workforce" },
-                  { label: "Low Risk", color: "text-teal-400", bg: "bg-teal-500/10 border-teal-500/30", desc: "Lower exposure + smaller workforce" },
+                  { label: "Priority Focus", color: "text-red-600", bg: "bg-red-100 border-red-200", desc: "High exposure + large workforce" },
+                  { label: "Monitor", color: "text-amber-600", bg: "bg-amber-100 border-amber-200", desc: "High exposure + smaller workforce" },
+                  { label: "Moderate Risk", color: "text-blue-600", bg: "bg-blue-500/10 border-blue-500/30", desc: "Lower exposure + large workforce" },
+                  { label: "Low Risk", color: "text-teal-600", bg: "bg-teal-100 border-teal-500/30", desc: "Lower exposure + smaller workforce" },
                 ].map((q) => (
                   <div key={q.label} className="flex items-start gap-2">
                     <span className={`text-xs px-2 py-0.5 rounded-full border ${q.bg} ${q.color} shrink-0 mt-0.5`}>{q.label}</span>
-                    <span className="text-xs text-white/35">{q.desc}</span>
+                    <span className="text-xs text-slate-400">{q.desc}</span>
                   </div>
                 ))}
               </div>
@@ -179,11 +179,11 @@ export default function SectorsChart({ groupExposure }: SectorsChartProps) {
               return (
                 <div
                   key={item.label}
-                  className="rounded-xl border border-white/8 bg-white/[0.02] p-4"
+                  className="rounded-xl border border-slate-200 bg-white p-4"
                   style={{ borderLeftColor: color, borderLeftWidth: 3 }}
                 >
-                  <p className="text-xs text-white/35 uppercase tracking-wide mb-1">{item.label}</p>
-                  <p className="text-sm font-semibold text-white/90 leading-tight mb-1">
+                  <p className="text-xs text-slate-400 uppercase tracking-wide mb-1">{item.label}</p>
+                  <p className="text-sm font-semibold text-slate-800 leading-tight mb-1">
                     {item.group?.group.split(" ").slice(0, 3).join(" ")}
                   </p>
                   <p className="text-xs font-mono" style={{ color }}>

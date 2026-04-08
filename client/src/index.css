@@ -1,7 +1,7 @@
 /* 
- * AI Workforce Impact Dashboard — Dark Intelligence Theme
- * Design: Dark terminal aesthetic with teal→amber→crimson exposure spectrum
- * Fonts: Aptos / Plus Jakarta Sans (headers/UI) + JetBrains Mono (numbers/codes)
+ * AI Workforce Impact Dashboard — Professional Light Theme
+ * Design: Clean white surfaces, slate typography, refined borders
+ * Fonts: Plus Jakarta Sans (headers/UI) + JetBrains Mono (numbers/codes)
  */
 
 @import "tailwindcss";
@@ -56,39 +56,39 @@
 }
 
 :root {
-  --radius: 0.5rem;
-  --background: oklch(0.11 0.008 264);
-  --foreground: oklch(0.93 0.005 264);
-  --card: oklch(0.15 0.008 264);
-  --card-foreground: oklch(0.93 0.005 264);
-  --popover: oklch(0.17 0.008 264);
-  --popover-foreground: oklch(0.93 0.005 264);
-  --primary: oklch(0.65 0.15 195);
-  --primary-foreground: oklch(0.11 0.008 264);
-  --secondary: oklch(0.20 0.008 264);
-  --secondary-foreground: oklch(0.75 0.005 264);
-  --muted: oklch(0.18 0.008 264);
-  --muted-foreground: oklch(0.55 0.01 264);
-  --accent: oklch(0.22 0.01 264);
-  --accent-foreground: oklch(0.93 0.005 264);
-  --destructive: oklch(0.60 0.22 20);
+  --radius: 0.625rem;
+  --background: oklch(0.985 0.002 264);
+  --foreground: oklch(0.20 0.015 264);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.20 0.015 264);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.20 0.015 264);
+  --primary: oklch(0.45 0.15 240);
+  --primary-foreground: oklch(0.98 0 0);
+  --secondary: oklch(0.96 0.003 264);
+  --secondary-foreground: oklch(0.35 0.01 264);
+  --muted: oklch(0.96 0.003 264);
+  --muted-foreground: oklch(0.50 0.01 264);
+  --accent: oklch(0.95 0.005 264);
+  --accent-foreground: oklch(0.25 0.015 264);
+  --destructive: oklch(0.55 0.22 20);
   --destructive-foreground: oklch(0.98 0 0);
-  --border: oklch(1 0 0 / 8%);
-  --input: oklch(1 0 0 / 10%);
-  --ring: oklch(0.65 0.15 195);
-  --chart-1: oklch(0.65 0.15 195);
-  --chart-2: oklch(0.75 0.15 85);
-  --chart-3: oklch(0.60 0.22 20);
-  --chart-4: oklch(0.70 0.12 162);
-  --chart-5: oklch(0.65 0.18 300);
-  --sidebar: oklch(0.13 0.008 264);
-  --sidebar-foreground: oklch(0.93 0.005 264);
-  --sidebar-primary: oklch(0.65 0.15 195);
-  --sidebar-primary-foreground: oklch(0.11 0.008 264);
-  --sidebar-accent: oklch(0.18 0.008 264);
-  --sidebar-accent-foreground: oklch(0.93 0.005 264);
-  --sidebar-border: oklch(1 0 0 / 8%);
-  --sidebar-ring: oklch(0.65 0.15 195);
+  --border: oklch(0.90 0.005 264);
+  --input: oklch(0.90 0.005 264);
+  --ring: oklch(0.45 0.15 240);
+  --chart-1: oklch(0.45 0.15 240);
+  --chart-2: oklch(0.60 0.15 85);
+  --chart-3: oklch(0.55 0.22 20);
+  --chart-4: oklch(0.50 0.12 162);
+  --chart-5: oklch(0.55 0.18 300);
+  --sidebar: oklch(0.98 0.002 264);
+  --sidebar-foreground: oklch(0.20 0.015 264);
+  --sidebar-primary: oklch(0.45 0.15 240);
+  --sidebar-primary-foreground: oklch(0.98 0 0);
+  --sidebar-accent: oklch(0.95 0.005 264);
+  --sidebar-accent-foreground: oklch(0.25 0.015 264);
+  --sidebar-border: oklch(0.90 0.005 264);
+  --sidebar-ring: oklch(0.45 0.15 240);
 }
 
 @layer base {
@@ -97,7 +97,9 @@
   }
   body {
     @apply bg-background text-foreground;
-    font-family: 'Aptos', 'Plus Jakarta Sans', sans-serif;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
@@ -145,7 +147,7 @@
     }
   }
 
-  /* Score badge glow effect */
+  /* Score badge */
   .score-badge {
     font-family: 'JetBrains Mono', monospace;
     font-weight: 700;
@@ -154,28 +156,29 @@
     font-size: 0.85rem;
   }
 
-  /* Scanline texture for chart backgrounds */
-  .scanline-bg {
+  /* Subtle grid texture for section backgrounds */
+  .grid-bg {
     background-image: repeating-linear-gradient(
       0deg,
       transparent,
       transparent 2px,
-      oklch(1 0 0 / 1.5%) 2px,
-      oklch(1 0 0 / 1.5%) 4px
+      oklch(0.20 0.015 264 / 2%) 2px,
+      oklch(0.20 0.015 264 / 2%) 4px
     );
   }
 
   /* Stat card with left border accent */
   .stat-card {
     border-left: 3px solid;
-    background: oklch(0.15 0.008 264);
+    background: oklch(1 0 0);
     padding: 1.25rem 1.5rem;
-    border-radius: 0 0.5rem 0.5rem 0;
+    border-radius: 0 0.625rem 0.625rem 0;
+    box-shadow: 0 1px 3px oklch(0 0 0 / 5%), 0 1px 2px oklch(0 0 0 / 3%);
   }
 
   /* Section divider */
   .section-divider {
-    border-top: 1px solid oklch(1 0 0 / 8%);
+    border-top: 1px solid oklch(0.90 0.005 264);
     margin: 2rem 0;
   }
 }
@@ -186,12 +189,12 @@
   height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: oklch(0.13 0.008 264);
+  background: oklch(0.96 0.003 264);
 }
 ::-webkit-scrollbar-thumb {
-  background: oklch(0.30 0.01 264);
+  background: oklch(0.80 0.005 264);
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: oklch(0.40 0.01 264);
+  background: oklch(0.70 0.005 264);
 }

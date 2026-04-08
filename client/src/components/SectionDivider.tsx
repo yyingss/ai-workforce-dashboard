@@ -1,5 +1,5 @@
 /**
- * SectionDivider — Visual separator between major site sections
+ * SectionDivider — Visual separator between major site sections (light theme)
  */
 
 interface SectionDividerProps {
@@ -9,9 +9,9 @@ interface SectionDividerProps {
 }
 
 const PALETTE = {
-  amber: { line: "bg-amber-500/30", text: "text-amber-400", desc: "text-amber-300/40" },
-  teal: { line: "bg-teal-500/30", text: "text-teal-400", desc: "text-teal-300/40" },
-  violet: { line: "bg-violet-500/30", text: "text-violet-400", desc: "text-violet-300/40" },
+  amber: { line: "bg-amber-300", text: "text-amber-700", desc: "text-amber-500" },
+  teal: { line: "bg-teal-300", text: "text-teal-700", desc: "text-teal-500" },
+  violet: { line: "bg-violet-300", text: "text-violet-700", desc: "text-violet-500" },
 };
 
 export default function SectionDivider({ label, description, color }: SectionDividerProps) {

@@ -122,8 +122,8 @@ function ScatterTooltip({ active, payload }: any) {
   if (!active || !payload?.length) return null;
   const d = payload[0].payload;
   return (
-    <div className="bg-[#1e293b] border border-white/10 rounded-lg p-3 max-w-xs shadow-xl">
-      <p className="font-semibold text-white text-sm mb-1">{d.group}</p>
+    <div className="bg-white border border-slate-200 rounded-lg p-3 max-w-xs shadow-xl">
+      <p className="font-semibold text-slate-900 text-sm mb-1">{d.group}</p>
       <p className="text-xs text-slate-300">
         Displacement Risk: <span className="text-red-400 font-mono">{d.x.toFixed(1)}</span>
       </p>
@@ -165,7 +165,7 @@ function OECDDualIndex({ data }: { data: Record<string, OECDEntry> }) {
             <span className="text-xs font-mono text-teal-400 bg-teal-400/10 px-2 py-0.5 rounded">OECD 2023</span>
             <span className="text-xs text-slate-500">Generative AI and the Future of Work</span>
           </div>
-          <h3 className="text-lg font-bold text-white">Displacement Risk vs. Productivity Uplift</h3>
+          <h3 className="text-lg font-bold text-slate-900">Displacement Risk vs. Productivity Uplift</h3>
           <p className="text-sm text-slate-400 mt-1">
             The OECD separates AI impact into two distinct forces: <span className="text-red-400">displacement</span> (tasks AI replaces) and{" "}
             <span className="text-emerald-400">productivity uplift</span> (tasks AI augments). A role can face high displacement yet still benefit
@@ -176,11 +176,11 @@ function OECDDualIndex({ data }: { data: Record<string, OECDEntry> }) {
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         {/* Scatter Plot */}
-        <div className="bg-slate-900/60 rounded-xl border border-white/5 p-4">
+        <div className="bg-slate-50 rounded-xl border border-slate-100 p-4">
           <p className="text-xs text-slate-500 mb-3">Bubble size = SG employment. Click a group to see details.</p>
           <ResponsiveContainer width="100%" height={320}>
             <ScatterChart margin={{ top: 10, right: 20, bottom: 20, left: 10 }}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
+              <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
               <XAxis
                 type="number"
                 dataKey="x"
@@ -197,15 +197,15 @@ function OECDDualIndex({ data }: { data: Record<string, OECDEntry> }) {
               />
               <Tooltip content={<ScatterTooltip />} />
               {/* Quadrant reference lines */}
-              <ReferenceLine x={5} stroke="#334155" strokeDasharray="4 4" />
-              <ReferenceLine y={5} stroke="#334155" strokeDasharray="4 4" />
+              <ReferenceLine x={5} stroke="#cbd5e1" strokeDasharray="4 4" />
+              <ReferenceLine y={5} stroke="#cbd5e1" strokeDasharray="4 4" />
               <Scatter data={scatterData} onClick={(d) => setSelected(d.group)}>
                 {scatterData.map((entry) => (
                   <Cell
                     key={entry.group}
                     fill={NET_IMPACT_COLOR[entry.net_impact] || "#94a3b8"}
                     fillOpacity={selected === entry.group ? 1 : 0.5}
-                    stroke={selected === entry.group ? "#fff" : "transparent"}
+                    stroke={selected === entry.group ? "#1e293b" : "transparent"}
                     strokeWidth={2}
                   />
                 ))}
@@ -214,19 +214,19 @@ function OECDDualIndex({ data }: { data: Record<string, OECDEntry> }) {
           </ResponsiveContainer>
           {/* Quadrant labels */}
           <div className="grid grid-cols-2 gap-2 mt-2 text-xs text-center">
-            <div className="bg-slate-800/50 rounded p-1.5">
+            <div className="bg-slate-50 rounded p-1.5">
               <span className="text-slate-500">Low displacement · Low uplift</span>
               <br /><span className="text-slate-400">Stable but limited AI benefit</span>
             </div>
-            <div className="bg-emerald-900/20 rounded p-1.5">
+            <div className="bg-emerald-50 rounded p-1.5">
               <span className="text-emerald-400">Low displacement · High uplift</span>
               <br /><span className="text-slate-400">Best position — AI as partner</span>
             </div>
-            <div className="bg-red-900/20 rounded p-1.5">
+            <div className="bg-red-50 rounded p-1.5">
               <span className="text-red-400">High displacement · Low uplift</span>
               <br /><span className="text-slate-400">Highest risk — urgent action</span>
             </div>
-            <div className="bg-amber-900/20 rounded p-1.5">
+            <div className="bg-amber-50 rounded p-1.5">
               <span className="text-amber-400">High displacement · High uplift</span>
               <br /><span className="text-slate-400">Transition required to capture gains</span>
             </div>
@@ -235,9 +235,9 @@ function OECDDualIndex({ data }: { data: Record<string, OECDEntry> }) {
 
         {/* Detail Panel */}
         {entry && (
-          <div className="bg-slate-900/60 rounded-xl border border-white/5 p-4 space-y-4">
+          <div className="bg-slate-50 rounded-xl border border-slate-100 p-4 space-y-4">
             <div>
-              <h4 className="font-bold text-white text-base">{selected}</h4>
+              <h4 className="font-bold text-slate-900 text-base">{selected}</h4>
               <span
                 className="text-xs font-semibold px-2 py-0.5 rounded mt-1 inline-block"
                 style={{
@@ -250,17 +250,17 @@ function OECDDualIndex({ data }: { data: Record<string, OECDEntry> }) {
             </div>
 
             <div className="grid grid-cols-2 gap-3">
-              <div className="bg-red-950/30 rounded-lg p-3 text-center">
+              <div className="bg-red-50 rounded-lg p-3 text-center">
                 <div className="text-2xl font-bold font-mono text-red-400">{entry.displacement_risk.toFixed(1)}</div>
                 <div className="text-xs text-slate-400 mt-0.5">Displacement Risk</div>
               </div>
-              <div className="bg-emerald-950/30 rounded-lg p-3 text-center">
+              <div className="bg-emerald-50 rounded-lg p-3 text-center">
                 <div className="text-2xl font-bold font-mono text-emerald-400">{entry.productivity_uplift.toFixed(1)}</div>
                 <div className="text-xs text-slate-400 mt-0.5">Productivity Uplift</div>
               </div>
             </div>
 
-            <p className="text-xs text-slate-300 leading-relaxed">{entry.rationale}</p>
+            <p className="text-xs text-slate-500 leading-relaxed">{entry.rationale}</p>
 
             <div className="grid grid-cols-2 gap-3">
               <div>
@@ -287,7 +287,7 @@ function OECDDualIndex({ data }: { data: Record<string, OECDEntry> }) {
               </div>
             </div>
 
-            <div className="flex items-center justify-between text-xs text-slate-500 pt-2 border-t border-white/5">
+            <div className="flex items-center justify-between text-xs text-slate-500 pt-2 border-t border-slate-100">
               <span>{fmt(entry.employment_sg)} SG workers</span>
               <span className="font-mono text-slate-400">{entry.oecd_category}</span>
             </div>
@@ -303,8 +303,8 @@ function OECDDualIndex({ data }: { data: Record<string, OECDEntry> }) {
             onClick={() => setSelected(group)}
             className={`text-xs px-3 py-1.5 rounded-full border transition-all ${
               selected === group
-                ? "border-teal-500 bg-teal-500/20 text-teal-300"
-                : "border-white/10 text-slate-400 hover:border-white/30 hover:text-slate-200"
+                ? "border-teal-500 bg-teal-500/20 text-teal-700"
+                : "border-slate-200 text-slate-400 hover:border-slate-300 hover:text-slate-600"
             }`}
           >
             {group}
@@ -332,7 +332,7 @@ function McKinseyTimeline({ data }: { data: Record<string, TimelineEntry> }) {
           <span className="text-xs font-mono text-amber-400 bg-amber-400/10 px-2 py-0.5 rounded">McKinsey MGI 2023</span>
           <span className="text-xs text-slate-500">The Economic Potential of Generative AI</span>
         </div>
-        <h3 className="text-lg font-bold text-white">Automation Timeline 2025–2045</h3>
+        <h3 className="text-lg font-bold text-slate-900">Automation Timeline 2025–2045</h3>
         <p className="text-sm text-slate-400 mt-1">
           McKinsey projects that 50–70% of work activities will be automated between 2030–2060 (midpoint 2045). Each occupation group faces a
           distinct automation wave — from <span className="text-red-400">early-wave urgent</span> roles like clerical workers to{" "}
@@ -341,7 +341,7 @@ function McKinseyTimeline({ data }: { data: Record<string, TimelineEntry> }) {
       </div>
 
       {/* Urgency overview bar */}
-      <div className="bg-slate-900/60 rounded-xl border border-white/5 p-4">
+      <div className="bg-slate-50 rounded-xl border border-slate-100 p-4">
         <p className="text-xs text-slate-500 mb-3">Automation wave urgency — sorted by peak disruption year</p>
         <div className="space-y-2">
           {urgencyOrder.map(([group, d]) => (
@@ -349,7 +349,7 @@ function McKinseyTimeline({ data }: { data: Record<string, TimelineEntry> }) {
               key={group}
               onClick={() => setSelected(group)}
               className={`w-full text-left flex items-center gap-3 p-2 rounded-lg transition-all ${
-                selected === group ? "bg-white/5 ring-1 ring-white/20" : "hover:bg-white/5"
+                selected === group ? "bg-slate-100 ring-1 ring-white/20" : "hover:bg-slate-100"
               }`}
             >
               <div className="w-24 text-right">
@@ -362,7 +362,7 @@ function McKinseyTimeline({ data }: { data: Record<string, TimelineEntry> }) {
                   <span className="text-xs text-slate-300 truncate">{group}</span>
                   <span className="text-xs font-mono text-slate-500 ml-2">{d.late_wave_pct}% by 2045</span>
                 </div>
-                <div className="h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                <div className="h-1.5 bg-slate-50 rounded-full overflow-hidden">
                   <div
                     className="h-full rounded-full transition-all duration-500"
                     style={{
@@ -379,10 +379,10 @@ function McKinseyTimeline({ data }: { data: Record<string, TimelineEntry> }) {
 
       {/* Detail: milestone timeline */}
       {entry && (
-        <div className="bg-slate-900/60 rounded-xl border border-white/5 p-5">
+        <div className="bg-slate-50 rounded-xl border border-slate-100 p-5">
           <div className="flex items-start justify-between mb-4">
             <div>
-              <h4 className="font-bold text-white">{selected}</h4>
+              <h4 className="font-bold text-slate-900">{selected}</h4>
               <span
                 className="text-xs font-semibold px-2 py-0.5 rounded mt-1 inline-block"
                 style={{ color: WAVE_COLOR[entry.wave_color], backgroundColor: WAVE_COLOR[entry.wave_color] + "22" }}
@@ -421,7 +421,7 @@ function McKinseyTimeline({ data }: { data: Record<string, TimelineEntry> }) {
                   <div className="flex-1">
                     <p className="text-xs text-slate-300">{m.event}</p>
                     <div className="flex items-center gap-2 mt-1">
-                      <div className="h-1 bg-slate-800 rounded-full flex-1 max-w-32">
+                      <div className="h-1 bg-slate-50 rounded-full flex-1 max-w-32">
                         <div
                           className="h-full rounded-full"
                           style={{ width: `${m.pct}%`, backgroundColor: WAVE_COLOR[entry.wave_color] }}
@@ -435,7 +435,7 @@ function McKinseyTimeline({ data }: { data: Record<string, TimelineEntry> }) {
             </div>
           </div>
 
-          <div className="mt-4 pt-3 border-t border-white/5 text-xs text-slate-500">
+          <div className="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500">
             McKinsey sector: {entry.mckinsey_sector} · Peak disruption: {entry.peak_disruption_year}
           </div>
         </div>
@@ -458,7 +458,7 @@ function BCGJaggedFrontier({ data }: { data: Record<string, FrontierEntry> }) {
           <span className="text-xs font-mono text-violet-400 bg-violet-400/10 px-2 py-0.5 rounded">BCG / Harvard 2023</span>
           <span className="text-xs text-slate-500">Navigating the Jagged Technological Frontier</span>
         </div>
-        <h3 className="text-lg font-bold text-white">Task Suitability for AI Assistance</h3>
+        <h3 className="text-lg font-bold text-slate-900">Task Suitability for AI Assistance</h3>
         <p className="text-sm text-slate-400 mt-1">
           BCG's controlled experiment with 758 consultants revealed an uneven "jagged frontier" — AI dramatically improves performance on tasks
           inside the frontier (writing, analysis, coding) but <span className="text-red-400">degrades performance</span> on tasks outside it
@@ -474,12 +474,12 @@ function BCGJaggedFrontier({ data }: { data: Record<string, FrontierEntry> }) {
             onClick={() => setSelected(group)}
             className={`p-3 rounded-xl border text-left transition-all ${
               selected === group
-                ? "border-violet-500 bg-violet-500/10"
-                : "border-white/5 bg-slate-900/40 hover:border-white/20"
+                ? "border-violet-500 bg-violet-100"
+                : "border-slate-100 bg-slate-50 hover:border-slate-300"
             }`}
           >
             <div className="text-xs text-slate-400 mb-2 leading-tight line-clamp-2">{group}</div>
-            <div className="relative h-2 bg-slate-800 rounded-full overflow-hidden mb-1">
+            <div className="relative h-2 bg-slate-50 rounded-full overflow-hidden mb-1">
               <div
                 className="absolute left-0 top-0 h-full bg-violet-500 rounded-full"
                 style={{ width: `${d.inside_frontier_pct}%` }}
@@ -495,9 +495,9 @@ function BCGJaggedFrontier({ data }: { data: Record<string, FrontierEntry> }) {
       {entry && (
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
           {/* Inside frontier */}
-          <div className="bg-slate-900/60 rounded-xl border border-violet-500/20 p-4">
+          <div className="bg-slate-50 rounded-xl border border-violet-200 p-4">
             <div className="flex items-center justify-between mb-3">
-              <h4 className="text-sm font-semibold text-violet-300">Inside the Frontier</h4>
+              <h4 className="text-sm font-semibold text-violet-700">Inside the Frontier</h4>
               <span className="text-xs font-mono text-violet-400 bg-violet-400/10 px-2 py-0.5 rounded">
                 {entry.inside_frontier_pct}% of tasks
               </span>
@@ -522,7 +522,7 @@ function BCGJaggedFrontier({ data }: { data: Record<string, FrontierEntry> }) {
                 </div>
               ))}
             </div>
-            <div className="mt-3 pt-3 border-t border-white/5 grid grid-cols-2 gap-2 text-center">
+            <div className="mt-3 pt-3 border-t border-slate-100 grid grid-cols-2 gap-2 text-center">
               <div>
                 <div className="text-lg font-bold font-mono text-emerald-400">+{entry.below_avg_uplift}%</div>
                 <div className="text-xs text-slate-500">Below-avg performers</div>
@@ -535,9 +535,9 @@ function BCGJaggedFrontier({ data }: { data: Record<string, FrontierEntry> }) {
           </div>
 
           {/* Outside frontier */}
-          <div className="bg-slate-900/60 rounded-xl border border-red-500/20 p-4">
+          <div className="bg-slate-50 rounded-xl border border-red-200 p-4">
             <div className="flex items-center justify-between mb-3">
-              <h4 className="text-sm font-semibold text-red-300">Outside the Frontier</h4>
+              <h4 className="text-sm font-semibold text-red-700">Outside the Frontier</h4>
               <span className="text-xs font-mono text-red-400 bg-red-400/10 px-2 py-0.5 rounded">
                 {entry.outside_frontier_pct}% of tasks
               </span>
@@ -564,8 +564,8 @@ function BCGJaggedFrontier({ data }: { data: Record<string, FrontierEntry> }) {
                 </div>
               ))}
             </div>
-            <div className="mt-3 pt-3 border-t border-white/5 bg-amber-950/20 rounded-lg p-2">
-              <p className="text-xs text-amber-300">
+            <div className="mt-3 pt-3 border-t border-slate-100 bg-amber-50 rounded-lg p-2">
+              <p className="text-xs text-amber-700">
                 <span className="font-semibold">BCG finding:</span> Workers who over-relied on AI for outside-frontier tasks performed{" "}
                 <span className="font-mono">19% worse</span> than those who worked without AI.
               </p>
@@ -588,9 +588,9 @@ const TABS = [
 type TabId = (typeof TABS)[number]["id"];
 
 const TAB_COLORS: Record<string, { active: string; bg: string }> = {
-  teal: { active: "text-teal-300 border-teal-500", bg: "bg-teal-500/10" },
-  amber: { active: "text-amber-300 border-amber-500", bg: "bg-amber-500/10" },
-  violet: { active: "text-violet-300 border-violet-500", bg: "bg-violet-500/10" },
+  teal: { active: "text-teal-700 border-teal-500", bg: "bg-teal-100" },
+  amber: { active: "text-amber-700 border-amber-500", bg: "bg-amber-100" },
+  violet: { active: "text-violet-700 border-violet-500", bg: "bg-violet-100" },
 };
 
 export default function AdvancedAnalysis() {
@@ -622,21 +622,21 @@ export default function AdvancedAnalysis() {
     <section id="advanced-analysis" className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       {/* Section header */}
       <div className="mb-8">
-        <p className="text-xs uppercase tracking-[0.2em] text-white/30 mb-2 font-mono">Multi-Framework Analysis</p>
+        <p className="text-xs uppercase tracking-[0.2em] text-slate-400 mb-2 font-mono">Multi-Framework Analysis</p>
         <h2
-          className="text-2xl md:text-3xl font-bold text-white mb-3"
+          className="text-2xl md:text-3xl font-bold text-slate-900 mb-3"
           style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
         >
           Three Independent Lenses on AI's Impact
         </h2>
-        <p className="text-white/50 max-w-2xl text-sm leading-relaxed">
+        <p className="text-slate-500 max-w-2xl text-sm leading-relaxed">
           Singapore's SSOC occupations cross-referenced against OECD, McKinsey MGI, and BCG/Harvard frameworks —
           triangulating displacement risk, automation timelines, and task-level AI suitability into a single coherent picture.
         </p>
       </div>
 
       {/* Tab bar */}
-      <div className="flex gap-1 bg-slate-900/60 rounded-xl p-1 border border-white/5 mb-8">
+      <div className="flex gap-1 bg-slate-50 rounded-xl p-1 border border-slate-100 mb-8">
         {TABS.map((tab) => {
           const colors = TAB_COLORS[tab.color];
           const isActive = activeTab === tab.id;
@@ -649,7 +649,7 @@ export default function AdvancedAnalysis() {
               }`}
             >
               <span
-                className={`text-xs font-mono px-1.5 py-0.5 rounded ${isActive ? "" : "bg-slate-800 text-slate-500"}`}
+                className={`text-xs font-mono px-1.5 py-0.5 rounded ${isActive ? "" : "bg-slate-50 text-slate-500"}`}
                 style={isActive ? { color: "inherit" } : {}}
               >
                 {tab.badge}
@@ -661,7 +661,7 @@ export default function AdvancedAnalysis() {
       </div>
 
       {/* Tab content */}
-      <div className="bg-slate-900/30 rounded-2xl border border-white/5 p-6">
+      <div className="bg-slate-500 rounded-2xl border border-slate-100 p-6">
         {activeTab === "oecd" && <OECDDualIndex data={data.oecd_dual_index} />}
         {activeTab === "mckinsey" && <McKinseyTimeline data={data.mckinsey_timeline} />}
         {activeTab === "bcg" && <BCGJaggedFrontier data={data.bcg_jagged_frontier} />}

@@ -1,6 +1,7 @@
 /**
  * Returns a CSS color string for a given AI exposure score (0-10).
  * Spectrum: teal (0) → amber (5) → crimson (10)
+ * Tuned for light/white backgrounds — slightly darker and more saturated.
  */
 export function scoreToColor(score: number): string {
   const t = Math.max(0, Math.min(10, score)) / 10;
@@ -9,16 +10,16 @@ export function scoreToColor(score: number): string {
   if (t <= 0.5) {
     // teal to amber
     const u = t / 0.5;
-    const r = Math.round(20 + u * (245 - 20));
-    const g = Math.round(184 + u * (158 - 184));
-    const b = Math.round(166 + u * (11 - 166));
+    const r = Math.round(13 + u * (217 - 13));
+    const g = Math.round(148 + u * (119 - 148));
+    const b = Math.round(136 + u * (6 - 136));
     return `rgb(${r},${g},${b})`;
   } else {
     // amber to crimson
     const u = (t - 0.5) / 0.5;
-    const r = Math.round(245 + u * (192 - 245));
-    const g = Math.round(158 + u * (57 - 158));
-    const b = Math.round(11 + u * (43 - 11));
+    const r = Math.round(217 + u * (185 - 217));
+    const g = Math.round(119 + u * (28 - 119));
+    const b = Math.round(6 + u * (28 - 6));
     return `rgb(${r},${g},${b})`;
   }
 }
@@ -30,15 +31,15 @@ export function scoreToHex(score: number): string {
   const t = Math.max(0, Math.min(10, score)) / 10;
   if (t <= 0.5) {
     const u = t / 0.5;
-    const r = Math.round(20 + u * (245 - 20));
-    const g = Math.round(184 + u * (158 - 184));
-    const b = Math.round(166 + u * (11 - 166));
+    const r = Math.round(13 + u * (217 - 13));
+    const g = Math.round(148 + u * (119 - 148));
+    const b = Math.round(136 + u * (6 - 136));
     return `#${r.toString(16).padStart(2, "0")}${g.toString(16).padStart(2, "0")}${b.toString(16).padStart(2, "0")}`;
   } else {
     const u = (t - 0.5) / 0.5;
-    const r = Math.round(245 + u * (192 - 245));
-    const g = Math.round(158 + u * (57 - 158));
-    const b = Math.round(11 + u * (43 - 11));
+    const r = Math.round(217 + u * (185 - 217));
+    const g = Math.round(119 + u * (28 - 119));
+    const b = Math.round(6 + u * (28 - 6));
     return `#${r.toString(16).padStart(2, "0")}${g.toString(16).padStart(2, "0")}${b.toString(16).padStart(2, "0")}`;
   }
 }

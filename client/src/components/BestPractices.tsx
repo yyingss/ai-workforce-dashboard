@@ -82,16 +82,16 @@ export default function BestPractices() {
       {/* Section header */}
       <div className="mb-12">
         <div className="flex items-center gap-3 mb-4">
-          <span className="w-8 h-px bg-violet-500/60" />
+          <span className="w-8 h-px bg-violet-400" />
           <span className="text-xs font-mono text-violet-400 uppercase tracking-[0.2em]">04</span>
         </div>
         <h2
-          className="text-3xl md:text-4xl font-bold text-white mb-4"
+          className="text-3xl md:text-4xl font-bold text-slate-900 mb-4"
           style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
         >
           What Are the Best Practices to Adopt?
         </h2>
-        <p className="text-white/50 text-sm md:text-base leading-relaxed max-w-3xl">
+        <p className="text-slate-500 text-sm md:text-base leading-relaxed max-w-3xl">
           Four practices consistently distinguish companies that are managing the AI transition well
           from those that are not. Each is grounded in evidence from Singapore's award winners and
           COE builders, with specific recommendations for employers, workers, and policymakers.
@@ -102,10 +102,10 @@ export default function BestPractices() {
       <div className="space-y-6">
         {PRACTICES.map((p, i) => {
           const colorMap: Record<string, { border: string; bg: string; text: string; dot: string; pillBg: string }> = {
-            amber: { border: "border-amber-500/20", bg: "bg-amber-500/[0.03]", text: "text-amber-300", dot: "bg-amber-400", pillBg: "bg-amber-500/10" },
-            teal: { border: "border-teal-500/20", bg: "bg-teal-500/[0.03]", text: "text-teal-300", dot: "bg-teal-400", pillBg: "bg-teal-500/10" },
-            violet: { border: "border-violet-500/20", bg: "bg-violet-500/[0.03]", text: "text-violet-300", dot: "bg-violet-400", pillBg: "bg-violet-500/10" },
-            emerald: { border: "border-emerald-500/20", bg: "bg-emerald-500/[0.03]", text: "text-emerald-300", dot: "bg-emerald-400", pillBg: "bg-emerald-500/10" },
+            amber: { border: "border-amber-200", bg: "bg-amber-50", text: "text-amber-700", dot: "bg-amber-400", pillBg: "bg-amber-100" },
+            teal: { border: "border-teal-200", bg: "bg-teal-50", text: "text-teal-700", dot: "bg-teal-400", pillBg: "bg-teal-100" },
+            violet: { border: "border-violet-200", bg: "bg-violet-50", text: "text-violet-700", dot: "bg-violet-400", pillBg: "bg-violet-100" },
+            emerald: { border: "border-emerald-200", bg: "bg-emerald-50", text: "text-emerald-700", dot: "bg-emerald-400", pillBg: "bg-emerald-100" },
           };
           const c = colorMap[p.color];
           const Icon = p.icon;
@@ -120,14 +120,14 @@ export default function BestPractices() {
                 <h3 className={`text-base font-semibold ${c.text}`}>{p.title}</h3>
               </div>
 
-              <p className="text-xs text-white/50 leading-relaxed mb-5 max-w-3xl">{p.description}</p>
+              <p className="text-xs text-slate-500 leading-relaxed mb-5 max-w-3xl">{p.description}</p>
 
               {/* Evidence */}
               <div className="mb-5">
-                <div className="text-[10px] font-mono text-white/30 uppercase tracking-wider mb-2">Evidence from Singapore</div>
+                <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mb-2">Evidence from Singapore</div>
                 <div className="space-y-1.5">
                   {p.evidence.map((e, j) => (
-                    <div key={j} className="flex items-start gap-2 text-xs text-white/45">
+                    <div key={j} className="flex items-start gap-2 text-xs text-slate-500">
                       <CheckCircle2 className={`w-3.5 h-3.5 ${c.text} mt-0.5 shrink-0 opacity-60`} />
                       <span>{e}</span>
                     </div>
@@ -142,12 +142,12 @@ export default function BestPractices() {
                   { audience: "For Workers", text: p.forWorkers },
                   { audience: "For Policy", text: p.forPolicy },
                 ].map((rec) => (
-                  <div key={rec.audience} className="p-3 rounded-lg bg-white/[0.03] border border-white/6">
-                    <div className="text-[10px] font-mono text-white/30 uppercase tracking-wider mb-1.5 flex items-center gap-1">
+                  <div key={rec.audience} className="p-3 rounded-lg bg-slate-50 border border-slate-200">
+                    <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mb-1.5 flex items-center gap-1">
                       <ArrowRight className="w-3 h-3" />
                       {rec.audience}
                     </div>
-                    <p className="text-xs text-white/50 leading-relaxed">{rec.text}</p>
+                    <p className="text-xs text-slate-500 leading-relaxed">{rec.text}</p>
                   </div>
                 ))}
               </div>

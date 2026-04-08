@@ -1,10 +1,6 @@
 /**
  * Header — AI Workforce Impact Study
- *
- * Restructured navigation: Executive Summary → Six Questions → Deep Dive Data
- * Row 1 (h-12): Brand logo + source badges
- * Row 2 (h-11): Three category tabs — Narrative, Deep Dive, Appendix
- * Row 3 (h-10): Section pills for active category
+ * Professional light theme with clean navigation
  */
 
 import { useEffect, useState } from "react";
@@ -17,7 +13,7 @@ const CATEGORIES = [
   {
     id: "narrative",
     label: "Study Narrative",
-    color: "amber" as const,
+    color: "blue" as const,
     firstSection: "executive-summary",
     sections: [
       { id: "executive-summary", label: "Executive Summary" },
@@ -48,7 +44,7 @@ const CATEGORIES = [
   {
     id: "appendix",
     label: "Appendix",
-    color: "violet" as const,
+    color: "slate" as const,
     firstSection: "policy-gap",
     sections: [
       { id: "policy-gap", label: "Policy Gap Analysis" },
@@ -58,29 +54,29 @@ const CATEGORIES = [
 ];
 
 const COLORS = {
-  amber: {
-    activeTab:    "text-amber-300 border-b-2 border-amber-400",
-    inactiveTab:  "text-white/40 hover:text-amber-200/70 border-b-2 border-transparent",
-    dot:          "bg-amber-400",
-    subBg:        "bg-amber-500/5 border-t border-amber-500/15",
-    activePill:   "bg-amber-500/25 text-amber-200 border border-amber-400/50 shadow-sm shadow-amber-500/10",
-    inactivePill: "text-amber-300/50 hover:text-amber-200 hover:bg-amber-500/10 border border-transparent",
+  blue: {
+    activeTab:    "text-blue-700 border-b-2 border-blue-600",
+    inactiveTab:  "text-slate-400 hover:text-blue-600 border-b-2 border-transparent",
+    dot:          "bg-blue-600",
+    subBg:        "bg-blue-50 border-t border-blue-100",
+    activePill:   "bg-blue-600 text-white shadow-sm",
+    inactivePill: "text-slate-500 hover:text-blue-700 hover:bg-blue-50 border border-transparent",
   },
   teal: {
-    activeTab:    "text-teal-300 border-b-2 border-teal-400",
-    inactiveTab:  "text-white/40 hover:text-teal-200/70 border-b-2 border-transparent",
-    dot:          "bg-teal-400",
-    subBg:        "bg-teal-500/5 border-t border-teal-500/15",
-    activePill:   "bg-teal-500/25 text-teal-200 border border-teal-400/50 shadow-sm shadow-teal-500/10",
-    inactivePill: "text-teal-300/50 hover:text-teal-200 hover:bg-teal-500/10 border border-transparent",
+    activeTab:    "text-teal-700 border-b-2 border-teal-600",
+    inactiveTab:  "text-slate-400 hover:text-teal-600 border-b-2 border-transparent",
+    dot:          "bg-teal-600",
+    subBg:        "bg-teal-50 border-t border-teal-100",
+    activePill:   "bg-teal-600 text-white shadow-sm",
+    inactivePill: "text-slate-500 hover:text-teal-700 hover:bg-teal-50 border border-transparent",
   },
-  violet: {
-    activeTab:    "text-violet-300 border-b-2 border-violet-400",
-    inactiveTab:  "text-white/40 hover:text-violet-200/70 border-b-2 border-transparent",
-    dot:          "bg-violet-400",
-    subBg:        "bg-violet-500/5 border-t border-violet-500/15",
-    activePill:   "bg-violet-500/25 text-violet-200 border border-violet-400/50 shadow-sm shadow-violet-500/10",
-    inactivePill: "text-violet-300/50 hover:text-violet-200 hover:bg-violet-500/10 border border-transparent",
+  slate: {
+    activeTab:    "text-slate-700 border-b-2 border-slate-500",
+    inactiveTab:  "text-slate-400 hover:text-slate-600 border-b-2 border-transparent",
+    dot:          "bg-slate-500",
+    subBg:        "bg-slate-50 border-t border-slate-200",
+    activePill:   "bg-slate-600 text-white shadow-sm",
+    inactivePill: "text-slate-500 hover:text-slate-700 hover:bg-slate-50 border border-transparent",
   },
 };
 
@@ -108,23 +104,23 @@ export default function Header({ activeSection }: HeaderProps) {
   const hasSubRow = activeCat.sections.length > 1;
 
   return (
-    <header className="sticky top-0 z-50 bg-[oklch(0.12_0.005_285)] backdrop-blur-md border-b border-white/8">
+    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
 
       {/* Row 1: Brand + source badges */}
       <div className="px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-12">
           <div className="flex items-center gap-3">
-            <div className="w-7 h-7 rounded-lg bg-primary/15 border border-primary/25 flex items-center justify-center shrink-0">
+            <div className="w-7 h-7 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center shrink-0">
               <svg width="13" height="13" viewBox="0 0 14 14" fill="none">
-                <circle cx="7" cy="7" r="3" fill="currentColor" className="text-primary" />
-                <circle cx="7" cy="7" r="6" stroke="currentColor" strokeWidth="1.2" className="text-primary/40" />
+                <circle cx="7" cy="7" r="3" fill="currentColor" className="text-blue-600" />
+                <circle cx="7" cy="7" r="6" stroke="currentColor" strokeWidth="1.2" className="text-blue-300" />
               </svg>
             </div>
             <div>
-              <div className="text-sm font-bold text-white leading-none tracking-tight">
+              <div className="text-sm font-bold text-slate-800 leading-none tracking-tight">
                 AI Workforce Impact
               </div>
-              <div className="text-[10px] text-white/35 font-mono leading-none mt-0.5">
+              <div className="text-[10px] text-slate-400 font-mono leading-none mt-0.5">
                 Singapore · 2024–2026
               </div>
             </div>
@@ -134,7 +130,7 @@ export default function Header({ activeSection }: HeaderProps) {
             {["SSOC 2024", "MOM LFS", "Budget 2026", "LinkedIn 2026"].map((label) => (
               <span
                 key={label}
-                className="px-2 py-0.5 rounded text-[10px] font-mono text-white/35 border border-white/8 bg-white/3"
+                className="px-2 py-0.5 rounded text-[10px] font-mono text-slate-400 border border-slate-200 bg-slate-50"
               >
                 {label}
               </span>
@@ -144,7 +140,7 @@ export default function Header({ activeSection }: HeaderProps) {
       </div>
 
       {/* Row 2: Category tabs */}
-      <div className="border-t border-white/6 px-4 sm:px-6 lg:px-8">
+      <div className="border-t border-slate-100 px-4 sm:px-6 lg:px-8">
         <div className="flex items-stretch gap-0 h-11">
           {CATEGORIES.map((cat) => {
             const cc = COLORS[cat.color];

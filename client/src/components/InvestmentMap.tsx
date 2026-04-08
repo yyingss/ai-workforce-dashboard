@@ -95,9 +95,9 @@ const SECTORS: SectorProfile[] = [
 ];
 
 const RISK_CONFIG = {
-  high: { label: "High Disruption", bg: "bg-red-500/10", text: "text-red-400", border: "border-red-500/30" },
-  medium: { label: "Active Transformation", bg: "bg-amber-500/10", text: "text-amber-400", border: "border-amber-500/30" },
-  emerging: { label: "Emerging Impact", bg: "bg-emerald-500/10", text: "text-emerald-400", border: "border-emerald-500/30" },
+  high: { label: "High Disruption", bg: "bg-red-100", text: "text-red-400", border: "border-red-200" },
+  medium: { label: "Active Transformation", bg: "bg-amber-100", text: "text-amber-400", border: "border-amber-200" },
+  emerging: { label: "Emerging Impact", bg: "bg-emerald-100", text: "text-emerald-400", border: "border-emerald-500/30" },
 };
 
 export default function InvestmentMap() {
@@ -108,16 +108,16 @@ export default function InvestmentMap() {
       {/* Section header */}
       <div className="mb-12">
         <div className="flex items-center gap-3 mb-4">
-          <span className="w-8 h-px bg-teal-500/60" />
+          <span className="w-8 h-px bg-teal-400" />
           <span className="text-xs font-mono text-teal-400 uppercase tracking-[0.2em]">01</span>
         </div>
         <h2
-          className="text-3xl md:text-4xl font-bold text-white mb-4"
+          className="text-3xl md:text-4xl font-bold text-slate-900 mb-4"
           style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
         >
           Where Should Singapore Invest for AI?
         </h2>
-        <p className="text-white/50 text-sm md:text-base leading-relaxed max-w-3xl">
+        <p className="text-slate-500 text-sm md:text-base leading-relaxed max-w-3xl">
           Budget 2026 confirmed four National AI Missions and 60+ AI Centres of Excellence. But COE density
           and retrenchment data reveal that investment is concentrated in sectors experiencing the most
           simultaneous disruption and creation — requiring targeted, sector-specific workforce strategies.
@@ -125,14 +125,14 @@ export default function InvestmentMap() {
       </div>
 
       {/* National AI Missions callout */}
-      <div className="mb-10 p-5 rounded-xl border border-teal-500/20 bg-teal-500/[0.03]">
+      <div className="mb-10 p-5 rounded-xl border border-teal-200 bg-teal-50">
         <div className="flex items-start gap-3 mb-4">
           <div className="w-8 h-8 rounded-lg bg-teal-500/15 flex items-center justify-center shrink-0 mt-0.5">
             <Target className="w-4 h-4 text-teal-400" />
           </div>
           <div>
-            <h3 className="text-sm font-semibold text-teal-300 mb-1">Budget 2026: Four National AI Missions</h3>
-            <p className="text-xs text-white/40">Coordinated by a new National AI Council chaired by the Prime Minister</p>
+            <h3 className="text-sm font-semibold text-teal-700 mb-1">Budget 2026: Four National AI Missions</h3>
+            <p className="text-xs text-slate-400">Coordinated by a new National AI Council chaired by the Prime Minister</p>
           </div>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
@@ -144,8 +144,8 @@ export default function InvestmentMap() {
           ].map((m) => (
             <div key={m.mission} className="p-3 rounded-lg border border-teal-500/10 bg-teal-500/[0.02]">
               <div className="text-lg mb-1">{m.icon}</div>
-              <div className="text-xs font-semibold text-teal-300 mb-1">{m.mission}</div>
-              <div className="text-[11px] text-white/35 leading-relaxed">{m.focus}</div>
+              <div className="text-xs font-semibold text-teal-700 mb-1">{m.mission}</div>
+              <div className="text-[11px] text-slate-400 leading-relaxed">{m.focus}</div>
             </div>
           ))}
         </div>
@@ -160,7 +160,7 @@ export default function InvestmentMap() {
           return (
             <div
               key={s.sector}
-              className={`rounded-xl border ${isExpanded ? s.borderColor : "border-white/8"} bg-white/[0.02] transition-all`}
+              className={`rounded-xl border ${isExpanded ? s.borderColor : "border-slate-200"} bg-white transition-all`}
             >
               {/* Header row */}
               <button
@@ -170,35 +170,35 @@ export default function InvestmentMap() {
                 <div className="flex items-center gap-4">
                   <div className="flex items-center gap-2">
                     <Building2 className={`w-4 h-4 ${s.color}`} />
-                    <span className="text-sm font-semibold text-white/90">{s.sector}</span>
+                    <span className="text-sm font-semibold text-slate-800">{s.sector}</span>
                   </div>
                   <span className={`px-2 py-0.5 rounded text-[10px] font-mono ${risk.bg} ${risk.text} ${risk.border} border`}>
                     {risk.label}
                   </span>
                 </div>
                 <div className="flex items-center gap-4">
-                  <div className="hidden sm:flex items-center gap-4 text-xs text-white/40">
+                  <div className="hidden sm:flex items-center gap-4 text-xs text-slate-400">
                     <span><span className={`${s.color} font-mono font-bold`}>{s.coeCount}</span> COEs</span>
-                    <span>Retrenchment: <span className="text-white/60 font-mono">{s.retrenchmentRate}</span></span>
+                    <span>Retrenchment: <span className="text-slate-500 font-mono">{s.retrenchmentRate}</span></span>
                   </div>
                   {isExpanded ? (
-                    <ChevronUp className="w-4 h-4 text-white/30" />
+                    <ChevronUp className="w-4 h-4 text-slate-400" />
                   ) : (
-                    <ChevronDown className="w-4 h-4 text-white/30" />
+                    <ChevronDown className="w-4 h-4 text-slate-400" />
                   )}
                 </div>
               </button>
 
               {/* Expanded detail */}
               {isExpanded && (
-                <div className="px-5 pb-5 border-t border-white/6">
+                <div className="px-5 pb-5 border-t border-slate-200">
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-5 pt-5">
                     {/* COEs */}
                     <div>
-                      <h4 className="text-xs font-mono text-white/40 uppercase tracking-wider mb-3">Key AI COEs</h4>
+                      <h4 className="text-xs font-mono text-slate-400 uppercase tracking-wider mb-3">Key AI COEs</h4>
                       <div className="space-y-1.5">
                         {s.keyCOEs.map((coe) => (
-                          <div key={coe} className="text-xs text-white/60 flex items-start gap-2">
+                          <div key={coe} className="text-xs text-slate-500 flex items-start gap-2">
                             <span className={`w-1 h-1 rounded-full ${s.color.replace("text-", "bg-")} mt-1.5 shrink-0`} />
                             {coe}
                           </div>
@@ -208,19 +208,19 @@ export default function InvestmentMap() {
 
                     {/* Metrics */}
                     <div>
-                      <h4 className="text-xs font-mono text-white/40 uppercase tracking-wider mb-3">Labour Market Signals</h4>
+                      <h4 className="text-xs font-mono text-slate-400 uppercase tracking-wider mb-3">Labour Market Signals</h4>
                       <div className="space-y-3">
                         <div>
-                          <div className="text-[10px] text-white/30 mb-0.5">Retrenchment Rate (2025)</div>
-                          <div className="text-sm font-mono text-white/70">{s.retrenchmentRate}</div>
+                          <div className="text-[10px] text-slate-400 mb-0.5">Retrenchment Rate (2025)</div>
+                          <div className="text-sm font-mono text-slate-600">{s.retrenchmentRate}</div>
                         </div>
                         <div>
-                          <div className="text-[10px] text-white/30 mb-0.5">Newly Created Vacancies</div>
-                          <div className="text-sm font-mono text-white/70">{s.newVacancyShare}</div>
+                          <div className="text-[10px] text-slate-400 mb-0.5">Newly Created Vacancies</div>
+                          <div className="text-sm font-mono text-slate-600">{s.newVacancyShare}</div>
                         </div>
                         {s.aiMission && (
                           <div>
-                            <div className="text-[10px] text-white/30 mb-0.5">National AI Mission</div>
+                            <div className="text-[10px] text-slate-400 mb-0.5">National AI Mission</div>
                             <div className="text-xs text-teal-400 font-medium">{s.aiMission}</div>
                           </div>
                         )}
@@ -229,8 +229,8 @@ export default function InvestmentMap() {
 
                     {/* Investment case */}
                     <div>
-                      <h4 className="text-xs font-mono text-white/40 uppercase tracking-wider mb-3">Investment Case</h4>
-                      <p className="text-xs text-white/50 leading-relaxed">{s.investmentCase}</p>
+                      <h4 className="text-xs font-mono text-slate-400 uppercase tracking-wider mb-3">Investment Case</h4>
+                      <p className="text-xs text-slate-500 leading-relaxed">{s.investmentCase}</p>
                     </div>
                   </div>
                 </div>
@@ -241,12 +241,12 @@ export default function InvestmentMap() {
       </div>
 
       {/* Key insight callout */}
-      <div className="mt-10 p-5 rounded-xl border border-amber-500/15 bg-amber-500/[0.03]">
+      <div className="mt-10 p-5 rounded-xl border border-amber-200 bg-amber-50">
         <div className="flex items-start gap-3">
           <AlertTriangle className="w-4 h-4 text-amber-400 mt-0.5 shrink-0" />
           <div>
-            <h4 className="text-sm font-semibold text-amber-300 mb-2">Key Insight: Disruption and Creation Are Co-Located</h4>
-            <p className="text-xs text-white/50 leading-relaxed">
+            <h4 className="text-sm font-semibold text-amber-700 mb-2">Key Insight: Disruption and Creation Are Co-Located</h4>
+            <p className="text-xs text-slate-500 leading-relaxed">
               The sectors with the highest AI COE density (finance, I&C) are also the sectors with the highest
               retrenchment rates. This is not coincidental — it reflects the dual nature of AI adoption, where
               investment in automation simultaneously eliminates routine roles and creates new AI-adjacent positions.

@@ -24,11 +24,11 @@ export default function TopOccupations({ top, least }: TopOccupationsProps) {
         {/* Section header */}
         <div className="mb-8">
           <div className="flex items-center gap-2 mb-3">
-            <div className="h-px flex-1 bg-white/8" />
+            <div className="h-px flex-1 bg-slate-200" />
             <span className="text-xs font-mono text-muted-foreground uppercase tracking-widest px-2">
               Occupation Rankings
             </span>
-            <div className="h-px flex-1 bg-white/8" />
+            <div className="h-px flex-1 bg-slate-200" />
           </div>
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div>
@@ -41,12 +41,12 @@ export default function TopOccupations({ top, least }: TopOccupationsProps) {
               </p>
             </div>
             {/* Tab toggle */}
-            <div className="flex rounded-lg overflow-hidden border border-white/10 shrink-0">
+            <div className="flex rounded-lg overflow-hidden border border-slate-200 shrink-0">
               <button
                 onClick={() => setActiveTab("high")}
                 className={`px-4 py-2 text-xs font-medium transition-colors ${
                   activeTab === "high"
-                    ? "text-white"
+                    ? "text-slate-900"
                     : "text-muted-foreground hover:text-foreground bg-transparent"
                 }`}
                 style={
@@ -59,9 +59,9 @@ export default function TopOccupations({ top, least }: TopOccupationsProps) {
               </button>
               <button
                 onClick={() => setActiveTab("low")}
-                className={`px-4 py-2 text-xs font-medium transition-colors border-l border-white/10 ${
+                className={`px-4 py-2 text-xs font-medium transition-colors border-l border-slate-200 ${
                   activeTab === "low"
-                    ? "text-white"
+                    ? "text-slate-900"
                     : "text-muted-foreground hover:text-foreground bg-transparent"
                 }`}
                 style={
@@ -77,9 +77,9 @@ export default function TopOccupations({ top, least }: TopOccupationsProps) {
         </div>
 
         {/* Table */}
-        <div className="rounded-lg border border-white/8 overflow-hidden">
+        <div className="rounded-lg border border-slate-200 overflow-hidden">
           {/* Table header */}
-          <div className="grid grid-cols-12 gap-3 px-4 py-3 bg-white/5 border-b border-white/8 text-xs font-medium text-muted-foreground uppercase tracking-wide">
+          <div className="grid grid-cols-12 gap-3 px-4 py-3 bg-slate-100 border-b border-slate-200 text-xs font-medium text-muted-foreground uppercase tracking-wide">
             <div className="col-span-1">#</div>
             <div className="col-span-1">Code</div>
             <div className="col-span-5">Occupation</div>
@@ -95,7 +95,7 @@ export default function TopOccupations({ top, least }: TopOccupationsProps) {
             return (
               <div key={occ.code}>
                 <div
-                  className="grid grid-cols-12 gap-3 px-4 py-3 border-b border-white/5 hover:bg-white/3 cursor-pointer transition-colors"
+                  className="grid grid-cols-12 gap-3 px-4 py-3 border-b border-slate-100 hover:bg-slate-50 cursor-pointer transition-colors"
                   onClick={() => setExpanded(isExpanded ? null : occ.code)}
                 >
                   <div className="col-span-1 text-xs font-mono text-muted-foreground self-center">
@@ -122,7 +122,7 @@ export default function TopOccupations({ top, least }: TopOccupationsProps) {
                   </div>
                   <div className="col-span-3 self-center">
                     <div className="flex items-center gap-2">
-                      <div className="flex-1 h-1.5 bg-white/5 rounded overflow-hidden">
+                      <div className="flex-1 h-1.5 bg-slate-100 rounded overflow-hidden">
                         <div
                           className="h-full rounded"
                           style={{
@@ -141,7 +141,7 @@ export default function TopOccupations({ top, least }: TopOccupationsProps) {
                 {/* Expanded rationale */}
                 {isExpanded && occ.rationale && (
                   <div
-                    className="px-4 py-3 border-b border-white/5 text-xs text-muted-foreground"
+                    className="px-4 py-3 border-b border-slate-100 text-xs text-muted-foreground"
                     style={{ backgroundColor: `${color}08` }}
                   >
                     <span className="font-medium text-foreground">Rationale: </span>
@@ -154,7 +154,7 @@ export default function TopOccupations({ top, least }: TopOccupationsProps) {
         </div>
 
         {/* Benchmark reference */}
-        <div className="mt-6 p-4 rounded-lg border border-white/8 bg-card">
+        <div className="mt-6 p-4 rounded-lg border border-slate-200 bg-card">
           <div className="text-xs font-medium text-muted-foreground uppercase tracking-wide mb-3">
             Anthropic Benchmark Reference Points
           </div>
@@ -167,7 +167,7 @@ export default function TopOccupations({ top, least }: TopOccupationsProps) {
             ].map((ref, i) => (
               <div
                 key={i}
-                className="p-3 rounded border border-white/8"
+                className="p-3 rounded border border-slate-200"
                 style={{
                   borderLeftColor: scoreToColor(parseFloat(ref.score.split("–")[0]) || 10),
                   borderLeftWidth: "3px",

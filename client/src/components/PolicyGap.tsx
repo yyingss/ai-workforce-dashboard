@@ -55,10 +55,10 @@ interface PolicyData {
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 
 const URGENCY_CONFIG = {
-  Critical: { color: "#ef4444", bg: "bg-red-950/40", border: "border-red-500/30", badge: "bg-red-500/20 text-red-300" },
-  High:     { color: "#f97316", bg: "bg-orange-950/40", border: "border-orange-500/30", badge: "bg-orange-500/20 text-orange-300" },
-  Medium:   { color: "#f59e0b", bg: "bg-amber-950/30", border: "border-amber-500/20", badge: "bg-amber-500/20 text-amber-300" },
-  Low:      { color: "#22c55e", bg: "bg-green-950/20", border: "border-green-500/20", badge: "bg-green-500/20 text-green-300" },
+  Critical: { color: "#ef4444", bg: "bg-red-50", border: "border-red-200", badge: "bg-red-500/20 text-red-700" },
+  High:     { color: "#f97316", bg: "bg-orange-50", border: "border-orange-200", badge: "bg-orange-500/20 text-orange-700" },
+  Medium:   { color: "#f59e0b", bg: "bg-amber-50", border: "border-amber-200", badge: "bg-amber-500/20 text-amber-700" },
+  Low:      { color: "#22c55e", bg: "bg-green-50", border: "border-green-200", badge: "bg-green-500/20 text-green-700" },
 };
 
 const COVERAGE_CONFIG: Record<string, { color: string; label: string }> = {
@@ -86,7 +86,7 @@ function CoverageBar({ score, urgency }: { score: number; urgency: string }) {
   const cfg = URGENCY_CONFIG[urgency as keyof typeof URGENCY_CONFIG];
   return (
     <div className="flex items-center gap-2">
-      <div className="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden">
+      <div className="flex-1 h-2 bg-slate-50 rounded-full overflow-hidden">
         <div
           className="h-full rounded-full transition-all duration-700"
           style={{ width: `${score}%`, backgroundColor: cfg.color }}
@@ -117,7 +117,7 @@ function GroupCard({
     <button
       onClick={onSelect}
       className={`w-full text-left p-3 rounded-xl border transition-all ${
-        selected ? `${cfg.bg} ${cfg.border} ring-1 ring-white/10` : "border-white/5 bg-slate-900/40 hover:border-white/15"
+        selected ? `${cfg.bg} ${cfg.border} ring-1 ring-white/10` : "border-slate-100 bg-slate-50 hover:border-slate-300"
       }`}
     >
       <div className="flex items-start justify-between gap-2 mb-2">
@@ -169,7 +169,7 @@ function GapItem({ gap }: { gap: Gap }) {
         </div>
       </button>
       {expanded && (
-        <p className="text-xs text-slate-300 mt-3 ml-7 leading-relaxed border-t border-white/5 pt-3">
+        <p className="text-xs text-slate-300 mt-3 ml-7 leading-relaxed border-t border-slate-100 pt-3">
           {gap.description}
         </p>
       )}
@@ -183,7 +183,7 @@ function ProgrammeItem({ prog }: { prog: Programme }) {
   const cov = COVERAGE_CONFIG[prog.coverage] ?? COVERAGE_CONFIG["Partial"];
   const isPositive = ["Strong", "Broad", "Adequate", "Full"].includes(prog.coverage);
   return (
-    <div className="flex items-start gap-3 py-3 border-b border-white/5 last:border-0">
+    <div className="flex items-start gap-3 py-3 border-b border-slate-100 last:border-0">
       <div className="flex-shrink-0 mt-0.5">
         {isPositive ? (
           <CheckCircle className="w-4 h-4" style={{ color: cov.color }} />
@@ -206,7 +206,7 @@ function ProgrammeItem({ prog }: { prog: Programme }) {
           </div>
           <div className="flex items-center gap-1.5 flex-shrink-0">
             {prog.ai_focus && (
-              <span className="text-xs px-1.5 py-0.5 rounded bg-teal-500/20 text-teal-300">AI</span>
+              <span className="text-xs px-1.5 py-0.5 rounded bg-teal-500/20 text-teal-700">AI</span>
             )}
             <span className="text-xs px-1.5 py-0.5 rounded" style={{ color: cov.color, backgroundColor: cov.color + "22" }}>
               {cov.label}
@@ -215,7 +215,7 @@ function ProgrammeItem({ prog }: { prog: Programme }) {
         </div>
         {prog.quantum && (
           <div className="flex items-center gap-1.5 mt-1.5">
-            <span className="text-xs font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">
+            <span className="text-xs font-mono text-emerald-400 bg-emerald-100 px-2 py-0.5 rounded border border-emerald-200">
               {prog.quantum}
             </span>
           </div>
@@ -266,7 +266,7 @@ export default function PolicyGap() {
           <span className="text-xs font-mono text-red-400 tracking-widest uppercase">Policy Gap Analysis</span>
           <div className="h-px flex-1 bg-gradient-to-r from-transparent via-red-500/50 to-transparent" />
         </div>
-        <h2 className="text-2xl sm:text-3xl font-bold text-white text-center">
+        <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 text-center">
           SkillsFuture Coverage Gaps
         </h2>
         <p className="text-slate-400 text-center mt-2 max-w-2xl mx-auto text-sm">
@@ -277,19 +277,19 @@ export default function PolicyGap() {
 
       {/* Summary KPIs */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">
-        <div className="bg-red-950/30 border border-red-500/20 rounded-xl p-4 text-center">
+        <div className="bg-red-50 border border-red-200 rounded-xl p-4 text-center">
           <div className="text-2xl font-bold font-mono text-red-400">{fmt(data.metadata.total_critical_gap_workers)}</div>
           <div className="text-xs text-slate-400 mt-1">Workers in Critical Gaps</div>
         </div>
-        <div className="bg-orange-950/30 border border-orange-500/20 rounded-xl p-4 text-center">
+        <div className="bg-orange-50 border border-orange-200 rounded-xl p-4 text-center">
           <div className="text-2xl font-bold font-mono text-orange-400">{fmt(data.metadata.total_high_gap_workers)}</div>
           <div className="text-xs text-slate-400 mt-1">Workers in High Gaps</div>
         </div>
-        <div className="bg-slate-900/60 border border-white/5 rounded-xl p-4 text-center">
+        <div className="bg-slate-50 border border-slate-100 rounded-xl p-4 text-center">
           <div className="text-2xl font-bold font-mono text-red-400">{criticalGroups}</div>
           <div className="text-xs text-slate-400 mt-1">Critical-Urgency Groups</div>
         </div>
-        <div className="bg-slate-900/60 border border-white/5 rounded-xl p-4 text-center">
+        <div className="bg-slate-50 border border-slate-100 rounded-xl p-4 text-center">
           <div className="text-2xl font-bold font-mono text-amber-400">12%</div>
           <div className="text-xs text-slate-400 mt-1">Lowest Coverage Score</div>
           <div className="text-xs text-slate-500 mt-0.5">Clerical Support</div>
@@ -297,7 +297,7 @@ export default function PolicyGap() {
       </div>
 
       {/* Note */}
-      <div className="flex items-start gap-2 bg-slate-900/40 border border-white/5 rounded-xl p-3 mb-6">
+      <div className="flex items-start gap-2 bg-slate-50 border border-slate-100 rounded-xl p-3 mb-6">
         <Info className="w-4 h-4 text-slate-500 flex-shrink-0 mt-0.5" />
         <p className="text-xs text-slate-400 leading-relaxed">{data.metadata.note}</p>
       </div>
@@ -325,7 +325,7 @@ export default function PolicyGap() {
             <div className={`rounded-xl border p-5 ${URGENCY_CONFIG[entry.urgency].bg} ${URGENCY_CONFIG[entry.urgency].border}`}>
               <div className="flex items-start justify-between gap-4 mb-4">
                 <div>
-                  <h3 className="text-lg font-bold text-white">{selected}</h3>
+                  <h3 className="text-lg font-bold text-slate-900">{selected}</h3>
                   <div className="flex items-center gap-2 mt-1">
                     <span className={`text-xs px-2 py-0.5 rounded font-semibold ${URGENCY_CONFIG[entry.urgency].badge}`}>
                       {entry.urgency} Urgency
@@ -365,12 +365,12 @@ export default function PolicyGap() {
             </div>
 
             {/* Tab switcher */}
-            <div className="flex gap-1 bg-slate-900/60 rounded-xl p-1 border border-white/5">
+            <div className="flex gap-1 bg-slate-50 rounded-xl p-1 border border-slate-100">
               <button
                 onClick={() => setActiveTab("gaps")}
                 className={`flex-1 py-2 px-3 rounded-lg text-sm font-medium transition-all ${
                   activeTab === "gaps"
-                    ? "bg-red-500/15 text-red-300 border border-red-500/30"
+                    ? "bg-red-500/15 text-red-700 border border-red-200"
                     : "text-slate-400 hover:text-slate-200"
                 }`}
               >
@@ -380,7 +380,7 @@ export default function PolicyGap() {
                 onClick={() => setActiveTab("programmes")}
                 className={`flex-1 py-2 px-3 rounded-lg text-sm font-medium transition-all ${
                   activeTab === "programmes"
-                    ? "bg-teal-500/15 text-teal-300 border border-teal-500/30"
+                    ? "bg-teal-500/15 text-teal-700 border border-teal-500/30"
                     : "text-slate-400 hover:text-slate-200"
                 }`}
               >
@@ -398,11 +398,11 @@ export default function PolicyGap() {
             )}
 
             {activeTab === "programmes" && (
-              <div className="bg-slate-900/60 rounded-xl border border-white/5 p-4">
+              <div className="bg-slate-50 rounded-xl border border-slate-100 p-4">
                 {entry.programmes.map((prog, i) => (
                   <ProgrammeItem key={i} prog={prog} />
                 ))}
-                <div className="mt-4 pt-3 border-t border-white/5">
+                <div className="mt-4 pt-3 border-t border-slate-100">
                   <p className="text-xs text-slate-500">Sources: {data.metadata.sources.slice(0, 3).join(" · ")}</p>
                 </div>
               </div>
