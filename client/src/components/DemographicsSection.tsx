@@ -29,10 +29,10 @@ interface DemographicsSectionProps {
 }
 
 const CHART_BG = "transparent";
-const GRID_COLOR = "rgba(255,255,255,0.06)";
-const AXIS_COLOR = "rgba(255,255,255,0.35)";
+const GRID_COLOR = "rgba(100,116,139,0.15)";
+const AXIS_COLOR = "rgba(100,116,139,0.4)";
 const TICK_STYLE = {
-  fill: "rgba(255,255,255,0.5)",
+  fill: "rgba(51,65,85,0.7)",
   fontSize: 11,
 };
 
@@ -328,10 +328,13 @@ export default function DemographicsSection({ data }: DemographicsSectionProps) 
                 Average AI exposure score per SSOC major group
               </p>
             </div>
-            <ResponsiveContainer width="100%" height={280}>
+            <ResponsiveContainer width="100%" height={340}>
               <RadarChart
+                cx="50%"
+                cy="50%"
+                outerRadius="60%"
                 data={uniqueGroups.map((g) => ({
-                  group: g.group.split(" ").slice(0, 2).join(" "),
+                  group: g.group,
                   score: g.avg_score,
                   employment: g.employment,
                 }))}
@@ -339,12 +342,37 @@ export default function DemographicsSection({ data }: DemographicsSectionProps) 
                 <PolarGrid stroke={GRID_COLOR} />
                 <PolarAngleAxis
                   dataKey="group"
-                  tick={{ fill: "rgba(255,255,255,0.5)", fontSize: 10 }}
+                  tick={({ x, y, payload }: any) => {
+                    const words = (payload.value as string).split(" ");
+                    // Split into lines of max 2 words each
+                    const lines: string[] = [];
+                    for (let i = 0; i < words.length; i += 2) {
+                      lines.push(words.slice(i, i + 2).join(" "));
+                    }
+                    return (
+                      <g transform={`translate(${x},${y})`}>
+                        {lines.map((line, idx) => (
+                          <text
+                            key={idx}
+                            x={0}
+                            y={idx * 12}
+                            textAnchor="middle"
+                            dominantBaseline="central"
+                            fill="rgba(51,65,85,0.75)"
+                            fontSize={9}
+                            fontFamily="Aptos, Segoe UI, system-ui, sans-serif"
+                          >
+                            {line}
+                          </text>
+                        ))}
+                      </g>
+                    );
+                  }}
                 />
                 <PolarRadiusAxis
                   angle={90}
                   domain={[0, 10]}
-                  tick={{ fill: "rgba(255,255,255,0.3)", fontSize: 9 }}
+                  tick={{ fill: "rgba(51,65,85,0.4)", fontSize: 9 }}
                 />
                 <Radar
                   name="AI Score"
