@@ -85,7 +85,6 @@ export default function ExecutiveSummary() {
         {/* Headline */}
         <h1
           className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 leading-[1.08] mb-6 max-w-4xl"
-          style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         >
           The Impact of AI on{" "}
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-teal-500 to-emerald-500">

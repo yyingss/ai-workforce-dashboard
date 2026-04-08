@@ -87,7 +87,6 @@ export default function BestPractices() {
         </div>
         <h2
           className="text-3xl md:text-4xl font-bold text-slate-900 mb-4"
-          style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
         >
           What Are the Best Practices to Adopt?
         </h2>

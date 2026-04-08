@@ -109,7 +109,6 @@ export default function HeroStats({ stats }: HeroStatsProps) {
           <p className="text-xs uppercase tracking-[0.2em] text-slate-400 mb-2 font-mono">Exposure Study · Overview</p>
           <h2
             className="text-2xl md:text-3xl font-bold text-slate-900 mb-3"
-            style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
           >
             Singapore AI Exposure — Key Metrics
           </h2>

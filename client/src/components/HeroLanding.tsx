@@ -48,7 +48,6 @@ export default function HeroLanding() {
         {/* Headline */}
         <h1
           className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 leading-[1.1] mb-6 max-w-4xl"
-          style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
         >
           AI Impact on <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 via-amber-400 to-orange-500">

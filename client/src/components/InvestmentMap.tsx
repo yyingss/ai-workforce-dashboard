@@ -113,7 +113,6 @@ export default function InvestmentMap() {
         </div>
         <h2
           className="text-3xl md:text-4xl font-bold text-slate-900 mb-4"
-          style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
         >
           Where Should Singapore Invest for AI?
         </h2>

@@ -1,7 +1,7 @@
 /* 
  * AI Workforce Impact Dashboard — Professional Light Theme
  * Design: Clean white surfaces, slate typography, refined borders
- * Fonts: Plus Jakarta Sans (headers/UI) + JetBrains Mono (numbers/codes)
+ * Fonts: Aptos (all text including numbers/codes)
  */
 
 @import "tailwindcss";
@@ -46,6 +46,10 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Override Tailwind font stacks to Aptos */
+  --font-sans: 'Aptos', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Aptos', 'Segoe UI', system-ui, sans-serif;
 
   /* Custom exposure spectrum colors */
   --color-exposure-min: oklch(0.55 0.15 162);    /* teal/green */
@@ -97,7 +101,7 @@
   }
   body {
     @apply bg-background text-foreground;
-    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-family: 'Aptos', 'Segoe UI', system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -114,7 +118,7 @@
   }
   
   .mono {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'Aptos', 'Segoe UI', system-ui, sans-serif;
   }
 }
 
@@ -149,7 +153,7 @@
 
   /* Score badge */
   .score-badge {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'Aptos', 'Segoe UI', system-ui, sans-serif;
     font-weight: 700;
     padding: 2px 8px;
     border-radius: 4px;

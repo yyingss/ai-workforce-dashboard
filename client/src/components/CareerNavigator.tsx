@@ -279,7 +279,7 @@ export default function CareerNavigator() {
       {/* Section header */}
       <div className="text-center mb-12">
         <p className="text-xs uppercase tracking-[0.2em] text-slate-400 mb-3 font-mono">CAREER TRANSITION NAVIGATOR</p>
-        <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4" style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}>
+        <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
           AI-Powered Reskilling Pathways
         </h2>
         <p className="text-slate-500 max-w-2xl mx-auto text-base leading-relaxed">
@@ -301,7 +301,6 @@ export default function CareerNavigator() {
               onFocus={() => setShowDropdown(true)}
               placeholder="Search any occupation — e.g. 'accountant', 'data analyst', 'clerk'…"
               className="w-full pl-11 pr-4 py-3.5 bg-slate-100 border border-slate-300 rounded-xl text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:border-blue-300 focus:bg-slate-200 transition-all"
-              style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
             />
             {selected && (
               <div className="absolute right-3 flex items-center gap-2">
@@ -361,7 +360,7 @@ export default function CareerNavigator() {
                 <ArrowRight className="w-3 h-3 text-slate-300" />
                 <span className="text-slate-400 text-xs">Current Role</span>
               </div>
-              <h3 className="text-slate-900 text-xl font-bold" style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}>
+              <h3 className="text-slate-900 text-xl font-bold">
                 {selected.title}
               </h3>
             </div>

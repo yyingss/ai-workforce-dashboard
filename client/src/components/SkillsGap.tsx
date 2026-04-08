@@ -72,7 +72,6 @@ export default function SkillsGap() {
         </div>
         <h2
           className="text-3xl md:text-4xl font-bold text-slate-900 mb-4"
-          style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
         >
           How Far Is the AI Skills Gap?
         </h2>

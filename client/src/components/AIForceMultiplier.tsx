@@ -290,7 +290,6 @@ export default function AIForceMultiplier() {
         <p className="text-xs uppercase tracking-[0.2em] text-slate-400 mb-2 font-mono">AI as a Force Multiplier</p>
         <h2
           className="text-2xl md:text-3xl font-bold text-slate-900 mb-3"
-          style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
         >
           Beyond Displacement — How AI Augments Work
         </h2>
@@ -380,7 +379,7 @@ export default function AIForceMultiplier() {
                       <Icon className="w-4.5 h-4.5 text-sky-400" />
                     </div>
                     <div>
-                      <h3 className="text-slate-900 font-bold text-base" style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}>
+                      <h3 className="text-slate-900 font-bold text-base">
                         {wf.category}
                       </h3>
                       <div className="text-sky-400 font-mono text-xs font-bold">{wf.productivity_gain}</div>

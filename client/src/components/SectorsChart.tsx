@@ -61,7 +61,6 @@ export default function SectorsChart({ groupExposure }: SectorsChartProps) {
           <p className="text-xs uppercase tracking-[0.2em] text-slate-400 mb-2 font-mono">AI-Exposed Sectors</p>
           <h2
             className="text-2xl md:text-3xl font-bold text-slate-900 mb-3"
-            style={{ fontFamily: "Aptos, 'Plus Jakarta Sans', sans-serif" }}
           >
             Employment in AI-Exposed Sectors
           </h2>

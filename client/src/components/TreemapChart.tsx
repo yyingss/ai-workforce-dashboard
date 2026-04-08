@@ -502,7 +502,7 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
           text.setAttribute("fill", scoreToColor(group.data.score));
           text.setAttribute("font-size", "10");
           text.setAttribute("font-weight", "600");
-          text.setAttribute("font-family", "Aptos, 'Plus Jakarta Sans', sans-serif");
+          text.setAttribute("font-family", "'Aptos', 'Segoe UI', system-ui, sans-serif");
           text.setAttribute("clip-path", `url(#clip-${group.data.id})`);
 
           const shortName = group.data.name.split(" ").slice(0, 3).join(" ");
@@ -592,7 +592,7 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
         text.setAttribute("dominant-baseline", "middle");
         text.setAttribute("fill", "rgba(255,255,255,0.9)");
         text.setAttribute("font-size", lw > 100 && lh > 40 ? "10" : "8");
-        text.setAttribute("font-family", "Aptos, 'Plus Jakarta Sans', sans-serif");
+        text.setAttribute("font-family", "'Aptos', 'Segoe UI', system-ui, sans-serif");
         text.setAttribute("font-weight", "500");
         text.setAttribute("pointer-events", "none");
 
@@ -625,7 +625,7 @@ export default function TreemapChart({ nodes }: TreemapChartProps) {
           scoreText.setAttribute("text-anchor", "middle");
           scoreText.setAttribute("fill", "rgba(255,255,255,0.7)");
           scoreText.setAttribute("font-size", "8");
-          scoreText.setAttribute("font-family", "JetBrains Mono, monospace");
+          scoreText.setAttribute("font-family", "'Aptos', 'Segoe UI', system-ui, sans-serif");
           scoreText.setAttribute("font-weight", "700");
           scoreText.setAttribute("pointer-events", "none");
           scoreText.setAttribute("clip-path", `url(#${clipId})`);

@@ -34,7 +34,6 @@ const AXIS_COLOR = "rgba(255,255,255,0.35)";
 const TICK_STYLE = {
   fill: "rgba(255,255,255,0.5)",
   fontSize: 11,
-  fontFamily: "JetBrains Mono, monospace",
 };
 
 interface CustomTooltipProps {

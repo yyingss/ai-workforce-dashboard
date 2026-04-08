@@ -250,7 +250,7 @@ export default function Methodology() {
           <div className="text-[10px] font-mono text-slate-400 uppercase tracking-[0.2em] mb-3">
             SSOC 2024 · MOM LFS · Anthropic Framework
           </div>
-          <h2 className="text-3xl font-bold text-slate-900 mb-3" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
+          <h2 className="text-3xl font-bold text-slate-900 mb-3">
             Exposure Score Methodology
           </h2>
           <p className="text-slate-500 text-sm leading-relaxed max-w-2xl">
@@ -291,7 +291,7 @@ export default function Methodology() {
           <div>
             <div className="flex items-center gap-2 mb-4">
               <Scale className="w-4 h-4 text-violet-400" />
-              <h3 className="text-sm font-bold text-slate-900" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
+              <h3 className="text-sm font-bold text-slate-900">
                 Six Scoring Dimensions
               </h3>
               <span className="text-[10px] font-mono text-slate-400 ml-auto">Weighted composite 0–10</span>
@@ -344,7 +344,7 @@ export default function Methodology() {
           <div>
             <div className="flex items-center gap-2 mb-4">
               <BookOpen className="w-4 h-4 text-amber-400" />
-              <h3 className="text-sm font-bold text-slate-900" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
+              <h3 className="text-sm font-bold text-slate-900">
                 Anchor Examples & Rationale
               </h3>
               <span className="text-[10px] font-mono text-slate-400 ml-auto">From Anthropic benchmark</span>
@@ -376,7 +376,7 @@ export default function Methodology() {
         <div className="mb-10">
           <div className="flex items-center gap-2 mb-4">
             <Cpu className="w-4 h-4 text-sky-400" />
-            <h3 className="text-sm font-bold text-slate-900" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
+            <h3 className="text-sm font-bold text-slate-900">
               Scoring Process
             </h3>
           </div>
@@ -412,7 +412,7 @@ export default function Methodology() {
         <div>
           <div className="flex items-center gap-2 mb-4">
             <Info className="w-4 h-4 text-slate-400" />
-            <h3 className="text-sm font-bold text-slate-900" style={{ fontFamily: "'Aptos', 'Plus Jakarta Sans', sans-serif" }}>
+            <h3 className="text-sm font-bold text-slate-900">
               Limitations & Caveats
             </h3>
           </div>
