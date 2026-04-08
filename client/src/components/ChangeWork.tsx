@@ -119,6 +119,63 @@ export default function ChangeWork() {
         })}
       </div>
 
+      {/* Global Evidence: Who Adjusts Best */}
+      <div className="mb-14">
+        <div className="flex items-center gap-3 mb-6">
+          <span className="w-6 h-px bg-slate-300" />
+          <h3 className="text-xs font-mono text-slate-400 uppercase tracking-[0.15em]">Global Evidence: Who Adjusts Best?</h3>
+        </div>
+
+        <div className="p-6 rounded-xl border border-slate-200 bg-white">
+          <div className="flex items-center gap-2 mb-3">
+            <span className="text-[10px] font-mono text-slate-400 uppercase tracking-wider px-1.5 py-0.5 rounded bg-slate-100 border border-slate-200">Goldman Sachs · 40 Years of US Labour Data</span>
+          </div>
+          <p className="text-xs text-slate-500 leading-relaxed mb-4">
+            Goldman Sachs tracked 20,000+ individuals across four decades to measure the long-term effects of
+            technology-driven displacement. The findings reveal that <span className="text-slate-700 font-medium">not all workers are equally affected</span> —
+            and that the characteristics determining resilience map directly onto Singapore's workforce structure.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3 mb-4">
+            <div className="p-3 rounded-lg border border-emerald-200 bg-emerald-50">
+              <div className="text-lg font-bold font-mono text-emerald-600 mb-1">~50%</div>
+              <div className="text-xs text-slate-600 font-medium mb-1">Smaller Earnings Loss</div>
+              <div className="text-[10px] text-slate-500 leading-relaxed">
+                Younger, college-educated, and urban workers experience cumulative earnings losses roughly
+                half as large as other displaced workers — driven by greater occupational mobility.
+              </div>
+            </div>
+            <div className="p-3 rounded-lg border border-teal-200 bg-teal-50">
+              <div className="text-lg font-bold font-mono text-teal-600 mb-1">+2pp</div>
+              <div className="text-xs text-slate-600 font-medium mb-1">Wage Growth from Retraining</div>
+              <div className="text-[10px] text-slate-500 leading-relaxed">
+                Workers who participated in retraining within 3 years of displacement achieved ~2pp more
+                cumulative wage growth over the following decade, and 10pp lower re-unemployment risk.
+              </div>
+            </div>
+            <div className="p-3 rounded-lg border border-amber-200 bg-amber-50">
+              <div className="text-lg font-bold font-mono text-amber-600 mb-1">Shorter Tenure</div>
+              <div className="text-xs text-slate-600 font-medium mb-1">= More Transferable Skills</div>
+              <div className="text-[10px] text-slate-500 leading-relaxed">
+                Workers with shorter tenure at the time of displacement fare better — their skills are less
+                occupation-specific and therefore more transferable to new roles.
+              </div>
+            </div>
+          </div>
+
+          <div className="p-3 rounded-lg border border-blue-200 bg-blue-50">
+            <p className="text-xs text-slate-600 leading-relaxed">
+              <span className="font-semibold text-blue-700">Singapore implication:</span> With 52.2% of workers in high-exposure
+              roles, Singapore's young, highly educated, and urban workforce profile suggests relatively strong adjustment
+              capacity. However, the 5× AI literacy gap between enterprises and SMBs means that the workers with the
+              <em> least</em> institutional support are also the most vulnerable to lasting displacement effects.
+            </p>
+          </div>
+
+          <p className="text-[10px] text-slate-400 mt-3 italic">Source: Pierfrancesco Mei, Goldman Sachs Global Investment Research, April 2026. Based on National Longitudinal Surveys (1979–2022).</p>
+        </div>
+      </div>
+
       {/* The Rework Burden */}
       <div className="mb-14">
         <div className="flex items-center gap-3 mb-6">

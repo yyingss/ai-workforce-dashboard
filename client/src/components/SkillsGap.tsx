@@ -215,6 +215,58 @@ export default function SkillsGap() {
             </div>
           </div>
         </div>
+
+        {/* Goldman Sachs: The True Cost of Displacement */}
+        <div className="mt-5 p-5 rounded-xl border border-slate-200 bg-white">
+          <div className="flex items-center gap-2 mb-3">
+            <span className="text-[10px] font-mono text-slate-400 uppercase tracking-wider px-1.5 py-0.5 rounded bg-slate-100 border border-slate-200">Global Evidence · The True Cost of Displacement</span>
+          </div>
+          <p className="text-xs text-slate-500 leading-relaxed mb-4">
+            Goldman Sachs’ analysis of 40 years of individual-level US labour data quantifies what happens when
+            firms choose retrenching over retraining — and the numbers reinforce the Singapore cost comparison above.
+          </p>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-4">
+            <div className="p-3 rounded-lg border border-red-200 bg-red-50">
+              <div className="text-lg font-bold font-mono text-red-500 mb-1">+1 month</div>
+              <div className="text-[10px] text-slate-600 font-medium">Longer job search for tech-displaced workers vs other displaced workers</div>
+            </div>
+            <div className="p-3 rounded-lg border border-red-200 bg-red-50">
+              <div className="text-lg font-bold font-mono text-red-500 mb-1">−3%</div>
+              <div className="text-[10px] text-slate-600 font-medium">Immediate real earnings loss upon reemployment</div>
+            </div>
+            <div className="p-3 rounded-lg border border-red-200 bg-red-50">
+              <div className="text-lg font-bold font-mono text-red-500 mb-1">−10pp</div>
+              <div className="text-[10px] text-slate-600 font-medium">Cumulative earnings gap vs never-displaced workers over 10 years</div>
+            </div>
+            <div className="p-3 rounded-lg border border-emerald-200 bg-emerald-50">
+              <div className="text-lg font-bold font-mono text-emerald-500 mb-1">+2pp</div>
+              <div className="text-[10px] text-slate-600 font-medium">Better wage growth for retrained workers; 10pp lower re-unemployment</div>
+            </div>
+          </div>
+
+          <div className="p-3 rounded-lg border border-amber-200 bg-amber-50 mb-3">
+            <p className="text-xs text-slate-600 leading-relaxed">
+              <span className="font-semibold text-amber-700">The scarring extends beyond earnings.</span> Workers displaced
+              by technology early in their careers experience delayed homeownership and delayed household formation.
+              The mechanism is <span className="text-slate-700 font-medium">occupational downgrading</span> — displaced workers
+              move into more routine, lower-complexity roles because the same technology that eliminated their jobs
+              also eroded the value of their existing skills.
+            </p>
+          </div>
+
+          <div className="p-3 rounded-lg border border-blue-200 bg-blue-50">
+            <p className="text-xs text-slate-600 leading-relaxed">
+              <span className="font-semibold text-blue-700">Singapore implication:</span> The $47K–$106K+ per-worker cost
+              of retrenching shown above captures only the firm’s direct costs. The Goldman Sachs data reveals a much
+              larger <em>societal</em> cost: a decade of suppressed earnings, wealth accumulation delays, and persistent
+              job instability that burdens social safety nets. This strengthens the case for retraining as both a
+              firm-level and national-level economic strategy.
+            </p>
+          </div>
+
+          <p className="text-[10px] text-slate-400 mt-3 italic">Source: Pierfrancesco Mei, Goldman Sachs Global Investment Research, April 2026. Based on National Longitudinal Surveys (1979–2022).</p>
+        </div>
       </div>
 
       {/* Current programme landscape */}

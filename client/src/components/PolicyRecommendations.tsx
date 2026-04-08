@@ -159,6 +159,46 @@ export default function PolicyRecommendations() {
         })}
       </div>
 
+      {/* Global Evidence: Recession Risk */}
+      <div className="mb-14 p-5 rounded-xl border border-slate-200 bg-white">
+        <div className="flex items-center gap-2 mb-3">
+          <span className="text-[10px] font-mono text-slate-400 uppercase tracking-wider px-1.5 py-0.5 rounded bg-slate-100 border border-slate-200">Global Evidence · Why Timing Matters</span>
+        </div>
+        <p className="text-xs text-slate-500 leading-relaxed mb-4">
+          Goldman Sachs’ longitudinal analysis reveals a critical policy timing dimension: the costs of
+          technological displacement are <span className="text-red-600 font-semibold">significantly amplified during economic downturns</span>.
+          If AI-driven retrenchments coincide with a recession, the damage to workers deepens substantially.
+        </p>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-3 mb-4">
+          <div className="p-3 rounded-lg border border-red-200 bg-red-50">
+            <div className="text-lg font-bold font-mono text-red-500 mb-1">+3 weeks</div>
+            <div className="text-[10px] text-slate-600 font-medium">Additional unemployment duration when tech displacement occurs during a recession vs expansion</div>
+          </div>
+          <div className="p-3 rounded-lg border border-red-200 bg-red-50">
+            <div className="text-lg font-bold font-mono text-red-500 mb-1">+5pp</div>
+            <div className="text-[10px] text-slate-600 font-medium">Higher probability of subsequent unemployment spell during recessionary displacement</div>
+          </div>
+          <div className="p-3 rounded-lg border border-red-200 bg-red-50">
+            <div className="text-lg font-bold font-mono text-red-500 mb-1">+5pp</div>
+            <div className="text-[10px] text-slate-600 font-medium">Higher probability of exiting the labour force entirely</div>
+          </div>
+        </div>
+
+        <div className="p-3 rounded-lg border border-blue-200 bg-blue-50">
+          <p className="text-xs text-slate-600 leading-relaxed">
+            <span className="font-semibold text-blue-700">Policy implication:</span> Singapore should implement
+            retraining infrastructure and displacement support <em>before</em> a potential downturn — not in
+            response to one. The six recommendations above are most cost-effective when deployed proactively.
+            Firms disproportionately shed routine jobs during recessions, and displaced workers compete for
+            fewer vacancies in rapidly contracting occupations. Pre-positioning retraining capacity and
+            contract worker protections now would significantly reduce the amplified costs of recessionary displacement.
+          </p>
+        </div>
+
+        <p className="text-[10px] text-slate-400 mt-3 italic">Source: Pierfrancesco Mei, Goldman Sachs Global Investment Research, April 2026</p>
+      </div>
+
       {/* Summary framework */}
       <div className="p-6 rounded-xl border border-slate-200 bg-white">
         <h3 className="text-sm font-semibold text-slate-700 mb-4">Policy Framework Summary</h3>

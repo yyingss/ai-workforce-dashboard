@@ -143,11 +143,24 @@ export default function ExecutiveSummary() {
               (highest in I&C and finance), and the concentration of 60+ AI COEs in the same sectors experiencing
               the most disruption create both <span className="text-slate-800 font-medium">urgent risk</span> and <span className="text-slate-800 font-medium">extraordinary opportunity</span>.
             </p>
-            <p className="text-slate-500 text-sm leading-relaxed">
+            <p className="text-slate-500 text-sm leading-relaxed mb-4">
               The question is not whether AI will transform Singapore's workforce — it already is. The question is
               whether policy, investment, and upskilling can close the gap before the transition window narrows.
               This study examines the evidence across six dimensions.
             </p>
+            <div className="p-4 rounded-lg border border-slate-200 bg-white">
+              <div className="flex items-center gap-2 mb-2">
+                <span className="text-[10px] font-mono text-slate-400 uppercase tracking-wider px-1.5 py-0.5 rounded bg-slate-100 border border-slate-200">Global Evidence</span>
+              </div>
+              <p className="text-xs text-slate-500 leading-relaxed">
+                Goldman Sachs analysis of four decades of US labour data (Apr 2026) confirms that technology-displaced workers face
+                <span className="text-slate-700 font-medium"> persistent scarring</span>: ~10pp lower earnings growth over 10 years, delayed homeownership,
+                and higher re-unemployment risk. Critically, <span className="text-amber-700 font-medium">recessions amplify these costs</span> — adding
+                ~3 weeks of unemployment and 5pp higher labour force exit risk. However, younger and college-educated workers adjust
+                more flexibly, and retraining programmes measurably cushion the impact.
+              </p>
+              <p className="text-[10px] text-slate-400 mt-2 italic">Source: Pierfrancesco Mei, Goldman Sachs Global Investment Research, April 2026</p>
+            </div>
           </div>
         </div>
       </div>
@@ -197,6 +210,7 @@ export default function ExecutiveSummary() {
             "LinkedIn APAC 2026",
             "Budget 2026",
             "SkillsFuture SG",
+            "Goldman Sachs GIR 2026",
           ].map((s, i) => (
             <span key={i} className="px-2 py-0.5 rounded border border-slate-200 text-slate-500 bg-white">
               {s}
