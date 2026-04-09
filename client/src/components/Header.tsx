@@ -23,6 +23,7 @@ const CATEGORIES = [
       { id: "best-practices", label: "04 · Best Practices" },
       { id: "skills-gap", label: "05 · Skills Gap" },
       { id: "policy", label: "06 · Policy" },
+      { id: "policy-scenarios", label: "Scenarios" },
     ],
   },
   {

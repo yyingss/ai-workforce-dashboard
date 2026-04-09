@@ -17,6 +17,7 @@ import ChangeWork from "@/components/ChangeWork";
 import BestPractices from "@/components/BestPractices";
 import SkillsGap from "@/components/SkillsGap";
 import PolicyRecommendations from "@/components/PolicyRecommendations";
+import PolicyScenarios from "@/components/PolicyScenarios";
 import SectionDivider from "@/components/SectionDivider";
 import AIForceMultiplier from "@/components/AIForceMultiplier";
 import AdvancedAnalysis from "@/components/AdvancedAnalysis";
@@ -38,6 +39,7 @@ const ALL_SECTIONS = [
   "best-practices",
   "skills-gap",
   "policy",
+  "policy-scenarios",
   "ai-force-multiplier",
   "advanced-analysis",
   "workforce-transformation",
@@ -119,6 +121,8 @@ export default function Home() {
         <SkillsGap />
 
         <PolicyRecommendations />
+
+        <PolicyScenarios />
 
         {/* ═══════════════════════════════════════════════════════
             DEEP DIVE DATA — Detailed Analysis & Exposure Study
