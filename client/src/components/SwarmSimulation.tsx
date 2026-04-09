@@ -11,6 +11,7 @@
  */
 
 import { useState, useMemo, useCallback, useRef, useEffect } from "react";
+import SectorDrilldown from "./SectorDrilldown";
 import {
   Play,
   Pause,
@@ -853,6 +854,15 @@ export default function SwarmSimulation() {
           )}
         </div>
       </div>
+
+      {/* Sector Drill-Down */}
+      <SectorDrilldown
+        currentQuarter={currentQuarter}
+        policyIntensity={selectedScenario.policyIntensity}
+        economicCondition={selectedScenario.economicCondition}
+        fundingLevel={selectedScenario.fundingLevel}
+        safetyNetStrength={selectedScenario.safetyNetStrength}
+      />
 
       {/* Methodology note */}
       <div className="mt-10 p-4 bg-slate-50 rounded-xl border border-slate-200">
