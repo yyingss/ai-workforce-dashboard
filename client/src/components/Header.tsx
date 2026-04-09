@@ -24,6 +24,7 @@ const CATEGORIES = [
       { id: "skills-gap", label: "05 · Skills Gap" },
       { id: "policy", label: "06 · Policy" },
       { id: "policy-scenarios", label: "Scenarios" },
+      { id: "swarm-simulation", label: "Simulation" },
     ],
   },
   {

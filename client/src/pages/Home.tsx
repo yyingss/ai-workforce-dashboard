@@ -18,6 +18,7 @@ import BestPractices from "@/components/BestPractices";
 import SkillsGap from "@/components/SkillsGap";
 import PolicyRecommendations from "@/components/PolicyRecommendations";
 import PolicyScenarios from "@/components/PolicyScenarios";
+import SwarmSimulation from "@/components/SwarmSimulation";
 import SectionDivider from "@/components/SectionDivider";
 import AIForceMultiplier from "@/components/AIForceMultiplier";
 import AdvancedAnalysis from "@/components/AdvancedAnalysis";
@@ -40,6 +41,7 @@ const ALL_SECTIONS = [
   "skills-gap",
   "policy",
   "policy-scenarios",
+  "swarm-simulation",
   "ai-force-multiplier",
   "advanced-analysis",
   "workforce-transformation",
@@ -123,6 +125,8 @@ export default function Home() {
         <PolicyRecommendations />
 
         <PolicyScenarios />
+
+        <SwarmSimulation />
 
         {/* ═══════════════════════════════════════════════════════
             DEEP DIVE DATA — Detailed Analysis & Exposure Study
