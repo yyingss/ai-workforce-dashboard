@@ -1,7 +1,7 @@
 /**
  * SectorDrilldown — Sector-level drill-down for the SwarmSimulation
  *
- * Three sectors (Finance, Manufacturing, Healthcare) each with sub-agents,
+ * Five sectors (Finance, Manufacturing, Healthcare, Transport & Logistics, Infocomm & Connectivity) each with sub-agents,
  * sector-specific metrics, and simulation dynamics that respond to the same
  * policy scenario as the parent SwarmSimulation.
  *
@@ -32,6 +32,14 @@ import {
   Users,
   AlertTriangle,
   CheckCircle2,
+  Truck,
+  Plane,
+  Ship,
+  Wifi,
+  Globe,
+  Monitor,
+  Gamepad2,
+  Code,
 } from "lucide-react";
 
 /* ═══════════════════════════════════════════════════════
@@ -255,6 +263,140 @@ const SECTORS: SectorConfig[] = [
     ],
     keyAwardWinners: ["NUHS — SkillsFuture Employer Award", "SingHealth — AI in Healthcare Innovation"],
   },
+  {
+    id: "transport",
+    name: "Transport & Logistics",
+    icon: Truck,
+    color: "amber",
+    accentBg: "bg-amber-50",
+    accentBorder: "border-amber-200",
+    accentText: "text-amber-700",
+    accentLight: "text-amber-500",
+    accentLine: "#f59e0b",
+    workforce: "185K",
+    coeTotal: 5,
+    retrenchmentRate: "0.12%",
+    riskLevel: "Emerging Impact",
+    description: "National AI Mission sector for Connectivity & Logistics. Grab's AI COE (50+ hires), Changi Airport's autonomous systems, PSA's port automation, and WeRide's autonomous vehicles are reshaping the sector. Lower retrenchment reflects gradual adoption and strong union presence.",
+    subAgents: [
+      {
+        id: "tl-aviation",
+        name: "Aviation & Airport Ops",
+        icon: Plane,
+        workforce: "55K",
+        coeCount: 2,
+        aiExposure: 5.4,
+        adoptionRate: 42,
+        displacementRisk: 0.30,
+        keyRoles: ["Ground Handlers", "Air Traffic Controllers", "Baggage Ops", "Customer Service Agents"],
+        transformationNotes: "Changi Airport deploying AI for passenger flow optimisation, predictive maintenance, and automated baggage handling. Ground crew roles shifting from manual to supervisory.",
+      },
+      {
+        id: "tl-maritime",
+        name: "Maritime & Port Logistics",
+        icon: Ship,
+        workforce: "45K",
+        coeCount: 1,
+        aiExposure: 4.8,
+        adoptionRate: 38,
+        displacementRisk: 0.35,
+        keyRoles: ["Port Operators", "Crane Operators", "Logistics Planners", "Warehouse Staff"],
+        transformationNotes: "PSA's Next Generation Port at Tuas integrates AI-driven automated guided vehicles and smart scheduling. Crane operators transitioning to remote monitoring roles.",
+      },
+      {
+        id: "tl-ridehail",
+        name: "Ride-Hail & Last-Mile Delivery",
+        icon: Truck,
+        workforce: "85K",
+        coeCount: 2,
+        aiExposure: 6.2,
+        adoptionRate: 55,
+        displacementRisk: 0.45,
+        keyRoles: ["Drivers", "Delivery Riders", "Fleet Managers", "Route Optimisers"],
+        transformationNotes: "Grab AI COE (50+ new hires) driving dynamic pricing, route optimisation, and fraud detection. WeRide autonomous vehicle trials signal long-term driver displacement risk.",
+      },
+    ],
+    sectorRules: [
+      "Autonomous vehicle regulations create 3–5 year buffer before mass driver displacement",
+      "Strong union presence in aviation and maritime negotiates gradual transition timelines",
+      "Grab and ride-hail platforms adopt AI fastest — gig workers most exposed",
+      "Government co-investment through National AI Mission (Connectivity & Logistics) accelerates port and airport modernisation",
+    ],
+    keyAwardWinners: ["Grab — AI COE (50+ hires)", "Changi Airport — Smart Airport Programme", "PSA — Next Gen Port Tuas"],
+  },
+  {
+    id: "infocomm",
+    name: "Infocomm & Connectivity",
+    icon: Wifi,
+    color: "violet",
+    accentBg: "bg-violet-50",
+    accentBorder: "border-violet-200",
+    accentText: "text-violet-700",
+    accentLight: "text-violet-500",
+    accentLine: "#8b5cf6",
+    workforce: "230K",
+    coeTotal: 15,
+    retrenchmentRate: "0.27%",
+    riskLevel: "High Disruption",
+    description: "Highest retrenchment rate of any sector at 0.27%/qtr, yet also the highest new vacancy creation rate (74.2%). Google DeepMind, Microsoft Research Asia, and 15+ AI COEs make Singapore a global AI R&D hub. The paradox: the sector that builds AI is also most disrupted by it.",
+    subAgents: [
+      {
+        id: "ic-bigtech",
+        name: "Big Tech & AI Research",
+        icon: Globe,
+        workforce: "65K",
+        coeCount: 8,
+        aiExposure: 8.9,
+        adoptionRate: 92,
+        displacementRisk: 0.25,
+        keyRoles: ["AI Researchers", "ML Engineers", "Cloud Architects", "Product Managers"],
+        transformationNotes: "Google DeepMind and Microsoft Research Asia (first in SEA) anchor Singapore's AI R&D ecosystem. Net job creators despite internal restructuring — 74.2% of vacancies are newly created roles.",
+      },
+      {
+        id: "ic-enterprise",
+        name: "Enterprise Software & SaaS",
+        icon: Monitor,
+        workforce: "95K",
+        coeCount: 4,
+        aiExposure: 7.2,
+        adoptionRate: 78,
+        displacementRisk: 0.40,
+        keyRoles: ["Software Engineers", "QA Engineers", "DevOps", "Technical Writers"],
+        transformationNotes: "AI coding assistants (Copilot, Cursor) restructuring software development workflows. Junior developer and QA roles most at risk as AI handles routine coding and testing.",
+      },
+      {
+        id: "ic-gaming",
+        name: "Gaming, Media & Creative Tech",
+        icon: Gamepad2,
+        workforce: "35K",
+        coeCount: 3,
+        aiExposure: 7.8,
+        adoptionRate: 75,
+        displacementRisk: 0.35,
+        keyRoles: ["Game Developers", "3D Artists", "Content Creators", "UX Designers"],
+        transformationNotes: "Razer AI COE (150 new hires) and IMDA's AIDA Centre of Excellence driving AI adoption in gaming and media. Generative AI reshaping content creation pipelines.",
+      },
+      {
+        id: "ic-cyber",
+        name: "Cybersecurity & Infrastructure",
+        icon: Code,
+        workforce: "35K",
+        coeCount: 2,
+        aiExposure: 6.5,
+        adoptionRate: 68,
+        displacementRisk: 0.20,
+        keyRoles: ["Security Analysts", "Network Engineers", "Penetration Testers", "SOC Operators"],
+        transformationNotes: "AI-powered threat detection augments rather than replaces cybersecurity professionals. Chronic talent shortage means AI fills gaps. CSA's AI security guidelines create structured adoption pathways.",
+      },
+    ],
+    sectorRules: [
+      "AI coding tools compress junior developer career ladders — 3:1 talent gap persists at senior level",
+      "Big Tech restructures globally but expands Singapore AI R&D headcount",
+      "SGTech AI-Ready Enterprise Initiative targets SME software firms for AI adoption",
+      "Highest wage premium for AI skills — 5× more prevalent at large enterprises than SMBs",
+    ],
+    keyAwardWinners: ["Google DeepMind — Singapore AI Lab", "Microsoft Research Asia — First SEA Lab", "Razer — AI COE (150 hires)", "IMDA — AIDA Centre of Excellence"],
+  },
 ];
 
 /* ═══════════════════════════════════════════════════════
@@ -303,6 +445,8 @@ function runSectorSimulation(sector: SectorConfig, policy: PolicyParams): Sector
   // Sector-specific modifiers
   const sectorMod = sector.id === "finance" ? { adoptSpeed: 1.4, dispRisk: 1.3, regBrake: 0.85 }
     : sector.id === "manufacturing" ? { adoptSpeed: 0.9, dispRisk: 0.8, regBrake: 0.95 }
+    : sector.id === "transport" ? { adoptSpeed: 0.85, dispRisk: 0.75, regBrake: 0.80 }
+    : sector.id === "infocomm" ? { adoptSpeed: 1.5, dispRisk: 1.1, regBrake: 0.95 }
     : { adoptSpeed: 0.7, dispRisk: 0.5, regBrake: 0.70 }; // healthcare
 
   const states: Record<string, { aiReadiness: number; adoption: number; displacement: number; retraining: number; productivity: number }> = {};
@@ -473,7 +617,7 @@ export default function SectorDrilldown({
       </div>
 
       {/* Sector tabs */}
-      <div className="flex gap-2 mb-6">
+      <div className="flex flex-wrap gap-2 mb-6">
         {SECTORS.map((s) => {
           const isActive = activeSector === s.id;
           const Icon = s.icon;
@@ -894,6 +1038,14 @@ function SectorVerdict({ sector, final, initial, policy }: {
     verdict = policy.policyIntensity >= 0.8
       ? `Manufacturing's gradual transformation model proves resilient — ${deltaAdoption.toFixed(0)}pp adoption growth with only ${deltaDisplacement.toFixed(1)}pp displacement increase. SIT × NVIDIA COE and polytechnic COIs create effective training pipelines. Union-negotiated transition periods buffer workers.`
       : `Manufacturing's slower adoption pace provides a window for intervention, but without policy support, SME manufacturers fall further behind MNC benchmarks. Precision engineering workers face growing obsolescence as AI-powered quality control and predictive maintenance become industry standard.`;
+  } else if (sector.id === "transport") {
+    verdict = policy.policyIntensity >= 0.8
+      ? `Transport & Logistics benefits from regulatory buffers on autonomous vehicles and strong union negotiation — ${deltaAdoption.toFixed(0)}pp adoption growth with managed ${deltaDisplacement.toFixed(1)}pp displacement. The National AI Mission for Connectivity & Logistics channels investment into port automation and smart airport systems, creating supervisory roles that absorb displaced manual workers. Gig economy workers (ride-hail, delivery) remain the most vulnerable segment.`
+      : `Without policy intervention, Transport & Logistics faces a bifurcated workforce: port and airport workers protected by union agreements and gradual automation timelines, while gig economy drivers and delivery riders face unmanaged displacement as autonomous vehicle trials scale. The 3–5 year regulatory buffer on AVs provides a window for retraining that current policy does not exploit.`;
+  } else if (sector.id === "infocomm") {
+    verdict = policy.policyIntensity >= 0.8
+      ? `Infocomm & Connectivity shows the highest churn — ${deltaAdoption.toFixed(0)}pp adoption surge with ${deltaDisplacement.toFixed(1)}pp displacement, yet net employment remains ${netJobs >= 0 ? "positive" : "negative"} (${netJobs >= 0 ? "+" : ""}${netJobs.toLocaleString()}). The sector that builds AI is also most disrupted by it. Full policy support helps mid-career software engineers retool via SGTech's AI-Ready programme, while Big Tech continues expanding Singapore R&D headcount. Junior developer roles compress but senior AI roles multiply.`
+      : `The I&C sector's 0.27%/qtr retrenchment rate — highest of any sector — accelerates without policy support. AI coding assistants compress junior developer career ladders while Big Tech restructures globally. Singapore's 3:1 AI talent gap widens as displaced mid-career professionals lack retraining pathways. The sector risks becoming a net importer of AI talent rather than a developer of local capability.`;
   } else {
     verdict = policy.policyIntensity >= 0.8
       ? `Healthcare's regulatory caution creates a natural buffer — lowest displacement at ${deltaDisplacement.toFixed(1)}pp despite ${deltaAdoption.toFixed(0)}pp adoption growth. AI augments clinical decision-making rather than replacing practitioners. Administrative roles bear the primary impact, but chronic workforce shortages mean displaced workers are reabsorbed.`
