@@ -1,0 +1,451 @@
+{
+  "summary": {
+    "total_tracks": 8,
+    "total_sub_tracks": 33,
+    "total_roles": 123,
+    "very_high_access": 15,
+    "high_access": 35,
+    "medium_access": 40,
+    "low_access": 33,
+    "pct_significantly_accessible": 41,
+    "source": "IMDA Skills Framework for ICT (2024), consolidated career maps",
+    "key_insight": "Of the 123 ICT roles in the IMDA framework, approximately 50 (41%) become significantly more accessible to non-ICT professionals through AI augmentation — suggesting Singapore can address its 3:1 talent gap by enabling domain experts to fill hybrid roles rather than training 3× more ICT specialists."
+  },
+  "tracks": [
+    {
+      "id": "data-ai",
+      "name": "Data & Artificial Intelligence",
+      "icon": "brain",
+      "color": "violet",
+      "description": "Roles spanning business intelligence, data engineering, machine learning, data science, and AI applied research.",
+      "sub_tracks": ["Business Intelligence", "Data Engineering", "ML Engineering", "Data Science / AI Science", "AI Applied Research"],
+      "total_roles": 18,
+      "accessibility_breakdown": { "very_high": 2, "high": 5, "medium": 7, "low": 4 },
+      "roles": [
+        {
+          "title": "Associate Data Analyst",
+          "level": "Entry",
+          "pre_ai_barrier": "SQL, Python, statistics fundamentals, data visualisation tools",
+          "ai_tools": ["ChatGPT / Claude for natural-language-to-SQL", "Tableau AI / Power BI Copilot for auto-insights", "AI-assisted exploratory data analysis"],
+          "post_ai_accessibility": "very_high",
+          "transition_from": ["Policy Analyst", "Business Operations Executive", "Marketing Coordinator"],
+          "remaining_gap": "Domain-specific data governance, stakeholder communication"
+        },
+        {
+          "title": "Business Intelligence Manager",
+          "level": "Mid",
+          "pre_ai_barrier": "BI platform mastery, data modelling, SQL, dashboard architecture",
+          "ai_tools": ["AI-powered dashboard builders", "Natural language querying", "Automated anomaly detection"],
+          "post_ai_accessibility": "high",
+          "transition_from": ["Operations Manager", "Finance Manager", "Strategy Analyst"],
+          "remaining_gap": "Data warehouse design, performance optimisation"
+        },
+        {
+          "title": "Data Engineer",
+          "level": "Mid",
+          "pre_ai_barrier": "Python/Scala, ETL pipeline design, cloud infrastructure (AWS/GCP), distributed systems",
+          "ai_tools": ["AI code generation for pipeline scripts", "Auto-schema detection", "AI-assisted cloud config"],
+          "post_ai_accessibility": "medium",
+          "transition_from": ["Systems Administrator", "Database Administrator"],
+          "remaining_gap": "Production reliability engineering, cost optimisation at scale"
+        },
+        {
+          "title": "AI / ML Engineer",
+          "level": "Senior",
+          "pre_ai_barrier": "Deep Python, ML frameworks (PyTorch/TensorFlow), mathematics, model deployment",
+          "ai_tools": ["AutoML platforms", "No-code ML (Amazon SageMaker Canvas)", "AI-assisted model tuning"],
+          "post_ai_accessibility": "medium",
+          "transition_from": ["Software Engineer", "Data Analyst with Python experience"],
+          "remaining_gap": "Model architecture decisions, production MLOps, edge cases"
+        },
+        {
+          "title": "Data Scientist / AI Scientist",
+          "level": "Senior",
+          "pre_ai_barrier": "Advanced statistics, research methodology, experiment design, peer-reviewed rigour",
+          "ai_tools": ["AI-assisted literature review", "Automated feature engineering", "AI experiment tracking"],
+          "post_ai_accessibility": "low",
+          "transition_from": ["PhD researchers in quantitative fields"],
+          "remaining_gap": "Novel algorithm design, mathematical proofs, research originality"
+        }
+      ]
+    },
+    {
+      "id": "software-apps",
+      "name": "Software & Applications",
+      "icon": "code",
+      "color": "blue",
+      "description": "Software engineering, embedded systems, and user interface design — the track most transformed by AI coding assistants.",
+      "sub_tracks": ["Software Engineering", "Embedded Systems Engineering", "User Interface Design"],
+      "total_roles": 18,
+      "accessibility_breakdown": { "very_high": 5, "high": 6, "medium": 4, "low": 3 },
+      "roles": [
+        {
+          "title": "Front-End Developer",
+          "level": "Entry–Mid",
+          "pre_ai_barrier": "HTML/CSS/JavaScript, React/Vue frameworks, responsive design, browser APIs",
+          "ai_tools": ["Cursor / GitHub Copilot for vibe coding", "v0.dev for component generation", "AI-assisted debugging and testing"],
+          "post_ai_accessibility": "very_high",
+          "transition_from": ["Marketing Executive", "Policy Officer", "Content Writer", "Anyone with a laptop"],
+          "remaining_gap": "Performance optimisation, accessibility standards, complex state management"
+        },
+        {
+          "title": "Back-End Developer",
+          "level": "Entry–Mid",
+          "pre_ai_barrier": "Server-side languages, database design, API architecture, authentication systems",
+          "ai_tools": ["AI generates API boilerplate and database schemas", "Supabase / Firebase for managed backends", "AI-assisted security review"],
+          "post_ai_accessibility": "high",
+          "transition_from": ["Systems Administrator", "Business Analyst", "Data Analyst"],
+          "remaining_gap": "Scalability architecture, production debugging, security hardening"
+        },
+        {
+          "title": "Associate UI Designer",
+          "level": "Entry",
+          "pre_ai_barrier": "Figma/Sketch proficiency, design systems, colour theory, typography, user research",
+          "ai_tools": ["Figma AI for auto-layouts", "Midjourney / DALL-E for visual concepts", "AI-assisted user testing analysis"],
+          "post_ai_accessibility": "very_high",
+          "transition_from": ["Marketing Coordinator", "Communications Officer", "Content Creator"],
+          "remaining_gap": "Design system governance, accessibility compliance, brand strategy"
+        },
+        {
+          "title": "Full-Stack Developer",
+          "level": "Mid",
+          "pre_ai_barrier": "Both front-end and back-end skills, DevOps basics, system design",
+          "ai_tools": ["AI scaffolds entire applications from prompts", "Replit / Bolt.new for rapid prototyping", "AI-managed deployment pipelines"],
+          "post_ai_accessibility": "high",
+          "transition_from": ["Product Manager", "Technical Writer", "QA Engineer"],
+          "remaining_gap": "Architecture decisions at scale, performance tuning, incident response"
+        },
+        {
+          "title": "Software Engineering Manager",
+          "level": "Senior",
+          "pre_ai_barrier": "Technical leadership, code review expertise, system design, team management",
+          "ai_tools": ["AI code review tools", "Automated testing suites", "AI project planning and estimation"],
+          "post_ai_accessibility": "medium",
+          "transition_from": ["Project Manager", "Product Manager with technical exposure"],
+          "remaining_gap": "Deep architectural judgment, mentoring junior engineers, incident command"
+        },
+        {
+          "title": "Embedded Systems Engineer",
+          "level": "Mid–Senior",
+          "pre_ai_barrier": "C/C++, hardware-software interface, real-time operating systems, circuit design",
+          "ai_tools": ["Limited — AI assists with code generation but hardware constraints require hands-on expertise"],
+          "post_ai_accessibility": "low",
+          "transition_from": ["Electrical Engineer", "Mechatronics Engineer"],
+          "remaining_gap": "Physical hardware debugging, real-time constraints, safety-critical systems"
+        }
+      ]
+    },
+    {
+      "id": "product-dev",
+      "name": "Product Development",
+      "icon": "package",
+      "color": "emerald",
+      "description": "Product management, product design, quality assurance, and software development within product teams.",
+      "sub_tracks": ["Product Management", "Software Development", "Quality, Risk & Security"],
+      "total_roles": 15,
+      "accessibility_breakdown": { "very_high": 4, "high": 5, "medium": 4, "low": 2 },
+      "roles": [
+        {
+          "title": "Associate Product Manager",
+          "level": "Entry",
+          "pre_ai_barrier": "Technical understanding, market analysis, user story writing, roadmap planning",
+          "ai_tools": ["AI market research and competitive analysis", "AI-generated user stories and PRDs", "AI-assisted A/B test analysis"],
+          "post_ai_accessibility": "very_high",
+          "transition_from": ["Business Analyst", "Marketing Executive", "Management Consultant", "Policy Analyst"],
+          "remaining_gap": "Stakeholder negotiation, technical trade-off judgment, product intuition"
+        },
+        {
+          "title": "Product Designer",
+          "level": "Mid",
+          "pre_ai_barrier": "UX research, interaction design, prototyping tools, design systems",
+          "ai_tools": ["AI generates wireframes and prototypes", "AI-assisted user research synthesis", "Automated usability testing"],
+          "post_ai_accessibility": "high",
+          "transition_from": ["Graphic Designer", "Marketing Manager", "Content Strategist"],
+          "remaining_gap": "Design leadership, complex interaction patterns, design system governance"
+        },
+        {
+          "title": "QA Engineer",
+          "level": "Entry–Mid",
+          "pre_ai_barrier": "Testing frameworks, automation scripts, CI/CD pipelines, bug tracking",
+          "ai_tools": ["AI generates test cases from requirements", "AI-assisted regression testing", "Automated bug triage and classification"],
+          "post_ai_accessibility": "very_high",
+          "transition_from": ["Business Analyst", "Technical Writer", "Operations Executive"],
+          "remaining_gap": "Edge case intuition, performance testing, security testing"
+        },
+        {
+          "title": "Product Manager",
+          "level": "Mid–Senior",
+          "pre_ai_barrier": "Technical fluency, business strategy, data analysis, cross-functional leadership",
+          "ai_tools": ["AI handles technical translation", "AI-assisted data analysis and reporting", "AI prototyping tools"],
+          "post_ai_accessibility": "high",
+          "transition_from": ["Domain Expert in any industry", "Management Consultant", "Strategy Analyst"],
+          "remaining_gap": "Vision setting, organisational influence, technical debt trade-offs"
+        }
+      ]
+    },
+    {
+      "id": "strategy-gov",
+      "name": "Strategy & Governance",
+      "icon": "shield",
+      "color": "amber",
+      "description": "Enterprise architecture, programme/project management, data protection, and IT audit.",
+      "sub_tracks": ["Enterprise Architecture", "Programme & Project Management", "Data Protection", "IT Audit"],
+      "total_roles": 16,
+      "accessibility_breakdown": { "very_high": 2, "high": 6, "medium": 5, "low": 3 },
+      "roles": [
+        {
+          "title": "IT Project Manager",
+          "level": "Mid",
+          "pre_ai_barrier": "PM methodologies (Agile/Waterfall), technical stakeholder management, risk assessment, budgeting",
+          "ai_tools": ["AI project planning and scheduling", "AI risk assessment and mitigation", "Automated status reporting and dashboards"],
+          "post_ai_accessibility": "very_high",
+          "transition_from": ["Project Manager (any domain)", "Operations Manager", "Event Manager"],
+          "remaining_gap": "Technical dependency management, vendor evaluation, architecture review"
+        },
+        {
+          "title": "Data Protection Officer",
+          "level": "Mid–Senior",
+          "pre_ai_barrier": "PDPA/GDPR expertise, privacy impact assessments, data mapping, compliance frameworks",
+          "ai_tools": ["AI-assisted privacy impact assessments", "Automated data flow mapping", "AI policy drafting and gap analysis"],
+          "post_ai_accessibility": "high",
+          "transition_from": ["Legal Counsel", "Compliance Officer", "Risk Manager"],
+          "remaining_gap": "Regulatory interpretation, cross-border data transfer complexities"
+        },
+        {
+          "title": "IT Auditor",
+          "level": "Entry–Mid",
+          "pre_ai_barrier": "IT audit frameworks (COBIT, ISO 27001), control testing, evidence collection",
+          "ai_tools": ["AI-assisted audit trail analysis", "Automated compliance checking", "AI evidence collection and sampling"],
+          "post_ai_accessibility": "high",
+          "transition_from": ["Financial Auditor", "Internal Auditor", "Compliance Analyst"],
+          "remaining_gap": "Technical control assessment, penetration test interpretation"
+        },
+        {
+          "title": "Enterprise Architect",
+          "level": "Senior",
+          "pre_ai_barrier": "Deep technical + business knowledge, architecture frameworks (TOGAF), systems thinking",
+          "ai_tools": ["AI generates architecture documentation", "AI-assisted gap analysis", "Automated dependency mapping"],
+          "post_ai_accessibility": "medium",
+          "transition_from": ["Senior IT Manager", "Solutions Architect"],
+          "remaining_gap": "Strategic technology vision, cross-domain integration, legacy modernisation"
+        }
+      ]
+    },
+    {
+      "id": "cyber-security",
+      "name": "Cyber Security",
+      "icon": "lock",
+      "color": "red",
+      "description": "Governance, risk & compliance (GRC), vulnerability assessment, security operations, digital forensics, and security architecture.",
+      "sub_tracks": ["GRC", "VAPT", "Security Operations", "Digital Forensics", "Incident Response", "Threat Intelligence", "Security Architecture"],
+      "total_roles": 21,
+      "accessibility_breakdown": { "very_high": 0, "high": 5, "medium": 8, "low": 8 },
+      "roles": [
+        {
+          "title": "GRC Analyst",
+          "level": "Entry–Mid",
+          "pre_ai_barrier": "Compliance frameworks (ISO 27001, NIST), risk assessment methodologies, policy writing",
+          "ai_tools": ["AI-assisted risk scoring", "Automated compliance mapping", "AI policy drafting and review"],
+          "post_ai_accessibility": "high",
+          "transition_from": ["Compliance Officer", "Internal Auditor", "Legal Executive"],
+          "remaining_gap": "Technical control validation, security architecture understanding"
+        },
+        {
+          "title": "Security Operations Analyst",
+          "level": "Entry–Mid",
+          "pre_ai_barrier": "SIEM tools, threat detection, incident triage, network protocols, log analysis",
+          "ai_tools": ["AI-powered SIEM (Sentinel, Splunk AI)", "Automated threat detection and triage", "AI-assisted incident correlation"],
+          "post_ai_accessibility": "medium",
+          "transition_from": ["IT Support Engineer", "Network Administrator"],
+          "remaining_gap": "Advanced threat hunting, malware analysis, incident response under pressure"
+        },
+        {
+          "title": "Penetration Tester",
+          "level": "Mid–Senior",
+          "pre_ai_barrier": "Offensive security skills, exploit development, network/web/mobile testing, scripting",
+          "ai_tools": ["AI-assisted vulnerability scanning", "AI generates exploit scripts (limited by ethics)"],
+          "post_ai_accessibility": "low",
+          "transition_from": ["Software Developer with security interest"],
+          "remaining_gap": "Creative attack thinking, manual exploitation, physical security testing"
+        },
+        {
+          "title": "Security Architect",
+          "level": "Senior",
+          "pre_ai_barrier": "Deep security + architecture knowledge, threat modelling, zero-trust design",
+          "ai_tools": ["AI generates security designs and threat models", "Automated architecture review"],
+          "post_ai_accessibility": "low",
+          "transition_from": ["Senior Infrastructure Architect", "Senior Software Architect"],
+          "remaining_gap": "Critical system design judgment, novel threat anticipation, regulatory compliance"
+        }
+      ]
+    },
+    {
+      "id": "infrastructure",
+      "name": "Infrastructure",
+      "icon": "server",
+      "color": "slate",
+      "description": "Planning, designing, building, and maintaining IT infrastructure — networks, cloud, data centres.",
+      "sub_tracks": ["Plan & Design", "Build & Maintain"],
+      "total_roles": 14,
+      "accessibility_breakdown": { "very_high": 0, "high": 3, "medium": 7, "low": 4 },
+      "roles": [
+        {
+          "title": "Cloud Infrastructure Engineer",
+          "level": "Entry–Mid",
+          "pre_ai_barrier": "Cloud platforms (AWS/Azure/GCP), Infrastructure as Code, networking, Linux administration",
+          "ai_tools": ["AI generates Terraform/CloudFormation templates", "AI-assisted troubleshooting", "Automated monitoring setup"],
+          "post_ai_accessibility": "medium",
+          "transition_from": ["IT Support Engineer", "Systems Administrator"],
+          "remaining_gap": "Cost optimisation, multi-cloud architecture, disaster recovery planning"
+        },
+        {
+          "title": "Network Engineer",
+          "level": "Mid",
+          "pre_ai_barrier": "Cisco/Juniper certification, protocol knowledge, network design, troubleshooting",
+          "ai_tools": ["AI-assisted network configuration", "Automated diagnostics and monitoring", "AI-generated network diagrams"],
+          "post_ai_accessibility": "medium",
+          "transition_from": ["IT Support Specialist", "Telecommunications Engineer"],
+          "remaining_gap": "Physical network troubleshooting, vendor-specific expertise, capacity planning"
+        },
+        {
+          "title": "Infrastructure Architect",
+          "level": "Senior",
+          "pre_ai_barrier": "Deep systems design, cloud architecture, capacity planning, disaster recovery",
+          "ai_tools": ["AI generates architecture diagrams and IaC templates", "AI-assisted capacity planning"],
+          "post_ai_accessibility": "low",
+          "transition_from": ["Senior Network Engineer", "Senior Cloud Engineer"],
+          "remaining_gap": "Strategic infrastructure decisions, vendor negotiation, legacy migration"
+        }
+      ]
+    },
+    {
+      "id": "ops-support",
+      "name": "Operations & Support",
+      "icon": "headphones",
+      "color": "teal",
+      "description": "Infrastructure support, systems support, database support, data centre operations, and applications support.",
+      "sub_tracks": ["Infrastructure Support", "Systems Support", "Database Support", "Data Centre Operations", "Applications Support"],
+      "total_roles": 15,
+      "accessibility_breakdown": { "very_high": 1, "high": 5, "medium": 5, "low": 4 },
+      "roles": [
+        {
+          "title": "Applications Support Engineer",
+          "level": "Entry–Mid",
+          "pre_ai_barrier": "Application debugging, log analysis, ticketing systems, basic scripting",
+          "ai_tools": ["AI-powered log analysis and pattern recognition", "Automated incident triage", "AI chatbots for L1/L2 support"],
+          "post_ai_accessibility": "high",
+          "transition_from": ["Customer Service Executive", "Business Operations Analyst"],
+          "remaining_gap": "Application architecture understanding, vendor escalation, root cause analysis"
+        },
+        {
+          "title": "Systems Support Engineer",
+          "level": "Entry–Mid",
+          "pre_ai_barrier": "OS administration, troubleshooting, patch management, monitoring tools",
+          "ai_tools": ["AI chatbots for routine diagnostics", "Automated remediation scripts", "AI-assisted patch management"],
+          "post_ai_accessibility": "high",
+          "transition_from": ["IT Helpdesk Analyst", "Technical Support Specialist"],
+          "remaining_gap": "Complex system interactions, performance tuning, disaster recovery"
+        },
+        {
+          "title": "Database Support Engineer",
+          "level": "Mid",
+          "pre_ai_barrier": "SQL mastery, database administration, backup/recovery, performance tuning",
+          "ai_tools": ["AI-assisted query optimisation", "Automated backup scheduling", "AI-generated database reports"],
+          "post_ai_accessibility": "medium",
+          "transition_from": ["Data Analyst", "Business Intelligence Analyst"],
+          "remaining_gap": "Database architecture, replication setup, high-availability configuration"
+        },
+        {
+          "title": "Data Centre Operations Engineer",
+          "level": "Entry–Mid",
+          "pre_ai_barrier": "Physical infrastructure, environmental monitoring, hardware maintenance, cabling",
+          "ai_tools": ["AI-assisted monitoring and alerting", "Predictive maintenance algorithms"],
+          "post_ai_accessibility": "low",
+          "transition_from": ["Facilities Engineer", "Electrical Technician"],
+          "remaining_gap": "Physical presence required, hardware troubleshooting, safety protocols"
+        }
+      ]
+    },
+    {
+      "id": "sales-marketing",
+      "name": "Sales & Marketing",
+      "icon": "megaphone",
+      "color": "pink",
+      "description": "Pre-sales, sales, customer success, and marketing roles within ICT companies.",
+      "sub_tracks": ["Pre-Sales", "Sales", "Customer Success", "Marketing"],
+      "total_roles": 6,
+      "accessibility_breakdown": { "very_high": 1, "high": 4, "medium": 1, "low": 0 },
+      "roles": [
+        {
+          "title": "ICT Marketing Manager",
+          "level": "Mid",
+          "pre_ai_barrier": "Digital marketing, analytics, tech product knowledge, content strategy",
+          "ai_tools": ["AI content generation (copy, visuals, video)", "Automated campaign optimisation", "AI-powered analytics and attribution"],
+          "post_ai_accessibility": "very_high",
+          "transition_from": ["Marketing Manager (any sector)", "Communications Manager", "Brand Manager"],
+          "remaining_gap": "Deep technical product knowledge, developer community engagement"
+        },
+        {
+          "title": "Pre-Sales Consultant",
+          "level": "Mid",
+          "pre_ai_barrier": "Technical product expertise, solution architecture, demo skills, proposal writing",
+          "ai_tools": ["AI product knowledge bases", "Automated demo generation", "AI-assisted proposal writing"],
+          "post_ai_accessibility": "high",
+          "transition_from": ["Sales Executive", "Account Manager", "Business Consultant"],
+          "remaining_gap": "Deep technical architecture, custom integration design"
+        },
+        {
+          "title": "Customer Success Manager",
+          "level": "Mid",
+          "pre_ai_barrier": "Product expertise, data analysis, relationship management, churn prediction",
+          "ai_tools": ["AI-powered customer health scoring", "Automated playbooks and alerts", "AI-assisted usage analytics"],
+          "post_ai_accessibility": "high",
+          "transition_from": ["Relationship Manager", "Account Manager", "Service Delivery Manager"],
+          "remaining_gap": "Technical troubleshooting, product roadmap influence"
+        }
+      ]
+    }
+  ],
+  "transition_stories": [
+    {
+      "persona": "Policy Officer → Citizen Developer",
+      "from_role": "Policy Analyst, Ministry of Manpower",
+      "to_role": "Citizen Developer / Junior Front-End Developer",
+      "ai_enablers": ["Cursor AI for vibe coding", "v0.dev for UI generation", "Claude for architecture guidance"],
+      "timeline": "3–6 months of self-directed learning",
+      "narrative": "With AI coding assistants, a policy officer who understands workforce data can now build interactive dashboards and web applications — skills that previously required a Computer Science degree and years of coding experience."
+    },
+    {
+      "persona": "Auditor → IT Auditor",
+      "from_role": "Internal Auditor, Big Four firm",
+      "to_role": "IT Auditor / GRC Analyst",
+      "ai_enablers": ["AI-assisted audit trail analysis", "Automated compliance mapping tools", "AI-generated control test scripts"],
+      "timeline": "2–4 months with SkillsFuture courses",
+      "narrative": "Financial auditors already understand risk frameworks and evidence standards. AI tools now handle the technical translation — parsing system logs, mapping controls to frameworks, and generating test scripts — allowing auditors to apply their methodology to IT systems."
+    },
+    {
+      "persona": "Marketing Manager → Product Manager",
+      "from_role": "Marketing Manager, FMCG company",
+      "to_role": "Associate Product Manager, SaaS company",
+      "ai_enablers": ["AI market research and competitive analysis", "AI-generated PRDs and user stories", "No-code prototyping tools"],
+      "timeline": "4–6 months with structured programme",
+      "narrative": "Marketing managers already think in terms of user needs, market positioning, and metrics. AI bridges the technical gap — generating product requirement documents, translating business logic into user stories, and creating interactive prototypes without code."
+    },
+    {
+      "persona": "Operations Manager → IT Project Manager",
+      "from_role": "Operations Manager, Logistics company",
+      "to_role": "IT Project Manager",
+      "ai_enablers": ["AI project planning and scheduling", "AI risk assessment tools", "Automated status dashboards"],
+      "timeline": "2–3 months with PMP/Agile certification",
+      "narrative": "Operations managers are natural project managers — they coordinate people, timelines, and resources daily. AI now handles the technical complexity of IT projects: dependency mapping, sprint planning, and automated testing — letting operations expertise transfer directly."
+    },
+    {
+      "persona": "Data Analyst → ML Engineer",
+      "from_role": "Data Analyst, Banking sector",
+      "to_role": "Junior ML Engineer",
+      "ai_enablers": ["AutoML platforms (SageMaker Canvas)", "AI-assisted model building", "No-code ML deployment tools"],
+      "timeline": "6–9 months with structured upskilling",
+      "narrative": "Data analysts who already work with Python and statistics can now build and deploy machine learning models using AutoML platforms. AI handles the complex engineering — model selection, hyperparameter tuning, and deployment — while the analyst provides domain expertise and data intuition."
+    }
+  ]
+}

@@ -14,6 +14,7 @@ import ExecutiveSummary from "@/components/ExecutiveSummary";
 import InvestmentMap from "@/components/InvestmentMap";
 import AINativeCompanies from "@/components/AINativeCompanies";
 import ChangeWork from "@/components/ChangeWork";
+import ICTSkillsFramework from "@/components/ICTSkillsFramework";
 import BestPractices from "@/components/BestPractices";
 import SkillsGap from "@/components/SkillsGap";
 import PolicyRecommendations from "@/components/PolicyRecommendations";
@@ -37,6 +38,7 @@ const ALL_SECTIONS = [
   "invest",
   "ai-native",
   "change-work",
+  "ict-framework",
   "best-practices",
   "skills-gap",
   "policy",
@@ -117,6 +119,8 @@ export default function Home() {
         <AINativeCompanies />
 
         <ChangeWork />
+
+        <ICTSkillsFramework />
 
         <BestPractices />
 
