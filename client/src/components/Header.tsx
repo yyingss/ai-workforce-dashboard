@@ -21,6 +21,7 @@ const CATEGORIES = [
       { id: "ai-native", label: "02 · AI-Native Cos" },
       { id: "change-work", label: "03 · Future of Work" },
       { id: "ict-framework", label: "ICT Framework" },
+      { id: "find-your-path", label: "Find Your Path" },
       { id: "best-practices", label: "04 · Best Practices" },
       { id: "skills-gap", label: "05 · Skills Gap" },
       { id: "policy", label: "06 · Policy" },

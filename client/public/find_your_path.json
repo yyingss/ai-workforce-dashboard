@@ -1,0 +1,920 @@
+{
+  "professions": [
+    {
+      "id": "policy-analyst",
+      "title": "Policy Analyst",
+      "domain": "Government & Public Service",
+      "icon": "landmark",
+      "transferable_skills": ["Research & analysis", "Report writing", "Stakeholder management", "Data interpretation", "Regulatory knowledge"],
+      "matches": [
+        {
+          "role": "Associate Data Analyst",
+          "track": "Data & AI",
+          "track_color": "violet",
+          "accessibility": "very_high",
+          "match_score": 92,
+          "why_match": "Your analytical rigour and data interpretation skills translate directly. AI handles the SQL and Python — you provide the domain logic and policy context.",
+          "ai_bridge": ["ChatGPT / Claude for natural-language-to-SQL", "Tableau AI for auto-insights from policy datasets", "AI-assisted exploratory data analysis"],
+          "timeline": "3–6 months",
+          "remaining_gap": "Data governance frameworks, BI platform proficiency",
+          "training": [{"course": "Applied Data Analytics", "provider": "NUS-ISS", "duration": "4 months", "sfc": true}]
+        },
+        {
+          "role": "Citizen Developer / Front-End Developer",
+          "track": "Software & Applications",
+          "track_color": "blue",
+          "accessibility": "very_high",
+          "match_score": 88,
+          "why_match": "Policy officers who understand workforce data can now build interactive dashboards and web apps using AI coding assistants — no CS degree needed.",
+          "ai_bridge": ["Cursor AI for vibe coding", "v0.dev for UI component generation", "Claude for architecture guidance"],
+          "timeline": "3–6 months",
+          "remaining_gap": "Performance optimisation, complex state management",
+          "training": [{"course": "Full-Stack Development with AI", "provider": "General Assembly", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "IT Project Manager",
+          "track": "Strategy & Governance",
+          "track_color": "amber",
+          "accessibility": "very_high",
+          "match_score": 85,
+          "why_match": "Policy coordination is project management. AI handles technical dependency mapping and sprint planning — you bring stakeholder alignment and governance.",
+          "ai_bridge": ["AI project planning and scheduling", "AI risk assessment tools", "Automated status dashboards"],
+          "timeline": "2–4 months",
+          "remaining_gap": "Technical dependency management, vendor evaluation",
+          "training": [{"course": "PMP Certification Prep", "provider": "NTUC LearningHub", "duration": "2 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "financial-auditor",
+      "title": "Financial Auditor",
+      "domain": "Finance & Accounting",
+      "icon": "file-check",
+      "transferable_skills": ["Risk assessment", "Compliance frameworks", "Evidence collection", "Analytical thinking", "Documentation"],
+      "matches": [
+        {
+          "role": "IT Auditor",
+          "track": "Strategy & Governance",
+          "track_color": "amber",
+          "accessibility": "high",
+          "match_score": 95,
+          "why_match": "You already understand risk frameworks and evidence standards. AI now parses system logs, maps controls to IT frameworks, and generates test scripts — letting your audit methodology transfer directly.",
+          "ai_bridge": ["AI-assisted audit trail analysis", "Automated compliance mapping (ISO 27001, COBIT)", "AI-generated control test scripts"],
+          "timeline": "2–4 months",
+          "remaining_gap": "Technical control assessment, penetration test interpretation",
+          "training": [{"course": "IT Audit Fundamentals (CISA Prep)", "provider": "ISACA Singapore", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "GRC Analyst",
+          "track": "Cyber Security",
+          "track_color": "red",
+          "accessibility": "high",
+          "match_score": 90,
+          "why_match": "Governance, Risk & Compliance is the natural extension of financial audit into cybersecurity. AI handles the technical scanning — you apply the risk methodology.",
+          "ai_bridge": ["AI-assisted risk scoring", "Automated compliance mapping", "AI policy drafting and review"],
+          "timeline": "3–5 months",
+          "remaining_gap": "Security architecture understanding, technical control validation",
+          "training": [{"course": "Cybersecurity GRC Professional", "provider": "CSA Academy", "duration": "4 months", "sfc": true}]
+        },
+        {
+          "role": "Data Protection Officer",
+          "track": "Strategy & Governance",
+          "track_color": "amber",
+          "accessibility": "high",
+          "match_score": 82,
+          "why_match": "Your compliance mindset and documentation rigour are exactly what data protection requires. AI automates privacy impact assessments and data flow mapping.",
+          "ai_bridge": ["AI-assisted privacy impact assessments", "Automated data flow mapping", "AI policy drafting and gap analysis"],
+          "timeline": "3–6 months",
+          "remaining_gap": "PDPA/GDPR deep expertise, cross-border data transfer complexities",
+          "training": [{"course": "PDPC Data Protection Practitioner", "provider": "PDPC", "duration": "2 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "marketing-manager",
+      "title": "Marketing Manager",
+      "domain": "Marketing & Communications",
+      "icon": "megaphone",
+      "transferable_skills": ["User research", "Market analysis", "Content strategy", "Campaign management", "Analytics"],
+      "matches": [
+        {
+          "role": "Associate Product Manager",
+          "track": "Product Development",
+          "track_color": "emerald",
+          "accessibility": "very_high",
+          "match_score": 93,
+          "why_match": "You already think in user needs, market positioning, and metrics. AI bridges the technical gap — generating PRDs, translating business logic into user stories, and creating prototypes.",
+          "ai_bridge": ["AI market research and competitive analysis", "AI-generated PRDs and user stories", "No-code prototyping tools (Figma AI, v0.dev)"],
+          "timeline": "4–6 months",
+          "remaining_gap": "Technical trade-off judgment, product intuition at scale",
+          "training": [{"course": "Product Management Immersive", "provider": "General Assembly", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "ICT Marketing Manager",
+          "track": "Sales & Marketing",
+          "track_color": "pink",
+          "accessibility": "very_high",
+          "match_score": 90,
+          "why_match": "Direct lateral move — your marketing skills transfer 1:1. AI handles the technical product knowledge gap with AI knowledge bases and automated content generation.",
+          "ai_bridge": ["AI content generation (copy, visuals, video)", "Automated campaign optimisation", "AI-powered analytics and attribution"],
+          "timeline": "1–3 months",
+          "remaining_gap": "Deep technical product knowledge, developer community engagement",
+          "training": [{"course": "Tech Marketing Fundamentals", "provider": "SMU Academy", "duration": "2 months", "sfc": true}]
+        },
+        {
+          "role": "Associate UI Designer",
+          "track": "Software & Applications",
+          "track_color": "blue",
+          "accessibility": "very_high",
+          "match_score": 85,
+          "why_match": "Your visual sense, brand understanding, and user empathy are core UI design skills. AI generates layouts, components, and visual concepts — you provide the creative direction.",
+          "ai_bridge": ["Figma AI for auto-layouts", "Midjourney / DALL-E for visual concepts", "AI-assisted user testing analysis"],
+          "timeline": "3–5 months",
+          "remaining_gap": "Design system governance, accessibility compliance",
+          "training": [{"course": "UX/UI Design Bootcamp", "provider": "Vertical Institute", "duration": "3 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "operations-manager",
+      "title": "Operations Manager",
+      "domain": "Operations & Logistics",
+      "icon": "settings",
+      "transferable_skills": ["Process optimisation", "Team coordination", "Resource planning", "KPI management", "Vendor management"],
+      "matches": [
+        {
+          "role": "IT Project Manager",
+          "track": "Strategy & Governance",
+          "track_color": "amber",
+          "accessibility": "very_high",
+          "match_score": 94,
+          "why_match": "Operations managers are natural project managers — you coordinate people, timelines, and resources daily. AI handles technical complexity: dependency mapping, sprint planning, and automated testing.",
+          "ai_bridge": ["AI project planning and scheduling", "AI risk assessment tools", "Automated status dashboards and reporting"],
+          "timeline": "2–3 months",
+          "remaining_gap": "Technical dependency management, architecture review",
+          "training": [{"course": "Agile Project Management (CSM)", "provider": "NTUC LearningHub", "duration": "2 months", "sfc": true}]
+        },
+        {
+          "role": "Business Intelligence Manager",
+          "track": "Data & AI",
+          "track_color": "violet",
+          "accessibility": "high",
+          "match_score": 86,
+          "why_match": "You already track KPIs and optimise processes with data. AI-powered dashboards let you build the BI tools you've always wished you had — without SQL expertise.",
+          "ai_bridge": ["AI-powered dashboard builders", "Natural language querying", "Automated anomaly detection"],
+          "timeline": "4–6 months",
+          "remaining_gap": "Data warehouse design, performance optimisation",
+          "training": [{"course": "Business Intelligence with Power BI", "provider": "NUS-ISS", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "Applications Support Engineer",
+          "track": "Operations & Support",
+          "track_color": "teal",
+          "accessibility": "high",
+          "match_score": 80,
+          "why_match": "Your troubleshooting mindset and process orientation are exactly what application support requires. AI handles log analysis and incident triage — you manage escalation and resolution.",
+          "ai_bridge": ["AI-powered log analysis and pattern recognition", "Automated incident triage", "AI chatbots for L1/L2 support"],
+          "timeline": "3–5 months",
+          "remaining_gap": "Application architecture understanding, vendor escalation",
+          "training": [{"course": "ITIL Foundation", "provider": "NTUC LearningHub", "duration": "1 month", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "legal-counsel",
+      "title": "Legal Counsel",
+      "domain": "Legal & Compliance",
+      "icon": "scale",
+      "transferable_skills": ["Contract analysis", "Regulatory interpretation", "Risk assessment", "Negotiation", "Documentation"],
+      "matches": [
+        {
+          "role": "Data Protection Officer",
+          "track": "Strategy & Governance",
+          "track_color": "amber",
+          "accessibility": "high",
+          "match_score": 93,
+          "why_match": "Legal professionals are the ideal DPOs — you already interpret regulations and assess risk. AI automates the technical data mapping and impact assessments.",
+          "ai_bridge": ["AI-assisted privacy impact assessments", "Automated data flow mapping", "AI policy drafting and gap analysis"],
+          "timeline": "2–4 months",
+          "remaining_gap": "Technical data architecture understanding, cross-border transfer mechanisms",
+          "training": [{"course": "PDPC Data Protection Practitioner", "provider": "PDPC", "duration": "2 months", "sfc": true}]
+        },
+        {
+          "role": "GRC Analyst",
+          "track": "Cyber Security",
+          "track_color": "red",
+          "accessibility": "high",
+          "match_score": 87,
+          "why_match": "Your regulatory expertise and risk assessment skills are the foundation of GRC. AI handles technical scanning and compliance mapping — you provide the legal interpretation.",
+          "ai_bridge": ["AI-assisted risk scoring", "Automated compliance mapping", "AI policy drafting and review"],
+          "timeline": "3–5 months",
+          "remaining_gap": "Security architecture understanding, technical control validation",
+          "training": [{"course": "Cybersecurity GRC Professional", "provider": "CSA Academy", "duration": "4 months", "sfc": true}]
+        },
+        {
+          "role": "IT Auditor",
+          "track": "Strategy & Governance",
+          "track_color": "amber",
+          "accessibility": "high",
+          "match_score": 80,
+          "why_match": "Legal training in evidence standards and compliance frameworks transfers directly to IT audit. AI handles the technical log analysis — you apply the audit methodology.",
+          "ai_bridge": ["AI-assisted audit trail analysis", "Automated compliance checking", "AI evidence collection and sampling"],
+          "timeline": "3–6 months",
+          "remaining_gap": "Technical control assessment, penetration test interpretation",
+          "training": [{"course": "IT Audit Fundamentals", "provider": "ISACA Singapore", "duration": "3 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "hr-manager",
+      "title": "HR Manager",
+      "domain": "Human Resources",
+      "icon": "users",
+      "transferable_skills": ["People management", "Organisational design", "Data-driven decisions", "Change management", "Training & development"],
+      "matches": [
+        {
+          "role": "Product Manager",
+          "track": "Product Development",
+          "track_color": "emerald",
+          "accessibility": "high",
+          "match_score": 84,
+          "why_match": "HR managers understand user needs (employees), manage stakeholders, and drive change — core PM skills. AI handles technical translation and prototyping.",
+          "ai_bridge": ["AI handles technical translation", "AI-assisted data analysis and reporting", "AI prototyping tools"],
+          "timeline": "5–7 months",
+          "remaining_gap": "Technical fluency, product roadmap strategy",
+          "training": [{"course": "Product Management Immersive", "provider": "General Assembly", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "IT Project Manager",
+          "track": "Strategy & Governance",
+          "track_color": "amber",
+          "accessibility": "very_high",
+          "match_score": 82,
+          "why_match": "Your change management and stakeholder coordination skills are exactly what IT projects need. AI handles the technical planning — you manage the people side.",
+          "ai_bridge": ["AI project planning and scheduling", "AI risk assessment tools", "Automated status dashboards"],
+          "timeline": "3–5 months",
+          "remaining_gap": "Technical dependency management, vendor evaluation",
+          "training": [{"course": "PMP Certification Prep", "provider": "NTUC LearningHub", "duration": "2 months", "sfc": true}]
+        },
+        {
+          "role": "Customer Success Manager",
+          "track": "Sales & Marketing",
+          "track_color": "pink",
+          "accessibility": "high",
+          "match_score": 79,
+          "why_match": "Your people skills and data-driven approach to employee engagement translate directly to customer success. AI handles usage analytics and health scoring.",
+          "ai_bridge": ["AI-powered customer health scoring", "Automated playbooks and alerts", "AI-assisted usage analytics"],
+          "timeline": "2–4 months",
+          "remaining_gap": "Technical product troubleshooting, product roadmap influence",
+          "training": [{"course": "Customer Success Management", "provider": "SMU Academy", "duration": "2 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "teacher",
+      "title": "Teacher / Educator",
+      "domain": "Education",
+      "icon": "graduation-cap",
+      "transferable_skills": ["Curriculum design", "Communication", "Assessment design", "Learning analytics", "Content creation"],
+      "matches": [
+        {
+          "role": "Associate UI Designer",
+          "track": "Software & Applications",
+          "track_color": "blue",
+          "accessibility": "very_high",
+          "match_score": 83,
+          "why_match": "Teachers are natural UX designers — you design learning experiences, understand user journeys, and create engaging content. AI generates layouts and visual concepts.",
+          "ai_bridge": ["Figma AI for auto-layouts", "Midjourney / DALL-E for visual concepts", "AI-assisted user testing analysis"],
+          "timeline": "4–6 months",
+          "remaining_gap": "Design system governance, accessibility compliance, brand strategy",
+          "training": [{"course": "UX/UI Design Bootcamp", "provider": "Vertical Institute", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "QA Engineer",
+          "track": "Product Development",
+          "track_color": "emerald",
+          "accessibility": "very_high",
+          "match_score": 80,
+          "why_match": "Your assessment design skills — creating rubrics, test cases, and evaluation criteria — map directly to QA. AI generates test cases from requirements and automates regression testing.",
+          "ai_bridge": ["AI generates test cases from requirements", "AI-assisted regression testing", "Automated bug triage and classification"],
+          "timeline": "4–6 months",
+          "remaining_gap": "Edge case intuition, performance testing, security testing",
+          "training": [{"course": "Software Testing & QA", "provider": "NUS-ISS", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "Associate Product Manager",
+          "track": "Product Development",
+          "track_color": "emerald",
+          "accessibility": "very_high",
+          "match_score": 78,
+          "why_match": "Curriculum design is product design — you understand user needs, sequence learning, and measure outcomes. AI handles the technical translation.",
+          "ai_bridge": ["AI market research and competitive analysis", "AI-generated user stories and PRDs", "AI-assisted A/B test analysis"],
+          "timeline": "5–7 months",
+          "remaining_gap": "Stakeholder negotiation, technical trade-off judgment",
+          "training": [{"course": "Product Management Fundamentals", "provider": "General Assembly", "duration": "2 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "nurse",
+      "title": "Nurse / Healthcare Professional",
+      "domain": "Healthcare",
+      "icon": "heart-pulse",
+      "transferable_skills": ["Patient data management", "Protocol compliance", "Critical thinking", "Documentation", "Triage & prioritisation"],
+      "matches": [
+        {
+          "role": "Applications Support Engineer",
+          "track": "Operations & Support",
+          "track_color": "teal",
+          "accessibility": "high",
+          "match_score": 82,
+          "why_match": "Healthcare professionals excel at triage, documentation, and following protocols — exactly what application support requires. AI handles log analysis and incident classification.",
+          "ai_bridge": ["AI-powered log analysis and pattern recognition", "Automated incident triage", "AI chatbots for L1/L2 support"],
+          "timeline": "4–6 months",
+          "remaining_gap": "Application architecture understanding, vendor escalation",
+          "training": [{"course": "ITIL Foundation", "provider": "NTUC LearningHub", "duration": "1 month", "sfc": true}]
+        },
+        {
+          "role": "Associate Data Analyst",
+          "track": "Data & AI",
+          "track_color": "violet",
+          "accessibility": "very_high",
+          "match_score": 79,
+          "why_match": "You already work with patient data, track outcomes, and interpret clinical metrics. AI handles the SQL and statistics — you bring healthcare domain expertise.",
+          "ai_bridge": ["ChatGPT / Claude for natural-language-to-SQL", "Tableau AI for auto-insights", "AI-assisted exploratory data analysis"],
+          "timeline": "4–7 months",
+          "remaining_gap": "Data governance, BI platform proficiency",
+          "training": [{"course": "Applied Data Analytics", "provider": "NUS-ISS", "duration": "4 months", "sfc": true}]
+        },
+        {
+          "role": "QA Engineer",
+          "track": "Product Development",
+          "track_color": "emerald",
+          "accessibility": "very_high",
+          "match_score": 76,
+          "why_match": "Your protocol compliance mindset and attention to detail are QA superpowers. AI generates test cases — you apply the rigour of clinical quality standards to software.",
+          "ai_bridge": ["AI generates test cases from requirements", "AI-assisted regression testing", "Automated bug triage"],
+          "timeline": "5–7 months",
+          "remaining_gap": "Software testing frameworks, CI/CD pipeline understanding",
+          "training": [{"course": "Software Testing & QA", "provider": "NUS-ISS", "duration": "3 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "accountant",
+      "title": "Accountant",
+      "domain": "Finance & Accounting",
+      "icon": "calculator",
+      "transferable_skills": ["Financial analysis", "Spreadsheet mastery", "Compliance", "Attention to detail", "Reporting"],
+      "matches": [
+        {
+          "role": "Associate Data Analyst",
+          "track": "Data & AI",
+          "track_color": "violet",
+          "accessibility": "very_high",
+          "match_score": 91,
+          "why_match": "You already live in spreadsheets and think in numbers. AI upgrades your Excel skills to SQL and Python — the transition is remarkably natural.",
+          "ai_bridge": ["ChatGPT / Claude for natural-language-to-SQL", "Tableau AI / Power BI Copilot for auto-insights", "AI-assisted exploratory data analysis"],
+          "timeline": "3–5 months",
+          "remaining_gap": "Data governance, statistical methodology",
+          "training": [{"course": "Applied Data Analytics", "provider": "NUS-ISS", "duration": "4 months", "sfc": true}]
+        },
+        {
+          "role": "IT Auditor",
+          "track": "Strategy & Governance",
+          "track_color": "amber",
+          "accessibility": "high",
+          "match_score": 88,
+          "why_match": "Accounting rigour and compliance mindset are the foundation of IT audit. AI handles the technical log analysis — you apply financial audit methodology to IT systems.",
+          "ai_bridge": ["AI-assisted audit trail analysis", "Automated compliance checking", "AI evidence collection and sampling"],
+          "timeline": "3–5 months",
+          "remaining_gap": "Technical control assessment, penetration test interpretation",
+          "training": [{"course": "IT Audit Fundamentals (CISA Prep)", "provider": "ISACA Singapore", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "Business Intelligence Manager",
+          "track": "Data & AI",
+          "track_color": "violet",
+          "accessibility": "high",
+          "match_score": 83,
+          "why_match": "Your financial reporting skills translate directly to BI dashboard creation. AI-powered tools let you build the analytics dashboards you've always consumed.",
+          "ai_bridge": ["AI-powered dashboard builders", "Natural language querying", "Automated anomaly detection"],
+          "timeline": "4–7 months",
+          "remaining_gap": "Data warehouse design, performance optimisation",
+          "training": [{"course": "Business Intelligence with Power BI", "provider": "NUS-ISS", "duration": "3 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "journalist",
+      "title": "Journalist / Content Writer",
+      "domain": "Media & Communications",
+      "icon": "pen-tool",
+      "transferable_skills": ["Research", "Storytelling", "Deadline management", "Data interpretation", "Audience analysis"],
+      "matches": [
+        {
+          "role": "Associate Product Manager",
+          "track": "Product Development",
+          "track_color": "emerald",
+          "accessibility": "very_high",
+          "match_score": 85,
+          "why_match": "Journalists are natural PMs — you research user needs, synthesise complex information, and communicate clearly. AI handles the technical translation.",
+          "ai_bridge": ["AI market research and competitive analysis", "AI-generated PRDs and user stories", "AI-assisted A/B test analysis"],
+          "timeline": "4–6 months",
+          "remaining_gap": "Technical trade-off judgment, product metrics",
+          "training": [{"course": "Product Management Immersive", "provider": "General Assembly", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "Front-End Developer",
+          "track": "Software & Applications",
+          "track_color": "blue",
+          "accessibility": "very_high",
+          "match_score": 82,
+          "why_match": "Content writers understand narrative structure and user experience. AI coding assistants let you build the websites and apps you've always written about.",
+          "ai_bridge": ["Cursor / GitHub Copilot for vibe coding", "v0.dev for component generation", "AI-assisted debugging"],
+          "timeline": "4–7 months",
+          "remaining_gap": "Performance optimisation, complex state management",
+          "training": [{"course": "Full-Stack Development with AI", "provider": "General Assembly", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "ICT Marketing Manager",
+          "track": "Sales & Marketing",
+          "track_color": "pink",
+          "accessibility": "very_high",
+          "match_score": 88,
+          "why_match": "Your storytelling and audience analysis skills are exactly what tech marketing needs. AI handles the technical product knowledge gap.",
+          "ai_bridge": ["AI content generation", "Automated campaign optimisation", "AI-powered analytics"],
+          "timeline": "2–4 months",
+          "remaining_gap": "Deep technical product knowledge, developer community engagement",
+          "training": [{"course": "Tech Marketing Fundamentals", "provider": "SMU Academy", "duration": "2 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "project-manager",
+      "title": "Project Manager (Non-IT)",
+      "domain": "Operations & Logistics",
+      "icon": "gantt-chart",
+      "transferable_skills": ["Stakeholder management", "Risk assessment", "Timeline planning", "Budget management", "Team coordination"],
+      "matches": [
+        {
+          "role": "IT Project Manager",
+          "track": "Strategy & Governance",
+          "track_color": "amber",
+          "accessibility": "very_high",
+          "match_score": 96,
+          "why_match": "The highest-match transition in our framework. Your PM skills transfer 1:1 — AI handles the technical complexity of IT projects while you manage the execution.",
+          "ai_bridge": ["AI project planning and scheduling", "AI risk assessment tools", "Automated status dashboards"],
+          "timeline": "1–3 months",
+          "remaining_gap": "Technical dependency management, vendor evaluation",
+          "training": [{"course": "Agile Project Management (CSM)", "provider": "NTUC LearningHub", "duration": "1 month", "sfc": true}]
+        },
+        {
+          "role": "Product Manager",
+          "track": "Product Development",
+          "track_color": "emerald",
+          "accessibility": "high",
+          "match_score": 85,
+          "why_match": "Project management is the operational backbone of product management. AI bridges the product strategy and technical fluency gaps.",
+          "ai_bridge": ["AI handles technical translation", "AI-assisted data analysis", "AI prototyping tools"],
+          "timeline": "4–6 months",
+          "remaining_gap": "Vision setting, product strategy, technical debt trade-offs",
+          "training": [{"course": "Product Management Immersive", "provider": "General Assembly", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "Full-Stack Developer",
+          "track": "Software & Applications",
+          "track_color": "blue",
+          "accessibility": "high",
+          "match_score": 75,
+          "why_match": "PMs who understand requirements can now build prototypes and MVPs using AI. Your project scoping skills help you architect solutions effectively.",
+          "ai_bridge": ["AI scaffolds entire applications from prompts", "Replit / Bolt.new for rapid prototyping", "AI-managed deployment pipelines"],
+          "timeline": "5–8 months",
+          "remaining_gap": "Architecture decisions at scale, performance tuning",
+          "training": [{"course": "Full-Stack Development with AI", "provider": "General Assembly", "duration": "3 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "sales-executive",
+      "title": "Sales Executive",
+      "domain": "Sales & Business Development",
+      "icon": "handshake",
+      "transferable_skills": ["Client relationship management", "Negotiation", "Presentation skills", "Market knowledge", "Revenue forecasting"],
+      "matches": [
+        {
+          "role": "Pre-Sales Consultant",
+          "track": "Sales & Marketing",
+          "track_color": "pink",
+          "accessibility": "high",
+          "match_score": 91,
+          "why_match": "Natural progression — your sales skills are the foundation. AI handles technical product demos and proposal writing, letting you focus on client relationships.",
+          "ai_bridge": ["AI product knowledge bases", "Automated demo generation", "AI-assisted proposal writing"],
+          "timeline": "2–4 months",
+          "remaining_gap": "Deep technical architecture, custom integration design",
+          "training": [{"course": "Technical Pre-Sales Certification", "provider": "SMU Academy", "duration": "2 months", "sfc": true}]
+        },
+        {
+          "role": "Customer Success Manager",
+          "track": "Sales & Marketing",
+          "track_color": "pink",
+          "accessibility": "high",
+          "match_score": 88,
+          "why_match": "Your client management skills are exactly what customer success requires. AI handles the data analytics — you manage the relationships.",
+          "ai_bridge": ["AI-powered customer health scoring", "Automated playbooks and alerts", "AI-assisted usage analytics"],
+          "timeline": "1–3 months",
+          "remaining_gap": "Technical troubleshooting, product roadmap influence",
+          "training": [{"course": "Customer Success Management", "provider": "SMU Academy", "duration": "2 months", "sfc": true}]
+        },
+        {
+          "role": "Associate Product Manager",
+          "track": "Product Development",
+          "track_color": "emerald",
+          "accessibility": "very_high",
+          "match_score": 78,
+          "why_match": "Sales professionals understand customer pain points deeply — the most valuable PM skill. AI bridges the technical and analytical gaps.",
+          "ai_bridge": ["AI market research and competitive analysis", "AI-generated PRDs and user stories", "No-code prototyping tools"],
+          "timeline": "5–7 months",
+          "remaining_gap": "Technical trade-off judgment, product metrics",
+          "training": [{"course": "Product Management Fundamentals", "provider": "General Assembly", "duration": "2 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "business-analyst",
+      "title": "Business Analyst",
+      "domain": "Consulting & Strategy",
+      "icon": "bar-chart-3",
+      "transferable_skills": ["Requirements gathering", "Process mapping", "Data analysis", "Stakeholder management", "Documentation"],
+      "matches": [
+        {
+          "role": "Associate Product Manager",
+          "track": "Product Development",
+          "track_color": "emerald",
+          "accessibility": "very_high",
+          "match_score": 94,
+          "why_match": "BAs are already half-PMs — you gather requirements, map processes, and manage stakeholders. AI handles the technical prototyping and market research.",
+          "ai_bridge": ["AI market research and competitive analysis", "AI-generated PRDs and user stories", "AI-assisted A/B test analysis"],
+          "timeline": "3–5 months",
+          "remaining_gap": "Product vision, technical trade-off judgment",
+          "training": [{"course": "Product Management Immersive", "provider": "General Assembly", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "Associate Data Analyst",
+          "track": "Data & AI",
+          "track_color": "violet",
+          "accessibility": "very_high",
+          "match_score": 90,
+          "why_match": "Your data analysis and process mapping skills translate directly. AI upgrades your Excel/PowerPoint workflow to SQL and BI dashboards.",
+          "ai_bridge": ["ChatGPT / Claude for natural-language-to-SQL", "Tableau AI for auto-insights", "AI-assisted exploratory data analysis"],
+          "timeline": "2–4 months",
+          "remaining_gap": "Statistical methodology, data governance",
+          "training": [{"course": "Applied Data Analytics", "provider": "NUS-ISS", "duration": "4 months", "sfc": true}]
+        },
+        {
+          "role": "QA Engineer",
+          "track": "Product Development",
+          "track_color": "emerald",
+          "accessibility": "very_high",
+          "match_score": 84,
+          "why_match": "BAs who write detailed requirements are natural QA engineers — you already think about edge cases and acceptance criteria. AI generates test cases from your specs.",
+          "ai_bridge": ["AI generates test cases from requirements", "AI-assisted regression testing", "Automated bug triage"],
+          "timeline": "3–5 months",
+          "remaining_gap": "Testing frameworks, CI/CD pipeline understanding",
+          "training": [{"course": "Software Testing & QA", "provider": "NUS-ISS", "duration": "3 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "graphic-designer",
+      "title": "Graphic Designer",
+      "domain": "Design & Creative",
+      "icon": "palette",
+      "transferable_skills": ["Visual design", "Typography", "Colour theory", "Brand identity", "Creative problem-solving"],
+      "matches": [
+        {
+          "role": "Associate UI Designer",
+          "track": "Software & Applications",
+          "track_color": "blue",
+          "accessibility": "very_high",
+          "match_score": 96,
+          "why_match": "The most natural transition — your visual design skills are the core of UI design. AI handles the interaction patterns and responsive layouts.",
+          "ai_bridge": ["Figma AI for auto-layouts", "AI-assisted user testing analysis", "AI-generated design system components"],
+          "timeline": "2–4 months",
+          "remaining_gap": "Interaction design patterns, accessibility compliance, design systems at scale",
+          "training": [{"course": "UX/UI Design Bootcamp", "provider": "Vertical Institute", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "Product Designer",
+          "track": "Product Development",
+          "track_color": "emerald",
+          "accessibility": "high",
+          "match_score": 89,
+          "why_match": "Product design extends your visual skills into user research and interaction design. AI handles prototyping and user research synthesis.",
+          "ai_bridge": ["AI generates wireframes and prototypes", "AI-assisted user research synthesis", "Automated usability testing"],
+          "timeline": "3–6 months",
+          "remaining_gap": "Design leadership, complex interaction patterns",
+          "training": [{"course": "Product Design Professional", "provider": "General Assembly", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "Front-End Developer",
+          "track": "Software & Applications",
+          "track_color": "blue",
+          "accessibility": "very_high",
+          "match_score": 84,
+          "why_match": "Designers who code are unicorns. AI coding assistants let you implement your own designs — closing the designer-developer gap entirely.",
+          "ai_bridge": ["Cursor / GitHub Copilot for vibe coding", "v0.dev for component generation", "AI-assisted CSS and animation"],
+          "timeline": "4–7 months",
+          "remaining_gap": "Performance optimisation, complex state management",
+          "training": [{"course": "Front-End Development", "provider": "General Assembly", "duration": "3 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "relationship-manager",
+      "title": "Relationship Manager (Banking)",
+      "domain": "Finance & Accounting",
+      "icon": "building-2",
+      "transferable_skills": ["Client advisory", "Financial products knowledge", "Portfolio management", "Regulatory compliance", "Relationship building"],
+      "matches": [
+        {
+          "role": "Customer Success Manager",
+          "track": "Sales & Marketing",
+          "track_color": "pink",
+          "accessibility": "high",
+          "match_score": 92,
+          "why_match": "Your client relationship skills transfer directly. AI handles the technical product analytics — you manage the strategic client relationships.",
+          "ai_bridge": ["AI-powered customer health scoring", "Automated playbooks and alerts", "AI-assisted usage analytics"],
+          "timeline": "2–3 months",
+          "remaining_gap": "Technical product troubleshooting, product roadmap influence",
+          "training": [{"course": "Customer Success Management", "provider": "SMU Academy", "duration": "2 months", "sfc": true}]
+        },
+        {
+          "role": "Pre-Sales Consultant",
+          "track": "Sales & Marketing",
+          "track_color": "pink",
+          "accessibility": "high",
+          "match_score": 85,
+          "why_match": "Your advisory skills and product knowledge translate to tech pre-sales. AI handles technical demos and proposal generation.",
+          "ai_bridge": ["AI product knowledge bases", "Automated demo generation", "AI-assisted proposal writing"],
+          "timeline": "3–5 months",
+          "remaining_gap": "Deep technical architecture, custom integration design",
+          "training": [{"course": "Technical Pre-Sales Certification", "provider": "SMU Academy", "duration": "2 months", "sfc": true}]
+        },
+        {
+          "role": "Business Intelligence Manager",
+          "track": "Data & AI",
+          "track_color": "violet",
+          "accessibility": "high",
+          "match_score": 78,
+          "why_match": "Your portfolio analytics and client reporting skills are BI fundamentals. AI-powered dashboards let you build the analytics tools you've always used.",
+          "ai_bridge": ["AI-powered dashboard builders", "Natural language querying", "Automated anomaly detection"],
+          "timeline": "5–7 months",
+          "remaining_gap": "Data warehouse design, performance optimisation",
+          "training": [{"course": "Business Intelligence with Power BI", "provider": "NUS-ISS", "duration": "3 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "social-worker",
+      "title": "Social Worker",
+      "domain": "Social Services",
+      "icon": "heart-handshake",
+      "transferable_skills": ["Case management", "Empathy & communication", "Assessment frameworks", "Documentation", "Community engagement"],
+      "matches": [
+        {
+          "role": "Customer Success Manager",
+          "track": "Sales & Marketing",
+          "track_color": "pink",
+          "accessibility": "high",
+          "match_score": 81,
+          "why_match": "Social workers are natural customer success managers — you manage cases, build relationships, and advocate for client needs. AI handles the data analytics.",
+          "ai_bridge": ["AI-powered customer health scoring", "Automated playbooks and alerts", "AI-assisted usage analytics"],
+          "timeline": "3–5 months",
+          "remaining_gap": "Technical product knowledge, SaaS metrics",
+          "training": [{"course": "Customer Success Management", "provider": "SMU Academy", "duration": "2 months", "sfc": true}]
+        },
+        {
+          "role": "QA Engineer",
+          "track": "Product Development",
+          "track_color": "emerald",
+          "accessibility": "very_high",
+          "match_score": 75,
+          "why_match": "Your assessment framework skills and attention to detail translate to quality assurance. AI generates test cases — you apply the rigour of social work assessments.",
+          "ai_bridge": ["AI generates test cases from requirements", "AI-assisted regression testing", "Automated bug triage"],
+          "timeline": "5–8 months",
+          "remaining_gap": "Software testing frameworks, CI/CD understanding",
+          "training": [{"course": "Software Testing & QA", "provider": "NUS-ISS", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "Associate Data Analyst",
+          "track": "Data & AI",
+          "track_color": "violet",
+          "accessibility": "very_high",
+          "match_score": 73,
+          "why_match": "Your case documentation and assessment data skills are a foundation for data analysis. AI handles the technical tools — you bring the domain expertise.",
+          "ai_bridge": ["ChatGPT / Claude for natural-language-to-SQL", "Tableau AI for auto-insights", "AI-assisted exploratory data analysis"],
+          "timeline": "5–8 months",
+          "remaining_gap": "Statistical methodology, data governance, BI platforms",
+          "training": [{"course": "Applied Data Analytics", "provider": "NUS-ISS", "duration": "4 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "event-manager",
+      "title": "Event Manager",
+      "domain": "Marketing & Communications",
+      "icon": "calendar-days",
+      "transferable_skills": ["Logistics coordination", "Budget management", "Vendor management", "Timeline planning", "Stakeholder communication"],
+      "matches": [
+        {
+          "role": "IT Project Manager",
+          "track": "Strategy & Governance",
+          "track_color": "amber",
+          "accessibility": "very_high",
+          "match_score": 90,
+          "why_match": "Event management IS project management — you coordinate timelines, budgets, vendors, and stakeholders. AI handles the technical IT complexity.",
+          "ai_bridge": ["AI project planning and scheduling", "AI risk assessment tools", "Automated status dashboards"],
+          "timeline": "2–4 months",
+          "remaining_gap": "Technical dependency management, IT vendor evaluation",
+          "training": [{"course": "Agile Project Management (CSM)", "provider": "NTUC LearningHub", "duration": "1 month", "sfc": true}]
+        },
+        {
+          "role": "ICT Marketing Manager",
+          "track": "Sales & Marketing",
+          "track_color": "pink",
+          "accessibility": "very_high",
+          "match_score": 83,
+          "why_match": "Your event marketing and campaign management skills transfer directly. AI handles the technical product knowledge and content generation.",
+          "ai_bridge": ["AI content generation", "Automated campaign optimisation", "AI-powered analytics"],
+          "timeline": "2–4 months",
+          "remaining_gap": "Deep technical product knowledge, developer community engagement",
+          "training": [{"course": "Tech Marketing Fundamentals", "provider": "SMU Academy", "duration": "2 months", "sfc": true}]
+        },
+        {
+          "role": "Associate Product Manager",
+          "track": "Product Development",
+          "track_color": "emerald",
+          "accessibility": "very_high",
+          "match_score": 77,
+          "why_match": "Event managers understand user experience, logistics, and stakeholder management — core PM skills. AI bridges the technical gap.",
+          "ai_bridge": ["AI market research", "AI-generated PRDs and user stories", "No-code prototyping tools"],
+          "timeline": "5–7 months",
+          "remaining_gap": "Technical trade-off judgment, product metrics",
+          "training": [{"course": "Product Management Fundamentals", "provider": "General Assembly", "duration": "2 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "data-analyst",
+      "title": "Data Analyst (Non-ICT)",
+      "domain": "Consulting & Strategy",
+      "icon": "line-chart",
+      "transferable_skills": ["SQL basics", "Excel/Python", "Statistical analysis", "Data visualisation", "Business reporting"],
+      "matches": [
+        {
+          "role": "Business Intelligence Manager",
+          "track": "Data & AI",
+          "track_color": "violet",
+          "accessibility": "high",
+          "match_score": 93,
+          "why_match": "You're already doing BI work — AI-powered tools let you level up from analyst to manager by automating dashboard creation and anomaly detection.",
+          "ai_bridge": ["AI-powered dashboard builders", "Natural language querying", "Automated anomaly detection"],
+          "timeline": "3–5 months",
+          "remaining_gap": "Data warehouse design, performance optimisation",
+          "training": [{"course": "Business Intelligence with Power BI", "provider": "NUS-ISS", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "Junior ML Engineer",
+          "track": "Data & AI",
+          "track_color": "violet",
+          "accessibility": "medium",
+          "match_score": 82,
+          "why_match": "Data analysts with Python experience can now build and deploy ML models using AutoML platforms. AI handles the complex engineering — you provide domain expertise.",
+          "ai_bridge": ["AutoML platforms (SageMaker Canvas)", "AI-assisted model building", "No-code ML deployment tools"],
+          "timeline": "6–9 months",
+          "remaining_gap": "Model architecture decisions, production MLOps",
+          "training": [{"course": "Machine Learning Engineering", "provider": "NUS-ISS", "duration": "6 months", "sfc": true}]
+        },
+        {
+          "role": "Full-Stack Developer",
+          "track": "Software & Applications",
+          "track_color": "blue",
+          "accessibility": "high",
+          "match_score": 79,
+          "why_match": "Data analysts who already code in Python can now build full applications. AI scaffolds the entire app — you bring the data logic and analytical thinking.",
+          "ai_bridge": ["AI scaffolds entire applications from prompts", "Replit / Bolt.new for rapid prototyping", "AI-managed deployment pipelines"],
+          "timeline": "5–8 months",
+          "remaining_gap": "Architecture decisions at scale, performance tuning",
+          "training": [{"course": "Full-Stack Development with AI", "provider": "General Assembly", "duration": "3 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "admin-executive",
+      "title": "Administrative Executive",
+      "domain": "Administration",
+      "icon": "clipboard-list",
+      "transferable_skills": ["Organisation", "Documentation", "Process management", "Scheduling", "Communication"],
+      "matches": [
+        {
+          "role": "Applications Support Engineer",
+          "track": "Operations & Support",
+          "track_color": "teal",
+          "accessibility": "high",
+          "match_score": 79,
+          "why_match": "Your organisational skills and process management translate to application support. AI handles the technical troubleshooting — you manage the workflow.",
+          "ai_bridge": ["AI-powered log analysis", "Automated incident triage", "AI chatbots for L1/L2 support"],
+          "timeline": "4–6 months",
+          "remaining_gap": "Application architecture understanding, technical escalation",
+          "training": [{"course": "ITIL Foundation", "provider": "NTUC LearningHub", "duration": "1 month", "sfc": true}]
+        },
+        {
+          "role": "QA Engineer",
+          "track": "Product Development",
+          "track_color": "emerald",
+          "accessibility": "very_high",
+          "match_score": 74,
+          "why_match": "Your attention to detail and process orientation are QA fundamentals. AI generates test cases — you ensure quality through systematic checking.",
+          "ai_bridge": ["AI generates test cases from requirements", "AI-assisted regression testing", "Automated bug triage"],
+          "timeline": "5–8 months",
+          "remaining_gap": "Software testing frameworks, CI/CD understanding",
+          "training": [{"course": "Software Testing & QA", "provider": "NUS-ISS", "duration": "3 months", "sfc": true}]
+        },
+        {
+          "role": "IT Project Manager",
+          "track": "Strategy & Governance",
+          "track_color": "amber",
+          "accessibility": "very_high",
+          "match_score": 72,
+          "why_match": "Admin executives who manage schedules, budgets, and coordination are building blocks for project management. AI handles the technical planning.",
+          "ai_bridge": ["AI project planning and scheduling", "AI risk assessment tools", "Automated status dashboards"],
+          "timeline": "6–9 months",
+          "remaining_gap": "Technical dependency management, risk assessment methodology",
+          "training": [{"course": "PMP Certification Prep", "provider": "NTUC LearningHub", "duration": "3 months", "sfc": true}]
+        }
+      ]
+    },
+    {
+      "id": "compliance-officer",
+      "title": "Compliance Officer",
+      "domain": "Legal & Compliance",
+      "icon": "shield-check",
+      "transferable_skills": ["Regulatory knowledge", "Risk assessment", "Policy writing", "Audit coordination", "Reporting"],
+      "matches": [
+        {
+          "role": "GRC Analyst",
+          "track": "Cyber Security",
+          "track_color": "red",
+          "accessibility": "high",
+          "match_score": 94,
+          "why_match": "The most natural transition for compliance officers — GRC is compliance applied to cybersecurity. AI handles the technical scanning while you apply regulatory expertise.",
+          "ai_bridge": ["AI-assisted risk scoring", "Automated compliance mapping", "AI policy drafting and review"],
+          "timeline": "2–4 months",
+          "remaining_gap": "Security architecture understanding, technical control validation",
+          "training": [{"course": "Cybersecurity GRC Professional", "provider": "CSA Academy", "duration": "4 months", "sfc": true}]
+        },
+        {
+          "role": "Data Protection Officer",
+          "track": "Strategy & Governance",
+          "track_color": "amber",
+          "accessibility": "high",
+          "match_score": 91,
+          "why_match": "Your compliance framework expertise is the foundation of data protection. AI automates privacy impact assessments and data flow mapping.",
+          "ai_bridge": ["AI-assisted privacy impact assessments", "Automated data flow mapping", "AI policy drafting and gap analysis"],
+          "timeline": "2–4 months",
+          "remaining_gap": "PDPA/GDPR deep expertise, cross-border data transfer",
+          "training": [{"course": "PDPC Data Protection Practitioner", "provider": "PDPC", "duration": "2 months", "sfc": true}]
+        },
+        {
+          "role": "IT Auditor",
+          "track": "Strategy & Governance",
+          "track_color": "amber",
+          "accessibility": "high",
+          "match_score": 86,
+          "why_match": "Compliance officers already coordinate audits and assess controls. AI handles the technical IT audit procedures — you provide the compliance methodology.",
+          "ai_bridge": ["AI-assisted audit trail analysis", "Automated compliance checking", "AI evidence collection"],
+          "timeline": "3–5 months",
+          "remaining_gap": "Technical control assessment, penetration test interpretation",
+          "training": [{"course": "IT Audit Fundamentals", "provider": "ISACA Singapore", "duration": "3 months", "sfc": true}]
+        }
+      ]
+    }
+  ],
+  "domains": [
+    {"id": "gov", "label": "Government & Public Service", "icon": "landmark"},
+    {"id": "finance", "label": "Finance & Accounting", "icon": "building-2"},
+    {"id": "marketing", "label": "Marketing & Communications", "icon": "megaphone"},
+    {"id": "ops", "label": "Operations & Logistics", "icon": "settings"},
+    {"id": "legal", "label": "Legal & Compliance", "icon": "scale"},
+    {"id": "hr", "label": "Human Resources", "icon": "users"},
+    {"id": "education", "label": "Education", "icon": "graduation-cap"},
+    {"id": "healthcare", "label": "Healthcare", "icon": "heart-pulse"},
+    {"id": "consulting", "label": "Consulting & Strategy", "icon": "bar-chart-3"},
+    {"id": "design", "label": "Design & Creative", "icon": "palette"},
+    {"id": "sales", "label": "Sales & Business Development", "icon": "handshake"},
+    {"id": "media", "label": "Media & Communications", "icon": "pen-tool"},
+    {"id": "social", "label": "Social Services", "icon": "heart-handshake"},
+    {"id": "admin", "label": "Administration", "icon": "clipboard-list"}
+  ]
+}
