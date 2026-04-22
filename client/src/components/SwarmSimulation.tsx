@@ -522,8 +522,8 @@ export default function SwarmSimulation() {
       {/* Section header */}
       <div className="mb-10">
         <div className="flex items-center gap-3 mb-4">
-          <span className="w-8 h-px bg-indigo-400" />
-          <span className="text-xs font-mono text-indigo-400 uppercase tracking-[0.2em]">Swarm Intelligence</span>
+          <span className="w-8 h-px bg-amber-400" />
+          <span className="text-xs font-mono text-amber-500 uppercase tracking-[0.2em]">Tool 4 of 4</span>
         </div>
         <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-3">
           Agent-Based Workforce Prediction

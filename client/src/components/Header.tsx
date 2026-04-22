@@ -1,6 +1,10 @@
 /**
  * Header — AI Workforce Impact Study
- * Professional light theme with clean navigation
+ * Reorganized: 4-tab structure
+ *   Study Narrative (blue) — 6 questions + exec summary
+ *   Interactive Tools (amber) — ICT Framework, Find Your Path, Scenarios, Simulation
+ *   Deep Dive Data (teal) — unchanged
+ *   Appendix (slate) — unchanged
  */
 
 import { useEffect, useState } from "react";
@@ -20,11 +24,19 @@ const CATEGORIES = [
       { id: "invest", label: "01 · Investment" },
       { id: "ai-native", label: "02 · AI-Native Cos" },
       { id: "change-work", label: "03 · Future of Work" },
-      { id: "ict-framework", label: "ICT Framework" },
-      { id: "find-your-path", label: "Find Your Path" },
       { id: "best-practices", label: "04 · Best Practices" },
       { id: "skills-gap", label: "05 · Skills Gap" },
       { id: "policy", label: "06 · Policy" },
+    ],
+  },
+  {
+    id: "tools",
+    label: "Interactive Tools",
+    color: "amber" as const,
+    firstSection: "ict-framework",
+    sections: [
+      { id: "ict-framework", label: "ICT Framework" },
+      { id: "find-your-path", label: "Find Your Path" },
       { id: "policy-scenarios", label: "Scenarios" },
       { id: "swarm-simulation", label: "Simulation" },
     ],
@@ -65,6 +77,14 @@ const COLORS = {
     subBg:        "bg-blue-50 border-t border-blue-100",
     activePill:   "bg-blue-600 text-white shadow-sm",
     inactivePill: "text-slate-500 hover:text-blue-700 hover:bg-blue-50 border border-transparent",
+  },
+  amber: {
+    activeTab:    "text-amber-700 border-b-2 border-amber-600",
+    inactiveTab:  "text-slate-400 hover:text-amber-600 border-b-2 border-transparent",
+    dot:          "bg-amber-500",
+    subBg:        "bg-amber-50 border-t border-amber-100",
+    activePill:   "bg-amber-600 text-white shadow-sm",
+    inactivePill: "text-slate-500 hover:text-amber-700 hover:bg-amber-50 border border-transparent",
   },
   teal: {
     activeTab:    "text-teal-700 border-b-2 border-teal-600",
@@ -145,7 +165,7 @@ export default function Header({ activeSection }: HeaderProps) {
 
       {/* Row 2: Category tabs */}
       <div className="border-t border-slate-100 px-4 sm:px-6 lg:px-8">
-        <div className="flex items-stretch gap-0 h-11">
+        <div className="flex items-stretch gap-0 h-11 overflow-x-auto scrollbar-none">
           {CATEGORIES.map((cat) => {
             const cc = COLORS[cat.color];
             const isActive = activeCat.id === cat.id;
@@ -156,7 +176,7 @@ export default function Header({ activeSection }: HeaderProps) {
                 className={`
                   flex items-center gap-2 px-5 h-full
                   text-[11px] font-semibold tracking-wider uppercase
-                  transition-all duration-200 whitespace-nowrap
+                  transition-all duration-200 whitespace-nowrap shrink-0
                   ${isActive ? cc.activeTab : cc.inactiveTab}
                 `}
               >

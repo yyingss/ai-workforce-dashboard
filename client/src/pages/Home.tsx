@@ -1,10 +1,10 @@
 /**
  * Home — AI Workforce Impact Study
- * Restructured with narrative-driven architecture:
- * 1. Executive Summary
- * 2. Six Questions (Investment, AI-Native, Future of Work, Best Practices, Skills Gap, Policy)
- * 3. Deep Dive Data (Force Multiplier, Multi-Framework, Transformation, Exposure Study)
- * 4. Appendix (Policy Gap Analysis, Methodology)
+ * Reorganized information architecture:
+ *   1. Study Narrative — Executive Summary + Six Questions (clean numbered flow)
+ *   2. Interactive Tools — ICT Framework, Find Your Path, Scenarios, Simulation
+ *   3. Deep Dive Data — Detailed Analysis & Exposure Study
+ *   4. Appendix — Policy Gap Analysis, Methodology
  */
 
 import { useEffect, useState } from "react";
@@ -35,17 +35,20 @@ import Methodology from "@/components/Methodology";
 import Footer from "@/components/Footer";
 
 const ALL_SECTIONS = [
+  // Study Narrative
   "executive-summary",
   "invest",
   "ai-native",
   "change-work",
-  "ict-framework",
-  "find-your-path",
   "best-practices",
   "skills-gap",
   "policy",
+  // Interactive Tools
+  "ict-framework",
+  "find-your-path",
   "policy-scenarios",
   "swarm-simulation",
+  // Deep Dive Data
   "ai-force-multiplier",
   "advanced-analysis",
   "workforce-transformation",
@@ -54,6 +57,7 @@ const ALL_SECTIONS = [
   "sectors",
   "demographics",
   "occupations",
+  // Appendix
   "policy-gap",
   "methodology",
 ];
@@ -112,6 +116,7 @@ export default function Home() {
       <main>
         {/* ═══════════════════════════════════════════════════════
             STUDY NARRATIVE — Executive Summary + Six Questions
+            Clean numbered flow: Q1–Q6 without interruptions
             ═══════════════════════════════════════════════════════ */}
 
         <ExecutiveSummary />
@@ -122,15 +127,26 @@ export default function Home() {
 
         <ChangeWork />
 
-        <ICTSkillsFramework />
-
-        <FindYourPath />
-
         <BestPractices />
 
         <SkillsGap />
 
         <PolicyRecommendations />
+
+        {/* ═══════════════════════════════════════════════════════
+            INTERACTIVE TOOLS — Explore, simulate, plan
+            ICT Framework → Find Your Path → Scenarios → Simulation
+            ═══════════════════════════════════════════════════════ */}
+
+        <SectionDivider
+          label="Interactive Tools"
+          description="Explore the ICT skills framework, find your career path, compare policy scenarios, and simulate workforce outcomes"
+          color="amber"
+        />
+
+        <ICTSkillsFramework />
+
+        <FindYourPath />
 
         <PolicyScenarios />
 

@@ -555,8 +555,8 @@ export default function ICTSkillsFramework() {
       {/* ─── Section Header ─── */}
       <div className="mb-12">
         <div className="flex items-center gap-3 mb-4">
-          <span className="w-8 h-px bg-blue-400" />
-          <span className="text-xs font-mono text-blue-400 uppercase tracking-[0.2em]">ICT Skills Framework</span>
+          <span className="w-8 h-px bg-amber-400" />
+          <span className="text-xs font-mono text-amber-500 uppercase tracking-[0.2em]">Tool 1 of 4</span>
         </div>
         <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
           How AI Rewrites the ICT Career Map
@@ -567,6 +567,10 @@ export default function ICTSkillsFramework() {
           of these roles become significantly more accessible</span> to professionals without traditional ICT training —
           reshaping who can participate in Singapore's digital economy.
         </p>
+        <div className="mt-4 flex items-center gap-2 text-[11px] text-slate-400">
+          <span>Explore the framework below, then</span>
+          <button onClick={() => document.getElementById('find-your-path')?.scrollIntoView({ behavior: 'smooth', block: 'start' })} className="text-amber-600 font-semibold underline underline-offset-2 hover:text-amber-700">find your career path →</button>
+        </div>
       </div>
 
       {/* ─── Key Insight Callout ─── */}
